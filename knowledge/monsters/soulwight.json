@@ -1,0 +1,91 @@
+{
+  "id": "soulwight",
+  "name": "Soulwight",
+  "level": 1,
+  "ev": 3,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Soulstealer Longsword",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 corruption damage",
+          "tier2": "4 corruption damage; <strong class=\"potency-value\">M&lt;1</strong> slowed (save ends)",
+          "tier3": "5 corruption damage; <strong class=\"potency-value\">M&lt;2</strong> slowed and weakened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target appears to rapidly age each time they take damage from this ability. The target regains their former appearance when the soulwight is destroyed."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Stolen Vitality",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "One ally",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target regains 10 Stamina. The soulwight can't use this maneuver again until after they strike a creature with their Soulstealer Longsword."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Arise",
+      "effects": [
+        {
+          "effect": "The first time the soulwight is reduced to 0 Stamina by damage that isn't fire damage or holy damage and their body isn't destroyed, they instead have 1 Stamina and fall prone."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

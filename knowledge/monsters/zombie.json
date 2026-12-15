@@ -1,0 +1,97 @@
+{
+  "id": "zombie",
+  "name": "Zombie",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Horde",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 20,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": -5,
+    "intuition": -2,
+    "presence": 1
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Clobber and Clutch",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage",
+          "tier2": "6 damage",
+          "tier3": "7 damage; grabbed"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target who starts their turn grabbed by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the Find a Cure downtime project in Draw Steel: Heroes to end this effect."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Zombie Dust",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The zombie falls prone, expelling a wave of rot and dust."
+        },
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 corruption damage",
+          "tier2": "3 corruption damage; <strong class=\"potency-value\">M&lt;1</strong> weakened (save ends)",
+          "tier3": "4 corruption damage; <strong class=\"potency-value\">M&lt;2</strong> dazed (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Endless Knight",
+      "effects": [
+        {
+          "effect": "The first time the zombie is reduced to 0 Stamina by damage that isn't fire damage or holy damage and their body isn't destroyed, they instead have 10 Stamina and fall prone."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

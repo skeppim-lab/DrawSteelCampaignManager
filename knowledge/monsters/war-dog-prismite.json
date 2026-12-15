@@ -1,0 +1,105 @@
+{
+  "id": "war-dog-prismite",
+  "name": "War Dog Prismite",
+  "level": 8,
+  "ev": 10,
+  "role": "Defender",
+  "organization": "Horde",
+  "keywords": [
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 82,
+  "stability": 2,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 4,
+    "agility": 0,
+    "reason": 4,
+    "intuition": 2,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "fly",
+    "hover"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Grasping Tonguetacles",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Psionic",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "3 psychic damage",
+          "tier2": "6 psychic damage; <strong class=\"potency-value\">R&lt;3</strong> grabbed, pull 2",
+          "tier3": "8 psychic damage; <strong class=\"potency-value\">R&lt;4</strong> grabbed and the target takes a bane on the Escape Grab maneuver, pull 2"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Hard Light Field",
+      "keywords": [
+        "Area",
+        "Psionic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "4 cube within 10",
+      "target": "Each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Until the start of the prismite's next turn, each target has cover and gains a +2 bonus to stability."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Tractor Beam",
+      "cost": "1 Malice",
+      "keywords": [
+        "Psionic",
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 10",
+      "target": "The triggering enemy",
+      "trigger": "An enemy within distance uses a melee ability against an ally.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target is pulled up to 5 squares toward the prismite and any damage from the triggering ability is halved."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Prismacore Detonation",
+      "effects": [
+        {
+          "effect": "When the prismite is reduced to 0 Stamina, they explode, dealing 3d6 psychic damage to each enemy within 2 squares of them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

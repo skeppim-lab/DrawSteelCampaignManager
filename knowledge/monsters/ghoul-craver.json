@@ -1,0 +1,83 @@
+{
+  "id": "ghoul-craver",
+  "name": "Ghoul Craver",
+  "level": 4,
+  "ev": 6,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 8,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+2 damage bonus to strikes",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Taste",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "6 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "This ability has a double edge against a bleeding target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Ever So Hungry",
+      "effects": [
+        {
+          "effect": "Any enemy adjacent to three or more ghoul cravers can't shift."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Hunger",
+      "effects": [
+        {
+          "effect": "When the ghoul craver uses the Charge main action, they gain a +2 bonus to speed until the end of their turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

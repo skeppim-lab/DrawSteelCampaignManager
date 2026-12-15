@@ -1,0 +1,76 @@
+{
+  "id": "war-dog-war-frog",
+  "name": "War Dog War Frog",
+  "level": 4,
+  "ev": 6,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 8,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": -1,
+    "agility": 3,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Poisoned Dagger",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 4",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 poison damage",
+          "tier2": "5 poison damage",
+          "tier3": "7 poison damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The war frog can jump 3 squares before or after making the strike. If they end this jump in cover or concealment, they can attempt to hide."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the war frog is reduced to 0 Stamina, their loyalty collar explodes, dealing 1d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

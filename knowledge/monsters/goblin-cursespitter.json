@@ -1,0 +1,88 @@
+{
+  "id": "goblin-cursespitter",
+  "name": "Goblin Cursespitter",
+  "level": 1,
+  "ev": 3,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": -2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Eye of Surlach",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 corruption damage; <strong class=\"potency-value\">I&lt;0</strong> weakened (save ends)",
+          "tier2": "4 corruption damage; <strong class=\"potency-value\">I&lt;1</strong> weakened (save ends)",
+          "tier3": "5 corruption damage; <strong class=\"potency-value\">I&lt;2</strong> weakened (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Dizzying Hex",
+      "cost": "1 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "<strong class=\"potency-value\">I&lt;0</strong> prone",
+          "tier2": "<strong class=\"potency-value\">I&lt;1</strong> prone and can't stand (EoT)",
+          "tier3": "Prone; <strong class=\"potency-value\">I&lt;2</strong> can't stand (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The cursespitter doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

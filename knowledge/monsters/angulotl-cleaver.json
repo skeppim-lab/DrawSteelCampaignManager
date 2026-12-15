@@ -1,0 +1,74 @@
+{
+  "id": "angulotl-cleaver",
+  "name": "Angulotl Cleaver",
+  "level": 1,
+  "ev": 3,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Angulotl",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+1 damage bonus to strikes",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {
+    "poison": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Hop and Chop",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The cleaver jumps up to 4 squares before or after making this strike."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Toxiferous",
+      "effects": [
+        {
+          "effect": "Whenever an adjacent enemy grabs the cleaver or uses a melee ability against them, that enemy takes 1 poison damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

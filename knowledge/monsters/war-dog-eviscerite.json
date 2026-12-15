@@ -1,0 +1,89 @@
+{
+  "id": "war-dog-eviscerite",
+  "name": "War Dog Eviscerite",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Chainsaw Whip",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage",
+          "tier2": "4 damage; pull 1",
+          "tier3": "5 damage; pull 2"
+        },
+        {
+          "name": "Effect",
+          "effect": "The eviscerite can automatically grab a target pulled adjacent to them this way."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Posthumous Promotion",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One war dog",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "If the target has a loyalty collar, they are reduced to 0 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the eviscerite is reduced to 0 Stamina, their loyalty collar explodes, dealing 1d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "soulraker-stinger",
+  "name": "Soulraker Stinger",
+  "level": 7,
+  "ev": 9,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon",
+    "Soulraker"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 0,
+    "agility": -1,
+    "reason": 4,
+    "intuition": 4,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Barb Launch",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 20",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "4 poison damage",
+          "tier2": "7 poison damage",
+          "tier3": "8 poison damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "All soulraker demons have concealment from the target until the start of the stinger's next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Abyssal Buzzing",
+      "effects": [
+        {
+          "effect": "Any enemy who starts their turn with two or more soulraker minions adjacent to them takes 3 sonic damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

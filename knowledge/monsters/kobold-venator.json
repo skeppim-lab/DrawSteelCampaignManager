@@ -1,0 +1,89 @@
+{
+  "id": "kobold-venator",
+  "name": "Kobold Venator",
+  "level": 1,
+  "ev": 3,
+  "role": "Ambusher",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Dolabra and Net",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage",
+          "tier2": "6 damage; <strong class=\"potency-value\">M&lt;1</strong> restrained (save ends)",
+          "tier3": "7 damage; <strong class=\"potency-value\">M&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "The venator lights their net on fire, and a target restrained this way takes 2 fire damage at the start of each of their turns."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lost in the Crowd",
+      "effects": [
+        {
+          "effect": "While the venator is adjacent to any ally who is not hiding, the venator can attempt to hide as if they had concealment, even if observed."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Not What I Seem",
+      "effects": [
+        {
+          "effect": "The venator starts the encounter disguised as a minion. They have a double edge on their first main action of the encounter, after which they reveal themself."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the venator has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "orc-terranova",
+  "name": "Orc Terranova",
+  "level": 2,
+  "ev": 8,
+  "role": "Controller",
+  "organization": "Platoon",
+  "keywords": [
+    "Humanoid",
+    "Orc"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 30,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "burrow"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Earth Pillar",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "Three creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage; <strong class=\"potency-value\">A&lt;0</strong> prone and can't stand (save ends)",
+          "tier2": "9 damage; <strong class=\"potency-value\">A&lt;1</strong> prone and can't stand (save ends)",
+          "tier3": "12 damage; <strong class=\"potency-value\">A&lt;2</strong> prone and can't stand (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each target must be on the ground, and the ground in each target's space rises 1 square."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Sinkhole",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 burst",
+      "target": "Each enemy and object in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage; <strong class=\"potency-value\">M&lt;0</strong> restrained (save ends)",
+          "tier2": "7 damage; <strong class=\"potency-value\">M&lt;1</strong> restrained (save ends)",
+          "tier3": "10 damage; <strong class=\"potency-value\">M&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Seismic Step",
+      "effects": [
+        {
+          "effect": "The terranova ignores difficult terrain. Additionally, they don't need line of effect to use abilities against creatures touching the ground."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Relentless",
+      "effects": [
+        {
+          "effect": "If the terranova is reduced to 0 Stamina, they can make a free strike before dying. If the target of the free strike is reduced to 0 Stamina, the terranova is reduced to 1 Stamina instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

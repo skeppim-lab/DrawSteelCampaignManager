@@ -1,0 +1,92 @@
+{
+  "id": "time-raider-hijack",
+  "name": "Time Raider Hijack",
+  "level": 3,
+  "ev": 10,
+  "role": "Ambusher",
+  "organization": "Platoon",
+  "keywords": [
+    "Humanoid",
+    "Time Raider"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 50,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 1
+  },
+  "immunities": {
+    "psychic": 3
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Golden Sickles",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Psionic",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage",
+          "tier2": "11 damage",
+          "tier3": "14 damage; <strong class=\"potency-value\">A&lt;2</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The hijack is hidden from any creature who is bleeding from this ability until that condition ends."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Psi-Sickle",
+      "keywords": [
+        "Psionic",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The hijack psychically latches their sickle onto the target and closes the distance between them. If the target is larger than the hijack, the hijack moves adjacent to the target. Otherwise, the target is pulled up to 4 squares toward the hijack."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Foresight",
+      "effects": [
+        {
+          "effect": "The hijack doesn't take a bane on strikes against creatures with concealment."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

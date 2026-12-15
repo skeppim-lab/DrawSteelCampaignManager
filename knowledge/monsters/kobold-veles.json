@@ -1,0 +1,72 @@
+{
+  "id": "kobold-veles",
+  "name": "Kobold Veles",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+1 bonus to speed",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Pilium",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or Ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the start of the veles's next turn, the target can't make opportunity attacks against any kobold."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the veles has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

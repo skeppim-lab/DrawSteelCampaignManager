@@ -1,0 +1,157 @@
+{
+  "id": "war-spider",
+  "name": "War Spider",
+  "level": 1,
+  "ev": 12,
+  "role": "Mount",
+  "organization": "Elite",
+  "keywords": [
+    "Animal",
+    "Goblin"
+  ],
+  "size": "3",
+  "speed": 7,
+  "stamina": 60,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": -4,
+    "intuition": 0,
+    "presence": -3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Bite",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 poison damage",
+          "tier2": "11 poison damage",
+          "tier3": "14 poison damage; <strong class=\"potency-value\">M&lt;2</strong> weakened (save ends)"
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "For any tier outcome, if the target has <strong class=\"potency-value\">M&lt;3</strong>, they are weakened (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Leg Blade",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "9 damage",
+          "tier3": "12 damage"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Trample",
+      "cost": "5 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Main action",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The spider shifts up to their speed and uses Leg Blade against each creature who comes adjacent to them during the shift. The spider makes one power roll against all targets."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Web",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 cube within 1",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "<strong class=\"potency-value\">A&lt;0</strong> restrained (save ends)",
+          "tier2": "<strong class=\"potency-value\">A&lt;1</strong> restrained (save ends)",
+          "tier3": "<strong class=\"potency-value\">A&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain for enemies."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Skitter",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The spider or any ally riding the spider takes damage.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The damage is halved, and the spider shifts up to 2 squares after the triggering effect resolves."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Ride Launcher",
+      "effects": [
+        {
+          "effect": "Any ally who leaps off the back of the spider can jump up to 6 squares without making a test, and takes no damage if they fall during the jump. After any ally jumps, the first melee strike the make on the same turn gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Wide Back",
+      "effects": [
+        {
+          "effect": "While riding the spider, two size 1 allies can occupy the same space."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

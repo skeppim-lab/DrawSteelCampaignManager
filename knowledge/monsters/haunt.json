@@ -1,0 +1,98 @@
+{
+  "id": "haunt",
+  "name": "Haunt",
+  "level": 7,
+  "ev": 9,
+  "role": "Controller",
+  "organization": "Horde",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 40,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": -2,
+    "agility": 4,
+    "reason": -1,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {
+    "corruption": 7,
+    "poison": 7
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly",
+    "hover"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Lash Out",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "7 damage; slide 2",
+          "tier2": "10 damage; slide 3",
+          "tier3": "11 damage; slide 5"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the target is force moved into another creature's space, that creature takes an additional 4 damage and the haunt slides them up to 2 squares."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Crushing Despair",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "3 damage; <strong class=\"potency-value\">I&lt;2</strong> prone",
+          "tier2": "6 damage; <strong class=\"potency-value\">I&lt;3</strong> prone",
+          "tier3": "7 damage; <strong class=\"potency-value\">I&lt;4</strong> prone"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target knocked prone this way can't use the Stand Up maneuver on themself while any haunt is within 20 squares of them."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Invisible Horror",
+      "effects": [
+        {
+          "effect": "The haunt can move through creatures and objects at their usual speed, but can't end their turn inside a creature or object. They are invisible while moving using a move action. The haunt doesn't take damage from being force moved into objects."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

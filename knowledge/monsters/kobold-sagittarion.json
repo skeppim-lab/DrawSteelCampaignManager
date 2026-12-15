@@ -1,0 +1,71 @@
+{
+  "id": "kobold-sagittarion",
+  "name": "Kobold Sagittarion",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Composite Bow",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "While adjacent to any ally, the sagittarion gains an edge on this ability."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the sagittarion has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

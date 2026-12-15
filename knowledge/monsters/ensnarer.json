@@ -1,0 +1,73 @@
+{
+  "id": "ensnarer",
+  "name": "Ensnarer",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 5,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to melee distance",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": -1,
+    "intuition": -1,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 3
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Barbed Tongues",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage; pull 1",
+          "tier2": "4 damage; pull 2",
+          "tier3": "5 damage; pull 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the target is pulled adjacent to the ensnarer, the ensnarer can make a free strike against them."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the ensnarer can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

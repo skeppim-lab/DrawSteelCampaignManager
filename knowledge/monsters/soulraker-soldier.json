@@ -1,0 +1,70 @@
+{
+  "id": "soulraker-soldier",
+  "name": "Soulraker Soldier",
+  "level": 7,
+  "ev": 9,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon",
+    "Soulraker"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 13,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 4,
+    "agility": 2,
+    "reason": -1,
+    "intuition": -1,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Chitin Bash",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "4 damage; push 2",
+          "tier2": "7 damage; push 2",
+          "tier3": "8 damage; push 4"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Abyssal Buzzing",
+      "effects": [
+        {
+          "effect": "Any enemy who starts their turn with two or more soulraker minions adjacent to them takes 3 sonic damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

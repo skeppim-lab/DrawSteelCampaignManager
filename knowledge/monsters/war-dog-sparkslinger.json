@@ -1,0 +1,74 @@
+{
+  "id": "war-dog-sparkslinger",
+  "name": "War Dog Sparkslinger",
+  "level": 4,
+  "ev": 6,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 7,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "Lightning spread increases by 1 square",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 3,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "lightning": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Galvanic Arc",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 7",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 lightning damage",
+          "tier2": "5 lightning damage; the lightning spreads 1 square",
+          "tier3": "7 lightning damage; the lightning spreads 2 squares"
+        },
+        {
+          "name": "Effect",
+          "effect": "The lightning's spread is the distance it arcs from a target to nearby enemies. Each enemy within that distance takes 2 lightning damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the sparkslinger is reduced to 0 Stamina, their loyalty collar explodes, dealing 1d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

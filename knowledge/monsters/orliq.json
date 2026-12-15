@@ -1,0 +1,79 @@
+{
+  "id": "orliq",
+  "name": "Orliq",
+  "level": 4,
+  "ev": 6,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1T",
+  "speed": 6,
+  "stamina": 8,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": -1,
+    "agility": 3,
+    "reason": 1,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Soul Prism",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "2 corruption damage; slide 2",
+          "tier2": "4 corruption damage; vertical slide 2",
+          "tier3": "6 corruption damage; vertical slide 2"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Imposing Energy",
+      "effects": [
+        {
+          "effect": "Any enemy who starts their turn with two or more orliq adjacent to them is slowed (EoT)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the orliq can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

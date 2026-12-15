@@ -1,0 +1,96 @@
+{
+  "id": "rival-shadow",
+  "name": "Rival Shadow",
+  "level": 2,
+  "ev": 16,
+  "role": "Ambusher",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 80,
+  "stability": 1,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Swift Serration",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage",
+          "tier2": "11 damage",
+          "tier3": "14 damage; <strong class=\"potency-value\">A&lt;2</strong> bleeding (save ends)"
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "The shadow can teleport up to 5 squares, then can attempt to hide."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Poison the Blade",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The shadow coats their weapon with poison. They gain an edge on their next strike, and any potency for that strike increases by 1."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Exploit Opening",
+      "effects": [
+        {
+          "effect": "The shadow deals an extra 5 damage to any bleeding target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the shadow chooses one creature within their line of effect. Both the shadow and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

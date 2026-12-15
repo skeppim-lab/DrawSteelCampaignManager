@@ -1,0 +1,65 @@
+{
+  "id": "wobalas",
+  "name": "Wobalas",
+  "level": 4,
+  "ev": 6,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 7,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "+2 damage bonus to strikes",
+  "characteristics": {
+    "might": 1,
+    "agility": 3,
+    "reason": 1,
+    "intuition": 2,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Despair Bolt",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 20",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 psychic damage",
+          "tier2": "5 psychic damage",
+          "tier3": "7 psychic damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target takes a bane on their next strike. If the target is winded, they have a double bane on their next strike instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

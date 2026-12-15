@@ -1,0 +1,62 @@
+{
+  "id": "soot-crow",
+  "name": "Soot Crow",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Elemental",
+    "High Elf"
+  ],
+  "size": "1T",
+  "speed": 7,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Heckle",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage; taunted (EoT)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the end of their turn, the soot crow ignores opportunity attacks from the target."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

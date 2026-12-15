@@ -1,0 +1,102 @@
+{
+  "id": "war-dog-mischievite",
+  "name": "War Dog Mischievite",
+  "level": 5,
+  "ev": 7,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 35,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 3,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Fuse-Iron Knives",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "Two creatures",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "5 damage",
+          "tier2": "7 damage",
+          "tier3": "8 damage; <strong class=\"potency-value\">R&lt;3</strong> the target is dazzled (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A dazzled target takes a bane on strikes and has line of effect only within 1 square."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Misdirection",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 3",
+      "target": "One ally or dazzled creature",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The mischievite swaps positions with the target. An ally targeted by this ability can make a free strike before or after being swapped."
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "The mischievite can use this ability as a triggered action when they are targeted by an ability. If they do, the swapped target becomes the new target of the triggering ability."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The mischievite doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the mischievite is reduced to 0 Stamina, their loyalty collar explodes, dealing 2d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

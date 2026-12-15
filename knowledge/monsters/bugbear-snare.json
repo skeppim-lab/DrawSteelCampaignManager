@@ -1,0 +1,65 @@
+{
+  "id": "bugbear-snare",
+  "name": "Bugbear Snare",
+  "level": 5,
+  "ev": 7,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Bugbear",
+    "Fey",
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1L",
+  "speed": 6,
+  "stamina": 9,
+  "stability": 2,
+  "freeStrike": 3,
+  "withCaptain": "+3 bonus to speed",
+  "characteristics": {
+    "might": 2,
+    "agility": 3,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Cut 'Em Low!",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 damage",
+          "tier2": "6 damage",
+          "tier3": "7 damage; <strong class=\"potency-value\">A&lt;3</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the snare started their turn hidden from the target, the target is automatically grabbed. A target grabbed this way or already grabbed by the snare can be vertical pushed up to 4 squares."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

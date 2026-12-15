@@ -1,0 +1,62 @@
+{
+  "id": "dwarf-hunter",
+  "name": "Dwarf Hunter",
+  "level": 1,
+  "ev": 3,
+  "role": "Support",
+  "organization": "Minion",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 6,
+  "stability": 1,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to Stamina",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Snaring Javelin",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage; pull 1",
+          "tier2": "2 damage; pull 2",
+          "tier3": "3 damage; pull 4"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

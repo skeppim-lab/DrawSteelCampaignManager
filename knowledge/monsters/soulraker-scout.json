@@ -1,0 +1,70 @@
+{
+  "id": "soulraker-scout",
+  "name": "Soulraker Scout",
+  "level": 7,
+  "ev": 9,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon",
+    "Soulraker"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 12,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 4,
+    "reason": 1,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Soul Stinger",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "3 poison damage",
+          "tier2": "6 poison damage; the scout can shift 1 square",
+          "tier3": "7 poison damage; the scout shifts up to 3 squares"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Abyssal Buzzing",
+      "effects": [
+        {
+          "effect": "Any enemy who starts their turn with two or more soulraker minions adjacent to them takes 3 sonic damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

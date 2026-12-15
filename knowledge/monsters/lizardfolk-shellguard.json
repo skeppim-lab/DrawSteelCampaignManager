@@ -1,0 +1,71 @@
+{
+  "id": "lizardfolk-shellguard",
+  "name": "Lizardfolk Shellguard",
+  "level": 1,
+  "ev": 3,
+  "role": "Defender",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Lizardfolk"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 6,
+  "stability": 1,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to Stamina",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Shield Smash",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target takes a bane on their next strike."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Reptilian Escape",
+      "effects": [
+        {
+          "effect": "While the shellguard has a tail, whenever they are grabbed, prone, slowed, or weakened, they can lose their tail to immediately end that condition, then shift up to 2 squares."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

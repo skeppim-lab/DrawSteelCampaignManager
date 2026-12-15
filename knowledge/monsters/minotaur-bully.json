@@ -1,0 +1,70 @@
+{
+  "id": "minotaur-bully",
+  "name": "Minotaur Bully",
+  "level": 8,
+  "ev": 10,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Accursed",
+    "Humanoid",
+    "Minotaur"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 14,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "+3 damage bonus to strikes",
+  "characteristics": {
+    "might": 4,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 3,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Javelin and Bellow",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2 or ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "9 damage; <strong class=\"potency-value\">I&lt;4</strong> taunted (EoT) or frightened of all minotaurs (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Minotaur Sense",
+      "effects": [
+        {
+          "effect": "The bully can't obtain less than a tier 2 outcome when making tests to navigate, search, or seek."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

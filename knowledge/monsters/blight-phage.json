@@ -1,0 +1,108 @@
+{
+  "id": "blight-phage",
+  "name": "Blight Phage",
+  "level": 7,
+  "ev": 9,
+  "role": "Controller",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "3",
+  "speed": 6,
+  "stamina": 40,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 4,
+    "intuition": 2,
+    "presence": 4
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Blight Pus",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "7 corruption damage",
+          "tier2": "10 corruption damage",
+          "tier3": "11 corruption damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "A puddle of blight—digested soul juice—covers the ground in the target's square, which is affected as if by Seeping Blight (see the Level 7+ Demon Malice feature)."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Blight Rain",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "5 cube within 1",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Special",
+          "effect": "The blight phage must create the cube beneath themself."
+        },
+        {
+          "name": "Effect",
+          "effect": "The blight phage spins and sheds corruptive blight to fill the area, which is treated as if affected by Seeping Blight."
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "The blight phage chooses three 2 cube areas within 10 squares of the phage. Each area is covered with blight and treated as if affected by Seeping Blight."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the blight phage is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the blight phage can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

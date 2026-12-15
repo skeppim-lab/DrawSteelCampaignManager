@@ -1,0 +1,96 @@
+{
+  "id": "rival-shadow-2",
+  "name": "Rival Shadow",
+  "level": 5,
+  "ev": 28,
+  "role": "Ambusher",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 140,
+  "stability": 1,
+  "freeStrike": 7,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 3,
+    "reason": 1,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Ambuscade",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "10 damage",
+          "tier2": "15 damage; <strong class=\"potency-value\">A&lt;2</strong> bleeding (save ends)",
+          "tier3": "18 damage; <strong class=\"potency-value\">A&lt;3</strong> bleeding (save ends)"
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "The shadow can teleport up to 6 squares, then can attempt to hide."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Poison the Blade",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The shadow coats their weapon with poison. They gain an edge on their next strike, and any potency for that strike increases by 1."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Exploit Opening",
+      "effects": [
+        {
+          "effect": "The shadow deals an extra 7 damage to any bleeding target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the shadow chooses one creature within their line of effect. Both the shadow and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

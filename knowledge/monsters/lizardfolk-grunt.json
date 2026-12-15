@@ -1,0 +1,67 @@
+{
+  "id": "lizardfolk-grunt",
+  "name": "Lizardfolk Grunt",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Lizardfolk"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Snap and Toss",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage; slide 2",
+          "tier3": "3 damage; slide 2"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Reptilian Escape",
+      "effects": [
+        {
+          "effect": "While the grunt has a tail, whenever they are grabbed, prone, slowed, or weakened, they can lose their tail to immediately end that condition, then shift up to 2 squares."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

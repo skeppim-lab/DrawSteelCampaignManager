@@ -1,0 +1,70 @@
+{
+  "id": "time-raider-myriad",
+  "name": "Time Raider Myriad",
+  "level": 3,
+  "ev": 5,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Time Raider"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 8,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "+1 damage bonus to strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 2,
+    "intuition": 1,
+    "presence": 1
+  },
+  "immunities": {
+    "psychic": 3
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Fifth Fist",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Psionic",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage; slide 1",
+          "tier2": "5 damage; slide 2",
+          "tier3": "6 damage; slide 3, prone"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Foresight",
+      "effects": [
+        {
+          "effect": "The myriad doesn't take a bane on strikes against creatures with concealment."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "dwarf-axethrower",
+  "name": "Dwarf Axethrower",
+  "level": 1,
+  "ev": 3,
+  "role": "Defender",
+  "organization": "Minion",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 7,
+  "stability": 2,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to Stamina",
+  "characteristics": {
+    "might": 1,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Whistling Axes",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage; one ally adjacent to the target can make a free strike"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target can't use triggered actions until the start of the next round."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

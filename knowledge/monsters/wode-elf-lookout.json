@@ -1,0 +1,77 @@
+{
+  "id": "wode-elf-lookout",
+  "name": "Wode Elf Lookout",
+  "level": 1,
+  "ev": 3,
+  "role": "Support",
+  "organization": "Minion",
+  "keywords": [
+    "Fey",
+    "Humanoid",
+    "Wode Elf"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Longbow",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 8",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "There!",
+      "effects": [
+        {
+          "effect": "Any wode elf within 5 squares of the lookout can make ranged strikes as if occupying the lookout's space."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Masking Glamor",
+      "effects": [
+        {
+          "effect": "Abilities targeting the lookout that would take a bane from cover or concealment have a double bane instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

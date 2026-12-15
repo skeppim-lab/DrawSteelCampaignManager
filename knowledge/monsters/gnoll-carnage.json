@@ -1,0 +1,166 @@
+{
+  "id": "gnoll-carnage",
+  "name": "Gnoll Carnage",
+  "level": 2,
+  "ev": 16,
+  "role": "",
+  "organization": "Leader",
+  "keywords": [
+    "Abyssal",
+    "Gnoll"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 100,
+  "stability": 1,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 3,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Shrapnel Whip",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "8 damage; <strong class=\"potency-value\">A&lt;1</strong> bleeding (save ends)",
+          "tier2": "11 damage; <strong class=\"potency-value\">A&lt;2</strong> bleeding (save ends)",
+          "tier3": "14 damage; <strong class=\"potency-value\">A&lt;3</strong> bleeding and dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "An ally targeted by this ability ignores the damage and can make a free strike."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Carnage's Cackletongue",
+      "cost": "4 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "5 burst",
+      "target": "Self and each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target deals an extra 3 damage with their next strike until the start of the carnage's next turn. If any target hasn't used their own Cackletongue maneuver on this turn, they can use it immediately at no cost."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Rampage",
+      "effects": [
+        {
+          "effect": "Whenever a non-minion ally within 5 squares of the carnage is reduced to 0 Stamina, the carnage can move up to their speed, then can either make a melee free strike against two creatures or use Shrapnel Whip against one creature."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "End Effect",
+      "effects": [
+        {
+          "effect": "At the end of each of their turns, the carnage can take 5 damage to end one effect on them that can be ended by a saving throw. This damage can't be reduced in any way."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Endless Hunger",
+      "effects": [
+        {
+          "effect": "If the carnage is reduced to 0 Stamina while there are still gnolls on the encounter map, one gnoll on the map is transformed into a gnoll carnage, keeping their current Stamina."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Call Up From the Abyss",
+      "ability_type": "Villain Action 1",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "-",
+      "distance": "Ranged 10",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The carnage summons four abyssal hyenas into unoccupied spaces within distance."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Edacity",
+      "ability_type": "Villain Action 2",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "-",
+      "distance": "10 burst",
+      "target": "Self and three allies",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target moves up to their speed and can make a free strike. Any creature damaged by one of these free strikes who has <strong class=\"potency-value\">M&lt;2</strong> is knocked prone."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Deepest Wounds",
+      "ability_type": "Villain Action 3",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "-",
+      "distance": "5 burst",
+      "target": "Each winded enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The carnage's eyes and all exposed blood within distance glow bright red. Each target makes a **Presence test**.",
+          "tier1": "The target can't regain Stamina until the end of the encounter.",
+          "tier2": "The target can't regain Stamina (save ends).",
+          "tier3": "No effect"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the end of the encounter, all gnolls have a double edge on power rolls that target a winded enemy."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "wode-elf-chirurgeon",
+  "name": "Wode Elf Chirurgeon",
+  "level": 2,
+  "ev": 8,
+  "role": "Harrier",
+  "organization": "Platoon",
+  "keywords": [
+    "Fey",
+    "Humanoid",
+    "Wode Elf"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 40,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Wild Ax",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage; push 1",
+          "tier2": "9 damage; push 3",
+          "tier3": "12 damage; push 5"
+        },
+        {
+          "name": "Effect",
+          "effect": "The chirurgeon can make a ranged free strike before using this ability."
+        },
+        {
+          "cost": "5 Malice",
+          "effect": "The chirurgeon uses this ability again."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "The Wode Protects Us",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "Self and three allies",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target can teleport up to 10 squares to a space that has cover or concealment."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Masking Glamor",
+      "effects": [
+        {
+          "effect": "Abilities targeting the chirurgeon that would take a bane from cover or concealment have a double bane instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

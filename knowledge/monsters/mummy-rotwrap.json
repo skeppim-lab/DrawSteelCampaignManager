@@ -1,0 +1,67 @@
+{
+  "id": "mummy-rotwrap",
+  "name": "Mummy Rotwrap",
+  "level": 7,
+  "ev": 9,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Mummy",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 15,
+  "stability": 1,
+  "freeStrike": 4,
+  "withCaptain": "+3 bonus to melee distance",
+  "characteristics": {
+    "might": 4,
+    "agility": -2,
+    "reason": -2,
+    "intuition": 1,
+    "presence": -2
+  },
+  "immunities": {
+    "corruption": 7,
+    "poison": 7
+  },
+  "weaknesses": {
+    "fire": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Fetid Wrappings",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "4 damage",
+          "tier2": "7 damage; pull 1",
+          "tier3": "8 damage; pull 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each ally gains an edge on strikes made against the target until the end of the round."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

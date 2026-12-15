@@ -1,0 +1,96 @@
+{
+  "id": "animal-swarm",
+  "name": "Animal Swarm",
+  "level": 1,
+  "ev": 12,
+  "role": "Hexer",
+  "organization": "Elite",
+  "keywords": [
+    "Animal",
+    "Swarm"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 1,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": -2,
+    "agility": 1,
+    "reason": -3,
+    "intuition": 2,
+    "presence": -3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Flurry",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "9 damage; pull 1",
+          "tier3": "12 damage; pull 2"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the target is pulled into the animal swarm, that forced movement deals damage only at the Director's determination."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Swarm",
+      "effects": [
+        {
+          "effect": "The animal swarm can move through spaces as if they were a size 1M creature, and can occupy other creatures' spaces. At the start of each of the animal swarm's turns, they can make a free strike against each creature whose space they share."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Impede",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "1 aura",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain for enemies until the start of the animal swarm's next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Nature's Spirit",
+      "effects": [
+        {
+          "effect": "While outdoors or in a natural environment, the animal swarm can negate a bane on their abilities or turn a double bane into a bane."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

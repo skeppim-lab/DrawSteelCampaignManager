@@ -1,0 +1,78 @@
+{
+  "id": "wode-elf-scout",
+  "name": "Wode Elf Scout",
+  "level": 1,
+  "ev": 3,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Fey",
+    "Humanoid",
+    "Wode Elf"
+  ],
+  "size": "1M",
+  "speed": 10,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Daggers",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Into the Green",
+      "effects": [
+        {
+          "effect": "The scout can attempt to hide at the end of each of their turns."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Masking Glamor",
+      "effects": [
+        {
+          "effect": "Abilities targeting the scout that would take a bane from cover or concealment have a double bane instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

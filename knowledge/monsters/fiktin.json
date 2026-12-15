@@ -1,0 +1,98 @@
+{
+  "id": "fiktin",
+  "name": "Fiktin",
+  "level": 5,
+  "ev": 7,
+  "role": "Ambusher",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 35,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 1,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Violent Transformation",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 corruption damage",
+          "tier2": "6 corruption damage",
+          "tier3": "7 corruption damage; <strong class=\"potency-value\">I&lt;3</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The fiktin violently changes shape, dealing an extra 6 damage to any target they were hidden from with their Aggressive Mimicry ability."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Aggressive Mimicry",
+      "cost": "1 Malice",
+      "keywords": [
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The fiktin transforms into a mundane object of their size or smaller and is automatically hidden. They can revert to their true form as a free maneuver."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the fiktin is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the fiktin can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

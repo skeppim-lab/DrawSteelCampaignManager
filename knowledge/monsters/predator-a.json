@@ -1,0 +1,101 @@
+{
+  "id": "predator-a",
+  "name": "Predator A",
+  "level": 1,
+  "ev": 12,
+  "role": "Brute",
+  "organization": "Elite",
+  "keywords": [
+    "Animal"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 80,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": -2,
+    "intuition": 1,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Natural Weapon",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage",
+          "tier2": "10 damage; <strong class=\"potency-value\">M&lt;1</strong> prone",
+          "tier3": "13 damage; <strong class=\"potency-value\">M&lt;1</strong> prone"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ready to Strike",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The predator assesses their environment or lets loose a threatening roar and gains an edge on their next strike."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Quick Strike",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "The triggering creature or object",
+      "trigger": "A creature or object comes within distance.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The predator makes a free strike against the target. If the predator was hidden from the target, the strike deals an extra 3 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Nature's Spirit",
+      "effects": [
+        {
+          "effect": "While outdoors or in a natural environment, the predator can negate a bane on their abilities or turn a double bane into a bane."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

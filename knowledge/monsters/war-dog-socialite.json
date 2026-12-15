@@ -1,0 +1,74 @@
+{
+  "id": "war-dog-socialite",
+  "name": "War Dog Socialite",
+  "level": 10,
+  "ev": 12,
+  "role": "Hexer",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 14,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 2,
+    "reason": 4,
+    "intuition": 3,
+    "presence": 5
+  },
+  "immunities": {
+    "psychic": 10
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Call to Self-Sabotage",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Psionic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "The target makes a free strike (tier 1 result) against themself",
+          "tier2": "The target makes a free strike (tier 2 result) against themself",
+          "tier3": "The target makes a free strike (tier 3 result) against themself"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target takes an extra 5 damage for each surge they have."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the socialite is reduced to 0 Stamina, their loyalty collar explodes, dealing 3d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

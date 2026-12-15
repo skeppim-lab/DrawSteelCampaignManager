@@ -1,0 +1,94 @@
+{
+  "id": "vampire-spawn",
+  "name": "Vampire Spawn",
+  "level": 4,
+  "ev": 6,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Undead",
+    "Vampire"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 30,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 3,
+    "reason": -1,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Exsanguinating Bite",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "5 damage",
+          "tier2": "7 corruption damage; <strong class=\"potency-value\">M&lt;2</strong> bleeding (save ends)",
+          "tier3": "9 corruption damage; <strong class=\"potency-value\">M&lt;3</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The vampire spawn regains Stamina equal to any corruption damage dealt."
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "The target takes an additional 3 corruption damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Vampiric Celerity",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The vampire spawn can shift 1 square, then move up to their speed. The next ability the vampire uses before the start of their next turn gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Unslakable Bloodthirst",
+      "effects": [
+        {
+          "effect": "The vampire spawn has speed 10 while any creature within 10 squares of them is bleeding. The vampire spawn must use Exsanguinating Bite against a bleeding creature on their turn if they are able to."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "skeleton-knight",
+  "name": "Skeleton Knight",
+  "level": 10,
+  "ev": 12,
+  "role": "Defender",
+  "organization": "Minion",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 17,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 3,
+    "agility": 5,
+    "reason": -2,
+    "intuition": 4,
+    "presence": -2
+  },
+  "immunities": {
+    "corruption": 10,
+    "poison": 10
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Four Swords Swing",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "9 damage; the target can't shift (EoT)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Bitter Bones",
+      "effects": [
+        {
+          "effect": "If the knight is reduced to 0 Stamina, their bones collapse to fill their space with an impassable barrier. Any enemy who comes adjacent to the barrier for the first time in a round or starts their turn there takes 5 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "More Swings",
+      "effects": [
+        {
+          "effect": "Whenever the knight makes a free strike, they can make two free strikes instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "minotaur-lackey",
+  "name": "Minotaur Lackey",
+  "level": 8,
+  "ev": 10,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Accursed",
+    "Humanoid",
+    "Minotaur"
+  ],
+  "size": "2",
+  "speed": 8,
+  "stamina": 13,
+  "stability": 2,
+  "freeStrike": 3,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": 3,
+    "agility": 4,
+    "reason": 0,
+    "intuition": 1,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Horn Vault",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "3 damage",
+          "tier2": "6 damage; slide 1",
+          "tier3": "8 damage; slide 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target who is force moved into an obstacle and has <strong class=\"potency-value\">M&lt;3</strong> is bleeding (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Minotaur Sense",
+      "effects": [
+        {
+          "effect": "The lackey can't obtain less than a tier 2 outcome when making tests to navigate, search, or seek."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

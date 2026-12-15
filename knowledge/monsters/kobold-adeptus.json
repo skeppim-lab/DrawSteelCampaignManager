@@ -1,0 +1,96 @@
+{
+  "id": "kobold-adeptus",
+  "name": "Kobold Adeptus",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 2,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Shocking Bolt",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 lightning damage",
+          "tier2": "6 lightning damage",
+          "tier3": "7 lightning damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "While the target is adjacent to any enemy, the adeptus gains an edge on this ability. Each enemy adjacent to the target takes 2 lighting damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Arcane Telum",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 15",
+      "target": "Three creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "6 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "This ability ignores banes, double banes, and damage immunity."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the adeptus has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

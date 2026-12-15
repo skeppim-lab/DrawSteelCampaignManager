@@ -1,0 +1,115 @@
+{
+  "id": "izyak",
+  "name": "Izyak",
+  "level": 10,
+  "ev": 12,
+  "role": "Controller",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 55,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 5,
+    "intuition": 2,
+    "presence": 4
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "teleport"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Nostalgic Wanderlust",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Psionic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "9 psychic damage; <strong class=\"potency-value\">R&lt;3</strong> restrained (save ends)",
+          "tier2": "12 psychic damage; <strong class=\"potency-value\">R&lt;4</strong> restrained (save ends)",
+          "tier3": "14 psychic damage; <strong class=\"potency-value\">R&lt;5</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The izyak can slide any target restrained this way up to 3 squares."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "The izyak can vertical slide any target restrained this way up to 6 squares instead. A target left in midair doesn't fall until the restrained condition ends."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ruinous Temptation",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Psionic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "4 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "4 psychic damage; <strong class=\"potency-value\">I&lt;3</strong> dazed (save ends)",
+          "tier2": "7 psychic damage; <strong class=\"potency-value\">I&lt;4</strong> dazed (save ends)",
+          "tier3": "9 psychic damage; <strong class=\"potency-value\">I&lt;5</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Any target dazed this way must use a move action to move their speed toward the izyak on their next turn."
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "The area increases to a 6 cube."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the izyak is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the izyak can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

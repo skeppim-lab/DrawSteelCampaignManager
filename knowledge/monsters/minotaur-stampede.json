@@ -1,0 +1,74 @@
+{
+  "id": "minotaur-stampede",
+  "name": "Minotaur Stampede",
+  "level": 10,
+  "ev": 12,
+  "role": "Defender",
+  "organization": "Minion",
+  "keywords": [
+    "Accursed",
+    "Humanoid",
+    "Minotaur",
+    "Swarm"
+  ],
+  "size": "4",
+  "speed": 8,
+  "stamina": 17,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 5,
+    "agility": 5,
+    "reason": 0,
+    "intuition": 2,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Bull Rush",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "4 damage",
+          "tier2": "7 damage; prone",
+          "tier3": "9 damage; prone; <strong class=\"potency-value\">M&lt;5</strong> can't stand (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "If this ability is used as part of the Charge main action, each creature the stampede moves through who has <strong class=\"potency-value\">M&lt;4</strong> is knocked prone."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Swarm",
+      "effects": [
+        {
+          "effect": "The stampede can move through spaces as if they were a size 2 creature, and can occupy other creatures' spaces. At the start of each of the stampede's turns, they can make a free strike against each creature whose space they share."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

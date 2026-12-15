@@ -1,0 +1,74 @@
+{
+  "id": "angulotl-dart",
+  "name": "Angulotl Dart",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Angulotl",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+4 bonus to ranged distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 1,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {
+    "poison": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Poison Dart",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 8",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 poison damage",
+          "tier2": "4 poison damage",
+          "tier3": "5 poison damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The dart gains an edge on this ability against any target who has less than full Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Toxiferous",
+      "effects": [
+        {
+          "effect": "Whenever an adjacent enemy grabs the dart or uses a melee ability against them, that enemy takes 1 poison damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "rival-tactician-4",
+  "name": "Rival Tactician",
+  "level": 10,
+  "ev": 48,
+  "role": "Artillery",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 220,
+  "stability": 2,
+  "freeStrike": 10,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 5,
+    "agility": 2,
+    "reason": 4,
+    "intuition": 0,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Forward Assault",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "15 damage",
+          "tier2": "21 damage; <strong class=\"potency-value\">A&lt;4</strong> prone and can't stand (EoT)",
+          "tier3": "25 damage; prone; <strong class=\"potency-value\">A&lt;5</strong> can't stand (EoT)"
+        },
+        {
+          "cost": "5 Malice",
+          "effect": "Two allies within distance move up to their speed and can use a signature ability that has a double edge."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Guardian From Afar",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "One creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "10 damage; <strong class=\"potency-value\">M&lt;3</strong> weakened (save ends)",
+          "tier2": "16 damage; <strong class=\"potency-value\">M&lt;4</strong> weakened (save ends)",
+          "tier3": "20 damage; <strong class=\"potency-value\">M&lt;5</strong> weakened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each ally in the area regains 10 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Battlefield Control",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 10",
+      "target": "The triggering enemy",
+      "trigger": "An enemy within distance willingly moves.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "At any point during the movement, the tactician and one ally within distance can use a signature ability against the target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the tactician chooses one creature within their line of effect. Both the tactician and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

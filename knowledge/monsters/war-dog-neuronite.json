@@ -1,0 +1,104 @@
+{
+  "id": "war-dog-neuronite",
+  "name": "War Dog Neuronite",
+  "level": 1,
+  "ev": 3,
+  "role": "Defender",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 20,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "psychic": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Synlirii Grafts",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Psionic"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 psychic damage; vertical slide 1",
+          "tier2": "2 psychic damage; vertical slide 2",
+          "tier3": "3 psychic damage; vertical slide 3"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Posthumous Promotion",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One war dog",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "If the target has a loyalty collar, they are reduced to 0 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "The Voice",
+      "cost": "1 Malice",
+      "keywords": [
+        "Area",
+        "Psionic"
+      ],
+      "usage": "Maneuver",
+      "distance": "5 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The neuronite chooses one ally within 10 squares. Each target is either taunted by the ally, or the ally has damage immunity 3 whenever any target makes a strike against them (the neuronite's choice). Either effect lasts until the start of the neuronite's next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the neuronite is reduced to 0 Stamina, their loyalty collar explodes, dealing 1d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

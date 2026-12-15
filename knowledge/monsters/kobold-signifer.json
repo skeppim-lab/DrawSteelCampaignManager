@@ -1,0 +1,101 @@
+{
+  "id": "kobold-signifer",
+  "name": "Kobold Signifer",
+  "level": 1,
+  "ev": 3,
+  "role": "Support",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Signum",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "One ally within 10 squares of the signifer can shift up to their speed if they end that shift adjacent to an ally."
+        },
+        {
+          "cost": "2+ Malice",
+          "effect": "One additional ally can shift for each 2 Malice spent."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Glory to the Legion",
+      "cost": "5 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "5 burst",
+      "target": "Each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target regains 5 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the signifer has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Upholding High Standards",
+      "effects": [
+        {
+          "effect": "Any ally who starts their turn within 5 squares of the signifer gains a +2 bonus to speed and a +2 damage bonus to strikes until the end of their turn. Additionally, if the signifer is killed, any kobold minion can enter their space during the same encounter to retrieve the signum battle standard they carry (no action required) and replace their stat block with the signifer stat block."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

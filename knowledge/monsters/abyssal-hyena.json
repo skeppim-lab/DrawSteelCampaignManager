@@ -1,0 +1,68 @@
+{
+  "id": "abyssal-hyena",
+  "name": "Abyssal Hyena",
+  "level": 2,
+  "ev": 4,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Animal",
+    "Gnoll"
+  ],
+  "size": "1M",
+  "speed": 8,
+  "stamina": 7,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": -3,
+    "intuition": 0,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Snapjaw",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage",
+          "tier2": "4 damage",
+          "tier3": "6 damage; grabbed"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Snap",
+      "effects": [
+        {
+          "effect": "When the abyssal hyena is reduced to 0 Stamina, they can make a melee free strike before dying."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

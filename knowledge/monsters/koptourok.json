@@ -1,0 +1,97 @@
+{
+  "id": "koptourok",
+  "name": "Koptourok",
+  "level": 7,
+  "ev": 9,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 4,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": -1
+  },
+  "immunities": {
+    "corruption": 7,
+    "poison": 7
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Choking Grasp",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "7 damage; <strong class=\"potency-value\">M&lt;2</strong> grabbed",
+          "tier2": "10 damage; <strong class=\"potency-value\">M&lt;3</strong> grabbed",
+          "tier3": "11 damage; <strong class=\"potency-value\">M&lt;4</strong> grabbed"
+        },
+        {
+          "name": "Effect",
+          "effect": "A creature grabbed this way is suffocating. The koptourok can have up to two creatures grabbed at once."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Inhale",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "5 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "Pull 3; <strong class=\"potency-value\">M&lt;2</strong> 5 corruption damage",
+          "tier2": "Pull 5; <strong class=\"potency-value\">M&lt;3</strong> 5 corruption damage",
+          "tier3": "Pull 7; <strong class=\"potency-value\">M&lt;4</strong> 5 corruption damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "This ability gains an edge against any target grabbed by the koptourok. If one or more targets are pulled adjacent to the koptourok, the koptourok can fly until the end of the encounter."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Exhale",
+      "effects": [
+        {
+          "effect": "The first time the koptourok is made winded by damage that isn't fire damage or holy damage, each enemy within 3 squares of them takes 8 corruption damage. Any enemy who takes this damage and has <strong class=\"potency-value\">M&lt;3</strong> is also weakened (save ends)"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "time-raider-archon",
+  "name": "Time Raider Archon",
+  "level": 3,
+  "ev": 5,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Time Raider"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 7,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+1 damage bonus to strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 1,
+    "presence": -1
+  },
+  "immunities": {
+    "psychic": 3
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Brutal Flail",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Psionic",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage; one ally can make a free strike against the target"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Foresight",
+      "effects": [
+        {
+          "effect": "The archon doesn't take a bane on strikes against creatures with concealment."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

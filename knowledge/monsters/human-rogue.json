@@ -1,0 +1,75 @@
+{
+  "id": "human-rogue",
+  "name": "Human Rogue",
+  "level": 1,
+  "ev": 3,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Human",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {
+    "corruption": 1,
+    "psychic": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Concealed Dagger",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or Ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the rogue is disguised or hidden when they use this ability, it deals an extra 3 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Supernatural Insight",
+      "effects": [
+        {
+          "effect": "The rogue ignores concealment if it's granted by a supernatural effect."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

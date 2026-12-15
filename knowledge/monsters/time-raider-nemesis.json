@@ -1,0 +1,99 @@
+{
+  "id": "time-raider-nemesis",
+  "name": "Time Raider Nemesis",
+  "level": 3,
+  "ev": 10,
+  "role": "Harrier",
+  "organization": "Platoon",
+  "keywords": [
+    "Humanoid",
+    "Time Raider"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 50,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {
+    "psychic": 3
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Golden Scythe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Psionic",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage; pull 1",
+          "tier2": "10 damage; pull 2",
+          "tier3": "13 damage; pull 3; <strong class=\"potency-value\">A&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "This ability can target creatures on parallel planes of existence and pull them onto the nemesis's plane."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Kinetic Crush",
+      "cost": "2 Malice",
+      "keywords": [
+        "Psionic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 psychic damage; <strong class=\"potency-value\">M&lt;0</strong> slowed (save ends)",
+          "tier2": "10 psychic damage; <strong class=\"potency-value\">M&lt;1</strong> slowed (save ends)",
+          "tier3": "13 psychic damage; <strong class=\"potency-value\">M&lt;2</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Any creature slowed this way takes 2 damage for each square they move or are force moved until that condition ends."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Foresight",
+      "effects": [
+        {
+          "effect": "The nemesis doesn't take a bane on strikes against creatures with concealment."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

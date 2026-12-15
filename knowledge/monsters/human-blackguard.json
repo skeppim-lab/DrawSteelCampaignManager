@@ -1,0 +1,174 @@
+{
+  "id": "human-blackguard",
+  "name": "Human Blackguard",
+  "level": 1,
+  "ev": 12,
+  "role": "",
+  "organization": "Leader",
+  "keywords": [
+    "Human",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 80,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 2,
+    "psychic": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Zweihander Swing",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 damage; <strong class=\"potency-value\">M&lt;1</strong> slowed (save ends)",
+          "tier2": "6 damage; <strong class=\"potency-value\">M&lt;2</strong> slowed (save ends)",
+          "tier3": "8 damage; <strong class=\"potency-value\">M&lt;3</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "One ally within 10 squares can make a free strike."
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "One ally within 10 squares can use their signature ability instead."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "You!",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One enemy",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target is marked until the start of the blackguard's next turn. The blackguard and each of their allies gain an edge on abilities used against targets marked by the blackguard."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "End Effect",
+      "effects": [
+        {
+          "effect": "At the end of each of their turns, the blackguard can take 5 damage to end one effect on them that can be ended by a saving throw. This damage can't be reduced in any way."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Supernatural Insight",
+      "effects": [
+        {
+          "effect": "The blackguard ignores concealment if it's granted by a supernatural effect."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Parry!",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "Self or one ally",
+      "trigger": "A creature makes a strike against the blackguard or an ally adjacent to them.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The damage is halved."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Advance!",
+      "ability_type": "Villain Action 1",
+      "keywords": [
+        "-"
+      ],
+      "usage": "-",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The blackguard shifts up to their speed. During or after this movement, they can use their Zweihander Swing twice."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Back!",
+      "ability_type": "Villain Action 2",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "-",
+      "distance": "5 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The blackguard slides each target up to 5 squares."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "I Can Throw My Blade and So Should You!",
+      "ability_type": "Villain Action 3",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "-",
+      "distance": "3 cube within 5",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The blackguard uses their Zweihander Swing against each target. Each ally within 5 squares of the area can then make a free strike against a target (one target per ally)."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "force-of-earth",
+  "name": "Force Of Earth",
+  "level": 3,
+  "ev": 20,
+  "role": "Brute",
+  "organization": "Elite",
+  "keywords": [
+    "Elemental"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 132,
+  "stability": 2,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": -1,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "burrow"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Slam Into Dirt",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "8 damage",
+          "tier2": "12 damage; <strong class=\"potency-value\">M&lt;1</strong> restrained (save ends)",
+          "tier3": "15 damage; <strong class=\"potency-value\">M&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target's space is difficult terrain."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Convocation of Quartz",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "Self or one elemental",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Until the start of the force's next turn, any melee strike made against the target takes a bane if it doesn't already have a bane or double bane."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "Until the end of the encounter, the target grows a carapace of stone. They have a +3 bonus to stability and gain 15 temporary Stamina."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Break Armor",
+      "cost": "1 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The force takes damage.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The force halves the damage, and has damage weakness 3 and a +3 bonus to speed until the end of the encounter. This damage weakness increases by 3 each time the force uses this ability in the same encounter."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Fickle and Free",
+      "effects": [
+        {
+          "effect": "The force can't be restrained, slowed, or knocked prone, and they ignore difficult terrain."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Primordial Strength",
+      "effects": [
+        {
+          "effect": "The force's strikes gain a +6 damage bonus against objects."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Stone Swim",
+      "effects": [
+        {
+          "effect": "The force can burrow through stone, but can't drag other creatures underground when they do so."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

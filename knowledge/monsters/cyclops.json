@@ -1,0 +1,70 @@
+{
+  "id": "cyclops",
+  "name": "Cyclops",
+  "level": 10,
+  "ev": 12,
+  "role": "Controller",
+  "organization": "Minion",
+  "keywords": [
+    "Giant",
+    "Ogre"
+  ],
+  "size": "3",
+  "speed": 6,
+  "stamina": 14,
+  "stability": 5,
+  "freeStrike": 4,
+  "withCaptain": "+4 bonus to speed",
+  "characteristics": {
+    "might": 5,
+    "agility": -1,
+    "reason": -1,
+    "intuition": 3,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Wild Slam",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each enemy and object in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "3 damage; <strong class=\"potency-value\">A&lt;3</strong> 3 damage",
+          "tier2": "6 damage; push 3; <strong class=\"potency-value\">A&lt;4</strong> 4 damage",
+          "tier3": "7 damage; prone; <strong class=\"potency-value\">A&lt;5</strong> 5 damage and restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The cyclops automatically treats their initial power roll as a 17. They can still roll to determine if they score a critical hit."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Limited Vision",
+      "effects": [
+        {
+          "effect": "The cyclops has line of effect only within 3 squares. Whenever the cyclops takes damage from a ranged ability, they can move up to 3 squares toward the source of the damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

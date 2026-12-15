@@ -1,0 +1,68 @@
+{
+  "id": "goblin-runner",
+  "name": "Goblin Runner",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": -2,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Club Charge",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The runner doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

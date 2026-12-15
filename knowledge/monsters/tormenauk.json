@@ -1,0 +1,106 @@
+{
+  "id": "tormenauk",
+  "name": "Tormenauk",
+  "level": 6,
+  "ev": 8,
+  "role": "Brute",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 45,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Many Maws",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "7 damage",
+          "tier2": "9 damage",
+          "tier3": "11 damage; grabbed, and the target takes a bane on the Escape Grab maneuver"
+        },
+        {
+          "name": "Effect",
+          "effect": "Any target grabbed this way takes 4 psychic damage at the start of each of the tormenauk's turns."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Agony Wail",
+      "cost": "5 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "4 psychic damage; <strong class=\"potency-value\">I&lt;1</strong> dazed (save ends)",
+          "tier2": "6 psychic damage; <strong class=\"potency-value\">I&lt;2</strong> dazed (save ends)",
+          "tier3": "8 psychic damage; <strong class=\"potency-value\">I&lt;3</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The potency increases by 1 if the target is grabbed by the tormenauk."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the tormenauk is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the tormenauk can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

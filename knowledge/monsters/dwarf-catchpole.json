@@ -1,0 +1,63 @@
+{
+  "id": "dwarf-catchpole",
+  "name": "Dwarf Catchpole",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 7,
+  "stability": 2,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to Stamina",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Maul",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage; grabbed or prone"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the target is restrained, they take an extra 2 damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

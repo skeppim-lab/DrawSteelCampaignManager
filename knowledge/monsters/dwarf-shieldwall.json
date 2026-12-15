@@ -1,0 +1,93 @@
+{
+  "id": "dwarf-shieldwall",
+  "name": "Dwarf Shieldwall",
+  "level": 3,
+  "ev": 10,
+  "role": "Defender",
+  "organization": "Platoon",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 72,
+  "stability": 4,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Wide Axe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage; slide 1",
+          "tier2": "10 damage; slide 1",
+          "tier3": "13 damage; slide 1"
+        },
+        {
+          "name": "Effect",
+          "effect": "The shieldwall can shift 1 square to remain adjacent to the target. A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "This ability targets one additional target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Intercepting Shield",
+      "cost": "1 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "A creature makes a strike against an ally adjacent to the shieldwall.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The shieldwall becomes the target of the triggering strike and halves the damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Call to the Wall",
+      "effects": [
+        {
+          "effect": "Whenever a creature deals damage to or takes damage from the shieldwall, the shieldwall can make that creature taunted until the end of the creature's next turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

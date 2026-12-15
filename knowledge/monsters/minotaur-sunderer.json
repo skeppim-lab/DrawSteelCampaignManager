@@ -1,0 +1,143 @@
+{
+  "id": "minotaur-sunderer",
+  "name": "Minotaur Sunderer",
+  "level": 3,
+  "ev": 20,
+  "role": "Brute",
+  "organization": "Elite",
+  "keywords": [
+    "Accursed",
+    "Humanoid",
+    "Minotaur"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 120,
+  "stability": 2,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 2,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Spiked Maul",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "8 damage; pull 1",
+          "tier2": "12 damage; pull 2",
+          "tier3": "15 damage; pull 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target pulled adjacent to the sunderer is automatically grabbed."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Fearsome Bay",
+      "cost": "5 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Main action",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "<strong class=\"potency-value\">I&lt;0</strong> frightened (save ends)",
+          "tier2": "<strong class=\"potency-value\">I&lt;1</strong> frightened (save ends)",
+          "tier3": "<strong class=\"potency-value\">I&lt;2</strong> frightened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the end of their next turn, the minotaur has damage immunity 2 and deals an extra 5 damage with strikes."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Disemboweling Horns",
+      "cost": "3 Malice",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 2",
+      "target": "One creature",
+      "effects": [
+        {
+          "name": "Special",
+          "effect": "The target must be grabbed by the sunderer."
+        },
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 damage; <strong class=\"potency-value\">M&lt;0</strong> bleeding (save ends)",
+          "tier2": "8 damage; <strong class=\"potency-value\">M&lt;1</strong> bleeding (save ends)",
+          "tier3": "9 damage; <strong class=\"potency-value\">M&lt;2</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "While bleeding this way, the target takes 1d6 damage at the start of each of their turns."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Retaliatory Strike",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 6",
+      "target": "The triggering creature",
+      "trigger": "A creature within distance deals damage to the sunderer.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The sunderer uses the Charge main action and Spiked Maul against the target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Minotaur Sense",
+      "effects": [
+        {
+          "effect": "The sunderer can't obtain less than a tier 2 outcome when making tests to navigate, search, or seek."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

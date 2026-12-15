@@ -1,0 +1,71 @@
+{
+  "id": "orc-razor",
+  "name": "Orc Razor",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Orc"
+  ],
+  "size": "1L",
+  "speed": 6,
+  "stamina": 5,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+1 damage bonus to strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Boot and Blade",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage; push 3",
+          "tier3": "5 damage; push 3 or prone"
+        },
+        {
+          "name": "Effect",
+          "effect": "The razor gains an edge against any target affected by a condition."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Bloodfire Burn",
+      "effects": [
+        {
+          "effect": "If the razor is reduced to 0 Stamina, they can make a free strike before dying."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

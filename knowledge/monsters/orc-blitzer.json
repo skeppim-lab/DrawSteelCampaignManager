@@ -1,0 +1,71 @@
+{
+  "id": "orc-blitzer",
+  "name": "Orc Blitzer",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Orc"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Lugged Spear",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target who starts their next turn adjacent to three or more blitzers takes 3 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Bloodfire Bur",
+      "effects": [
+        {
+          "effect": "If the blitzer is reduced to 0 Stamina, they can make a free strike before dying."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

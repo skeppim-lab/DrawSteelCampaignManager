@@ -1,0 +1,72 @@
+{
+  "id": "orc-glorifier",
+  "name": "Orc Glorifier",
+  "level": 1,
+  "ev": 3,
+  "role": "Controller",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Orc"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Call to Victory",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 sonic damage",
+          "tier2": "2 sonic damage; <strong class=\"potency-value\">P&lt;1</strong> slowed (save ends)",
+          "tier3": "3 sonic damage; <strong class=\"potency-value\">P&lt;2</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Allies gain an edge on melee strikes against the target until the glorifier and each other glorifier in their squad are killed."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Bloodfire Burn",
+      "effects": [
+        {
+          "effect": "If the glorifier is reduced to 0 Stamina, they can make a free strike before dying."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

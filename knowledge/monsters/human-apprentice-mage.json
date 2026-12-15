@@ -1,0 +1,74 @@
+{
+  "id": "human-apprentice-mage",
+  "name": "Human Apprentice Mage",
+  "level": 2,
+  "ev": 4,
+  "role": "Controller",
+  "organization": "Minion",
+  "keywords": [
+    "Human",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 2,
+    "psychic": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Lightning Strike",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 lightning damage",
+          "tier2": "3 lightning damage",
+          "tier3": "5 lightning damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the apprentice mage doesn't use a maneuver or a move action this turn, the target is also slowed (EoT)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Supernatural Insight",
+      "effects": [
+        {
+          "effect": "The apprentice mage ignores concealment if it's granted by a supernatural effect."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "blood-starved-vampire",
+  "name": "Blood-starved Vampire",
+  "level": 7,
+  "ev": 9,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Undead",
+    "Vampire"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 12,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "+3 bonus to speed",
+  "characteristics": {
+    "might": 4,
+    "agility": 1,
+    "reason": -3,
+    "intuition": 1,
+    "presence": -3
+  },
+  "immunities": {
+    "corruption": 7,
+    "poison": 7
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Feeding Frenzy",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "3 damage",
+          "tier2": "6 damage",
+          "tier3": "7 damage; <strong class=\"potency-value\">M&lt;4</strong> bleeding (EoT)"
+        },
+        {
+          "name": "Effect",
+          "effect": "If a target made bleeding this way is already bleeding, they are instead knocked prone and can't stand until the end of their next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Unslakable Bloodthirst",
+      "effects": [
+        {
+          "effect": "The blood-starved vampire has speed 10 while any creature within 10 squares of them is bleeding. The vampire must use Feeding Frenzy against a bleeding creature on their turn if they are able to."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

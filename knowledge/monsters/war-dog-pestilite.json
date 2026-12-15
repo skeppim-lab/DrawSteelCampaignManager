@@ -1,0 +1,91 @@
+{
+  "id": "war-dog-pestilite",
+  "name": "War Dog Pestilite",
+  "level": 3,
+  "ev": 5,
+  "role": "Controller",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 20,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "poison": 3
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Plaguecaster",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 poison damage; <strong class=\"potency-value\">I&lt;0</strong> frightened (save ends)",
+          "tier2": "4 poison damage; <strong class=\"potency-value\">I&lt;1</strong> frightened (save ends)",
+          "tier3": "5 poison damage; <strong class=\"potency-value\">I&lt;2</strong> frightened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is filled with a cloud of pestilence that lasts until the start of the pestilite's next turn. Any creature who enters the area for the first time in a round or starts their turn there takes 2 poison damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Posthumous Promotion",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One war dog",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "If the target has a loyalty collar, they are reduced to 0 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the pestilite is reduced to 0 Stamina, their loyalty collar explodes, dealing 1d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

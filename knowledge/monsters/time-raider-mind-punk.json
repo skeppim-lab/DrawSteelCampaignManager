@@ -1,0 +1,94 @@
+{
+  "id": "time-raider-mind-punk",
+  "name": "Time Raider Mind Punk",
+  "level": 3,
+  "ev": 10,
+  "role": "Hexer",
+  "organization": "Platoon",
+  "keywords": [
+    "Humanoid",
+    "Time Raider"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 2,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 1
+  },
+  "immunities": {
+    "psychic": 3
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Repelling Psihander",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Psionic",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures adjacent to each other",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "8 damage; <strong class=\"potency-value\">M&lt;1</strong> dazed (save ends)",
+          "tier3": "11 damage; <strong class=\"potency-value\">M&lt;2</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target who ends their next turn adjacent to the other target falls prone."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Mindpunk",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area",
+        "Psionic"
+      ],
+      "usage": "Main action",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 psychic damage; <strong class=\"potency-value\">R&lt;0</strong> prone",
+          "tier2": "6 psychic damage; push 1; <strong class=\"potency-value\">R&lt;1</strong> prone and can't stand (save ends)",
+          "tier3": "9 psychic damage; push 2; <strong class=\"potency-value\">R&lt;2</strong> prone and can't stand (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Foresight",
+      "effects": [
+        {
+          "effect": "The mind punk doesn't take a bane on strikes against creatures with concealment."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

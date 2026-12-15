@@ -1,0 +1,95 @@
+{
+  "id": "ghoul",
+  "name": "Ghoul",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": -2,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Razor Claws",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage; <strong class=\"potency-value\">M&lt;2</strong> bleeding (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Leap",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The ghoul jumps up to 3 squares. If they land on a size 1 enemy, that enemy is knocked prone and the ghoul can make a free strike against them."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Arise",
+      "effects": [
+        {
+          "effect": "The first time the ghoul is reduced to 0 Stamina by damage that isn't fire damage or holy damage and their body isn't destroyed, they instead have 1 Stamina and fall prone."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Hunger",
+      "effects": [
+        {
+          "effect": "When the ghoul uses the Charge main action, they gain a +2 bonus to speed until the end of their turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

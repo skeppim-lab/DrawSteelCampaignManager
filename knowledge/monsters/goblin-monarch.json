@@ -1,0 +1,166 @@
+{
+  "id": "goblin-monarch",
+  "name": "Goblin Monarch",
+  "level": 1,
+  "ev": 12,
+  "role": "",
+  "organization": "Leader",
+  "keywords": [
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 80,
+  "stability": 1,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 3,
+    "reason": 1,
+    "intuition": 0,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Handaxe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "7 damage",
+          "tier2": "10 damage",
+          "tier3": "13 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "One ally within 10 squares of the monarch can make a free strike."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Get in Here!",
+      "cost": "1 Malice",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 20",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Two goblin runners appear in unoccupied spaces within distance."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Meat Shield",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "One ally",
+      "trigger": "A creature targets the monarch with a strike.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The ally is the target of the triggering strike instead."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The monarch doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "End Effect",
+      "effects": [
+        {
+          "effect": "At the end of each of their turns, the monarch can take 5 damage to end one effect on them that can be ended by a saving throw. This damage can't be reduced in any way."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "What Are You Waiting For?",
+      "ability_type": "Villain Action 1",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "-",
+      "distance": "10 burst",
+      "target": "Each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target can move up to their speed or make a free strike."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Focus Fire",
+      "ability_type": "Villain Action 2",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "-",
+      "distance": "Ranged 10",
+      "target": "One enemy or object",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each ally within 10 squares of the target can move up to their speed toward the target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Kill!",
+      "ability_type": "Villain Action 3",
+      "keywords": [
+        "-"
+      ],
+      "usage": "-",
+      "distance": "Special",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each enemy in the encounter takes 2 damage for each goblin adjacent to them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

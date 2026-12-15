@@ -1,0 +1,112 @@
+{
+  "id": "rival-elementalist-2",
+  "name": "Rival Elementalist",
+  "level": 5,
+  "ev": 28,
+  "role": "Controller",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 120,
+  "stability": 1,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 3,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "The Thriving Wilds",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Green",
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "9 damage; slide 1; <strong class=\"potency-value\">M&lt;1</strong> 3 acid damage",
+          "tier2": "14 damage; slide 2; <strong class=\"potency-value\">M&lt;2</strong> 5 acid damage",
+          "tier3": "17 damage; slide 3; <strong class=\"potency-value\">M&lt;3</strong> 7 acid damage"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "The Depths Hunger",
+      "cost": "4 Malice",
+      "keywords": [
+        "Area",
+        "Green",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "4 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "5 damage",
+          "tier2": "9 damage; restrained (EoT)",
+          "tier3": "11 damage; restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain for enemies until the end of the encounter. Any enemy in the area has acid weakness 3."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Fissures of Darkness",
+      "keywords": [
+        "Magic",
+        "Void"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The elementalist takes damage.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The elementalist can teleport up to 3 squares. Each creature adjacent to the space they leave takes 3 corruption damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the elementalist chooses one creature within their line of effect. Both the elementalist and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

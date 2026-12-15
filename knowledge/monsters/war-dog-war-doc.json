@@ -1,0 +1,108 @@
+{
+  "id": "war-dog-war-doc",
+  "name": "War Dog War Doc",
+  "level": 5,
+  "ev": 7,
+  "role": "Support",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 35,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 3,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Syringe Crossbow",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "6 poison damage",
+          "tier2": "8 poison damage",
+          "tier3": "9 poison damage; <strong class=\"potency-value\">M&lt;3</strong> weakened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target enemy is subject to this ability's power roll. A target ally instead gains 5 temporary Stamina and can make a free strike."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Posthumous Promotion",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One war dog",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "If the target has a loyalty collar, they are reduced to 0 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Sanguine Stimulants",
+      "cost": "1 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 15",
+      "target": "Special",
+      "trigger": "One ally within distance dies.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each ally adjacent to the dead ally deals an extra 6 damage on their next strike."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Body Bank Branch Manager",
+      "effects": [
+        {
+          "effect": "If the war doc uses the Reconstitute war dog Malice feature, it costs 1 Malice less. Additionally, allies can treat the living war doc as a corpse when using the Reconstitute feature (see Reconstitute)."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

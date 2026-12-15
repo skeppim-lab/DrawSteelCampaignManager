@@ -1,0 +1,99 @@
+{
+  "id": "skeleton",
+  "name": "Skeleton",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Horde",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 1,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Bone Shards",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage",
+          "tier2": "6 damage",
+          "tier3": "7 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the start of the skeleton's next turn, the target takes 2 damage the first time they willingly move on their turn."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Bone Spur",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "1 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage; <strong class=\"potency-value\">M&lt;0</strong> bleeding (save ends)",
+          "tier2": "2 damage; <strong class=\"potency-value\">M&lt;1</strong> bleeding (save ends)",
+          "tier3": "3 damage; <strong class=\"potency-value\">M&lt;2</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each target takes a bane on their next strike."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Arise",
+      "effects": [
+        {
+          "effect": "The first time the skeleton is reduced to 0 Stamina by damage that isn't fire damage or holy damage and their body isn't destroyed, they instead have 1 Stamina and fall prone."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

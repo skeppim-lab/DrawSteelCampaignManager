@@ -1,0 +1,98 @@
+{
+  "id": "rival-null-4",
+  "name": "Rival Null",
+  "level": 10,
+  "ev": 48,
+  "role": "Harrier",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 240,
+  "stability": 3,
+  "freeStrike": 10,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 5,
+    "reason": 4,
+    "intuition": 5,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Kinetic Danse",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "15 damage; the null shifts up to 4 squares; <strong class=\"potency-value\">A&lt;3</strong> 10 damage",
+          "tier2": "20 damage; the null shifts up to 5 squares; <strong class=\"potency-value\">A&lt;4</strong> 15 damage",
+          "tier3": "24 damage; the null shifts up to 6 squares; <strong class=\"potency-value\">A&lt;5</strong> 19 damage"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Incapacitate",
+      "cost": "5 Malice",
+      "keywords": [
+        "Melee",
+        "Psionic",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "13 damage; <strong class=\"potency-value\">R&lt;3</strong> dazed and restrained (save ends)",
+          "tier2": "17 damage; <strong class=\"potency-value\">R&lt;4</strong> dazed and restrained (save ends)",
+          "tier3": "20 damage; <strong class=\"potency-value\">R&lt;5</strong> dazed and restrained (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Energy Conservation",
+      "effects": [
+        {
+          "effect": "The first time each round that the null is targeted by a strike, it takes a bane and the null halves the damage from it. The creature making the strike takes 10 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the null chooses one creature within their line of effect. Both the null and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

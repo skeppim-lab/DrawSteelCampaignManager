@@ -1,0 +1,109 @@
+{
+  "id": "mummy",
+  "name": "Mummy",
+  "level": 4,
+  "ev": 6,
+  "role": "Brute",
+  "organization": "Horde",
+  "keywords": [
+    "Mummy",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 50,
+  "stability": 2,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": -1,
+    "reason": 1,
+    "intuition": 3,
+    "presence": 0
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {
+    "fire": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Accursed Bindings",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "6 corruption damage; pull 1",
+          "tier2": "8 corruption damage; pull 2",
+          "tier3": "10 corruption damage; pull 2; <strong class=\"potency-value\">M&lt;3</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The next ability the mummy uses against the target has any potency increased by 1 for the target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Eldritch Curse",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 corruption damage; <strong class=\"potency-value\">I&lt;1</strong> the target is cursed (save ends)",
+          "tier2": "5 corruption damage; <strong class=\"potency-value\">I&lt;2</strong> the target is cursed (save ends)",
+          "tier3": "7 corruption damage; <strong class=\"potency-value\">I&lt;3</strong> the target is cursed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A cursed target is bleeding and weakened, and allies gain an edge on strikes made against them."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Blast of Mummy Dust",
+      "cost": "1 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Triggered action",
+      "distance": "1 burst",
+      "target": "The triggering creature",
+      "trigger": "The mummy comes within distance of a restrained creature or starts their turn within distance of one.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target takes 8 poison damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

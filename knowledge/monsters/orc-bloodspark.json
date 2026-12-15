@@ -1,0 +1,67 @@
+{
+  "id": "orc-bloodspark",
+  "name": "Orc Bloodspark",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Orc"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to forced movement distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Explosive Mote",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage; push 1, or the bloodspark can shift 1 square away from the target",
+          "tier2": "4 damage; push 2, or the bloodspark shifts up to 2 squares away from the target",
+          "tier3": "5 damage; push 4, or the bloodspark shifts up to 4 squares away from the target"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Bloodfire Bur",
+      "effects": [
+        {
+          "effect": "If the bloodspark is reduced to 0 Stamina, they can make a free strike before dying."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "bendrak",
+  "name": "Bendrak",
+  "level": 2,
+  "ev": 4,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 3
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Warp Perceptions",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 psychic damage",
+          "tier2": "5 psychic damage; <strong class=\"potency-value\">P&lt;1</strong> weakened (save ends)",
+          "tier3": "7 psychic damage; <strong class=\"potency-value\">P&lt;2</strong> weakened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the target makes a strike while weakened this way, the bendrak can choose a second target within distance for the strike. The first target takes half of any damage from the strike and the second target takes any remaining damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Vanish",
+      "cost": "1 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "Self or one ally",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target is invisible until the start of their next turn. They can then move up to 3 squares and attempt to hide."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the bendrak is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the bendrak can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

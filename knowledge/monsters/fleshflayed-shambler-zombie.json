@@ -1,0 +1,74 @@
+{
+  "id": "fleshflayed-shambler-zombie",
+  "name": "Fleshflayed Shambler Zombie",
+  "level": 4,
+  "ev": 6,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 9,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "+2 damage bonus to strikes",
+  "characteristics": {
+    "might": 3,
+    "agility": -1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Bone Carvers",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "If this ability gains an edge or has a double edge, the target is bleeding (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Fleshfused Spines",
+      "effects": [
+        {
+          "effect": "Any adjacent enemy who grabs the fleshflayed shambler or uses melee ability against them takes 2 damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

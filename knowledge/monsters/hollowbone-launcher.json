@@ -1,0 +1,74 @@
+{
+  "id": "hollowbone-launcher",
+  "name": "Hollowbone Launcher",
+  "level": 4,
+  "ev": 6,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 7,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": -2,
+    "agility": 3,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Hollowbone Slug",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage; <strong class=\"potency-value\">M&lt;3</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each creature adjacent to the target takes 2 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Brittle Revenge",
+      "effects": [
+        {
+          "effect": "The hollowbone launcher explodes when they are reduced to 0 Stamina, dealing 2 damage to each adjacent creature."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

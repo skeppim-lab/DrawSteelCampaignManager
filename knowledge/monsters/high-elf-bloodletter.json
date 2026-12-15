@@ -1,0 +1,90 @@
+{
+  "id": "high-elf-bloodletter",
+  "name": "High Elf Bloodletter",
+  "level": 1,
+  "ev": 6,
+  "role": "Ambusher",
+  "organization": "Platoon",
+  "keywords": [
+    "Fey",
+    "High Elf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 30,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Razor's Edge",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "9 damage",
+          "tier3": "12 damage; <strong class=\"potency-value\">R&lt;2</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The bloodletter and each of their allies has a double edge on abilities targeting a creature bleeding this way."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Blood Haze",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "1 burst",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Until the end of the next round, a cloud of blood vapor fills the area. The cloud blocks line of effect for enemies, and any enemy has damage weakness 3 while in the area. The bloodletter can then shift up to their speed, and can attempt to hide if they end that shift with concealment."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Otherworldly Grace",
+      "effects": [
+        {
+          "effect": "At the start of each of their turns, the bloodletter can choose one effect on them that can be ended by a saving throw. That effect instead ends at the end of their turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

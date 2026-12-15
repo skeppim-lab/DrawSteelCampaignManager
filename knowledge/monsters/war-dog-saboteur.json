@@ -1,0 +1,71 @@
+{
+  "id": "war-dog-saboteur",
+  "name": "War Dog Saboteur",
+  "level": 7,
+  "ev": 9,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 12,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": -1,
+    "agility": 2,
+    "reason": 4,
+    "intuition": 3,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Fuse-Iron Bomb",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "4 fire damage",
+          "tier2": "7 fire damage; push 1",
+          "tier3": "8 fire damage; push 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "The space the target occupies fills with dark smoke and blocks line of effect until the start of the saboteur's next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the saboteur is reduced to 0 Stamina, their loyalty collar explodes, dealing 2d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

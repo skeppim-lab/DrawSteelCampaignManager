@@ -1,0 +1,167 @@
+{
+  "id": "bugbear-sneak",
+  "name": "Bugbear Sneak",
+  "level": 2,
+  "ev": 16,
+  "role": "Ambusher",
+  "organization": "Elite",
+  "keywords": [
+    "Bugbear",
+    "Fey",
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1L",
+  "speed": 7,
+  "stamina": 80,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Sucker Punch",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "8 damage; <strong class=\"potency-value\">A&lt;1</strong> grabbed",
+          "tier2": "13 damage; <strong class=\"potency-value\">A&lt;2</strong> grabbed",
+          "tier3": "16 damage; grabbed"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target can't use triggered actions until the start of the next round. Additionally, if the sneak started their turn hidden from the target, this ability deals an extra 4 damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Shadow Cloak",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Main action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage; <strong class=\"potency-value\">I&lt;0</strong> the sneak has concealment from the target (save ends)",
+          "tier2": "3 damage; <strong class=\"potency-value\">I&lt;1</strong> the sneak has concealment from the target (save ends)",
+          "tier3": "4 damage; <strong class=\"potency-value\">I&lt;2</strong> the sneak has concealment from the target (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The sneak shifts up to their speed and can attempt to hide."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Carving Dagger",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 8",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage; <strong class=\"potency-value\">M&lt;0</strong> bleeding (save ends)",
+          "tier2": "11 damage; <strong class=\"potency-value\">M&lt;1</strong> bleeding (save ends)",
+          "tier3": "14 damage; <strong class=\"potency-value\">M&lt;2</strong> bleeding (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "While bleeding this way, the target can't hide from the sneak or their allies."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Throw",
+      "keywords": [
+        "Melee",
+        "Strike"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "name": "Special",
+          "effect": "The target must be grabbed by the sneak."
+        },
+        {
+          "name": "Effect",
+          "effect": "The target is vertical pushed up to 4 squares. An ally doesn't take damage from being force moved this way."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Catcher",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Free triggered action",
+      "distance": "Melee 1",
+      "target": "The triggering creature or object",
+      "trigger": "A size 1 creature or object is force moved within distance, or a size 1 ally willingly moves within distance.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target is grabbed by the sneak."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Clever Trick",
+      "cost": "1 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Special",
+      "target": "One enemy",
+      "trigger": "The sneak is targeted by a strike.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The sneak chooses one enemy within distance of the strike to become the target of the strike."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

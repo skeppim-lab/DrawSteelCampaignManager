@@ -1,0 +1,67 @@
+{
+  "id": "goblin-spinecleaver",
+  "name": "Goblin Spinecleaver",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 5,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+1 damage bonus to strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Axe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage; push 1",
+          "tier2": "4 damage; push 3",
+          "tier3": "5 damage; push 4"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The spinecleaver doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

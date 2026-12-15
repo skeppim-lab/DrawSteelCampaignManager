@@ -1,0 +1,74 @@
+{
+  "id": "human-death-acolyte",
+  "name": "Human Death Acolyte",
+  "level": 1,
+  "ev": 3,
+  "role": "Hexer",
+  "organization": "Minion",
+  "keywords": [
+    "Human",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 1,
+    "psychic": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Necrotic Bolt",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 corruption damage",
+          "tier2": "2 corruption damage",
+          "tier3": "3 corruption damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "One creature within 5 squares regains 1 Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Supernatural Insight",
+      "effects": [
+        {
+          "effect": "The death acolyte ignores concealment if it's granted by a supernatural effect."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

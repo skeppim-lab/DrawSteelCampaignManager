@@ -1,0 +1,95 @@
+{
+  "id": "dwarf-launcher",
+  "name": "Dwarf Launcher",
+  "level": 1,
+  "ev": 8,
+  "role": "Hexer",
+  "organization": "Platoon",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 39,
+  "stability": 3,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Concussive Grenade",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 5",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage; push 1",
+          "tier2": "6 damage; push 3; <strong class=\"potency-value\">M&lt;1</strong> slowed (save ends)",
+          "tier3": "8 damage; push 3; <strong class=\"potency-value\">M&lt;2</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Sleep Grenade",
+      "cost": "3 Malice",
+      "keywords": [
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 5",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 poison damage; <strong class=\"potency-value\">I&lt;0</strong> dazed (save ends)",
+          "tier2": "6 poison damage; <strong class=\"potency-value\">I&lt;1</strong> dazed (save ends)",
+          "tier3": "8 poison damage; <strong class=\"potency-value\">I&lt;2</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target dazed this way treats their characteristic scores as 1 lower for the purpose of resisting potencies."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Indirect Fire",
+      "effects": [
+        {
+          "effect": "The launcher ignores concealment and cover, and doesn't need line of effect to use their abilities as long as a size 1 opening exists between the dwarf and the target."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "tyburaki",
+  "name": "Tyburaki",
+  "level": 10,
+  "ev": 12,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "2",
+  "speed": 8,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "+4 damage bonus to strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": 5,
+    "reason": 0,
+    "intuition": 3,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Tail Bite",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "9 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The tyburaki can make a free strike against each enemy adjacent to the target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Breacher",
+      "effects": [
+        {
+          "effect": "While swimming, the tyburaki can jump 5 squares as part of their movement."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the tyburaki can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

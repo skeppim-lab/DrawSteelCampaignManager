@@ -1,0 +1,71 @@
+{
+  "id": "gnoll-mage-mauler",
+  "name": "Gnoll Mage Mauler",
+  "level": 2,
+  "ev": 4,
+  "role": "Hexer",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Gnoll"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 4,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to melee distance",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": -1,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Wizard Ripper",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 acid damage",
+          "tier2": "3 cold damage",
+          "tier3": "5 lightning damage; the target can't use magic abilities (EoT)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target takes a bane on their next power roll."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Circle",
+      "effects": [
+        {
+          "effect": "Whenever a non-minion ally within 5 squares of the mage mauler is reduced to 0 Stamina, the mage mauler can move up to their speed."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

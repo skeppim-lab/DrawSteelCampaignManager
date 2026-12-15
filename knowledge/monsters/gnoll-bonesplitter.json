@@ -1,0 +1,88 @@
+{
+  "id": "gnoll-bonesplitter",
+  "name": "Gnoll Bonesplitter",
+  "level": 2,
+  "ev": 4,
+  "role": "Brute",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Gnoll"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 25,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Three-Tail Flail",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 damage; push 2",
+          "tier2": "6 damage; push 2",
+          "tier3": "8 damage; grabbed; <strong class=\"potency-value\">M&lt;2</strong> the target takes a bane on the Escape Grab maneuver"
+        },
+        {
+          "name": "Effect",
+          "effect": "While the bonesplitter has a target grabbed, they can't use Three-Tail Flail against another target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Bonesplitter's Cackletongue",
+      "cost": "4 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "2 burst",
+      "target": "Self and each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Up to three targets can make a free strike. If any target hasn't used their own Cackletongue maneuver on this turn, they can use it immediately at no cost."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Frenzy",
+      "effects": [
+        {
+          "effect": "Whenever a non-minion ally within 5 squares of the bonesplitter is reduced to 0 Stamina, the bonesplitter moves up to their speed and can make a melee free strike."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

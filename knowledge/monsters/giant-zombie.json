@@ -1,0 +1,97 @@
+{
+  "id": "giant-zombie",
+  "name": "Giant Zombie",
+  "level": 4,
+  "ev": 24,
+  "role": "Brute",
+  "organization": "Elite",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "3",
+  "speed": 6,
+  "stamina": 140,
+  "stability": 2,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": -1,
+    "reason": -2,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Rotten Smash",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "9 damage",
+          "tier2": "14 damage; <strong class=\"potency-value\">A&lt;2</strong> grabbed",
+          "tier3": "17 damage; <strong class=\"potency-value\">A&lt;3</strong> grabbed"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Knocking Heads",
+      "cost": "1 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self; see below",
+      "trigger": "The giant zombie grabs two creatures or objects, or starts their turn with two creatures or objects grabbed.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The creatures or objects are smashed together using Rotten Smash, which has a double edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Endless Knight",
+      "effects": [
+        {
+          "effect": "The first time the giant zombie is reduced to 0 Stamina by damage that isn't fire damage or holy damage and their body isn't destroyed, they instead have 50 Stamina and fall prone."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Negative Nerves",
+      "effects": [
+        {
+          "effect": "When the giant zombie is targeted by an ability that deals rolled damage, they halve the damage from a tier 1 outcome."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

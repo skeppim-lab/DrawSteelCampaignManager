@@ -1,0 +1,176 @@
+{
+  "id": "chorogaunt",
+  "name": "Chorogaunt",
+  "level": 3,
+  "ev": 20,
+  "role": "",
+  "organization": "Leader",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 120,
+  "stability": 2,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Agonizing Harmony",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "5 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "4 psychic damage; <strong class=\"potency-value\">I&lt;1</strong> slowed (save ends)",
+          "tier2": "7 psychic damage; <strong class=\"potency-value\">I&lt;2</strong> slowed (save ends)",
+          "tier3": "10 psychic damage; <strong class=\"potency-value\">I&lt;3</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "One ally within 10 squares of the chorogaunt shifts up to their speed."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Chaotic Entrancing Harmony",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "10 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The chorogaunt slides each target up to 3 squares, ignoring stability."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "I Thrive on Pain",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The chorogaunt is targeted by a strike.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Any damage from the strike is halved, and the chorogaunt's abilities deal an extra 3 damage until the end of their next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "End Effect",
+      "effects": [
+        {
+          "effect": "At the end of each of their turns, the chorogaunt can take 5 damage to end one effect on them that can be ended by a saving throw. This damage can't be reduced in any way."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the chorogaunt is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the chorogaunt can't be hidden from them."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Frightening Tones",
+      "ability_type": "Villain Action 1",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "-",
+      "distance": "Ranged 10",
+      "target": "Three enemies",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target must choose between taking 5 psychic damage, or being frightened (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Bully the Weak",
+      "ability_type": "Villain Action 2",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "-",
+      "distance": "Ranged 10",
+      "target": "One ally",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The chorogaunt kills the target, and each other ally in the encounter deals an extra 3 damage with strikes until the end of the round. The Director gains Malice equal to the number of heroes in the encounter."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Running Cacophony",
+      "ability_type": "Villain Action 3",
+      "keywords": [
+        "Magic"
+      ],
+      "usage": "-",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The chorogaunt shifts up to their speed, uses Agonizing Harmony, shifts up to their speed, and then uses Agonizing Harmony again."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

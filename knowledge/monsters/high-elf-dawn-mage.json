@@ -1,0 +1,72 @@
+{
+  "id": "high-elf-dawn-mage",
+  "name": "High Elf Dawn Mage",
+  "level": 1,
+  "ev": 3,
+  "role": "Controller",
+  "organization": "Minion",
+  "keywords": [
+    "Fey",
+    "High Elf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 2,
+    "intuition": -1,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Bright Bolt",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 holy damage",
+          "tier2": "2 holy damage",
+          "tier3": "3 holy damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the start of the dawn mage's next turn, the target can't hide."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Otherworldly Grace",
+      "effects": [
+        {
+          "effect": "At the start of each of their turns, the dawn mage can choose one effect on them that can be ended by a saving throw. That effect instead ends at the end of their turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "field-of-growth",
+  "name": "Field Of Growth",
+  "level": 3,
+  "ev": 28,
+  "role": "Controller",
+  "organization": "Elite",
+  "keywords": [
+    "Elemental"
+  ],
+  "size": "3",
+  "speed": 8,
+  "stamina": 120,
+  "stability": 2,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 2
+  },
+  "immunities": {
+    "poison": 5
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Hampering Roots",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 8",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "8 damage",
+          "tier2": "13 damage; <strong class=\"potency-value\">R&lt;1</strong> prone and can't stand (save ends)",
+          "tier3": "16 damage; <strong class=\"potency-value\">R&lt;2</strong> prone and can't stand (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "If a target made prone this way is already prone, they are instead restrained (save ends). If the target was also unable to stand, that effect ends when they are no longer restrained this way."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Convocation of Verdure",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "Self or one elemental",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target gains 15 temporary Stamina that lasts until the start of the field's next turn."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "Until the end of the encounter, the ground within 1 square of the target is overgrown with underbrush and vines. Whenever any enemy makes a strike against the target while within line of effect of that area, the enemy is pulled 5 squares toward the area after the strike is resolved. Any enemy who enters the area for the first time in a round or starts their turn there is knocked prone."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Rose Thorn Lash",
+      "cost": "1 Malice",
+      "keywords": [
+        "Magic",
+        "Melee"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 3",
+      "target": "The triggering creature or object",
+      "trigger": "A creature or object within distance deals damage to the field.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target takes 6 damage, and if they have <strong class=\"potency-value\">A&lt;2</strong>, they are bleeding (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Fickle and Free",
+      "effects": [
+        {
+          "effect": "The field can't be restrained, slowed, or knocked prone, and they ignore difficult terrain."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Roots Run Deep",
+      "effects": [
+        {
+          "effect": "The field can target any creature touching the ground with their abilities, even if they don't have line of effect to that creature."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

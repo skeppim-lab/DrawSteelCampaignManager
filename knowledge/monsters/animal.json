@@ -1,0 +1,86 @@
+{
+  "id": "animal",
+  "name": "Animal",
+  "level": 1,
+  "ev": 12,
+  "role": "Harrier",
+  "organization": "Elite",
+  "keywords": [
+    "Animal"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 60,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": -2,
+    "intuition": 1,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Natural Weapon",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "9 damage",
+          "tier3": "12 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The animal shifts up to 2 squares between strikes."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Rush",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The animal moves up to their speed."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Nature's Spirit",
+      "effects": [
+        {
+          "effect": "While outdoors or in a natural environment, the animal can negate a bane on their abilities or turn a double bane into a bane."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

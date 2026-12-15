@@ -1,0 +1,106 @@
+{
+  "id": "war-dog-aerocite",
+  "name": "War Dog Aerocite",
+  "level": 8,
+  "ev": 10,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 8,
+  "stamina": 50,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 4,
+    "reason": 1,
+    "intuition": 3,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Dive Bomb",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "7 damage",
+          "tier2": "10 damage; vertical slide 2",
+          "tier3": "12 damage; vertical slide 3"
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "An enemy force moved by this ability is grabbed instead."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Caustic Paste Bomb",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 cube within 5",
+      "target": "Each creature or object in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "2 acid damage; <strong class=\"potency-value\">M&lt;2</strong> slowed (save ends)",
+          "tier2": "4 acid damage; <strong class=\"potency-value\">M&lt;3</strong> slowed (save ends)",
+          "tier3": "6 acid damage; <strong class=\"potency-value\">M&lt;4</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Jetwing Agility",
+      "effects": [
+        {
+          "effect": "If the aerocite moves 5 or more squares on their turn, strikes made against them take a bane until the start of their next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the aerocite is reduced to 0 Stamina, their loyalty collar explodes, dealing 3d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

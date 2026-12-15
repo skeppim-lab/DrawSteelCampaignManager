@@ -1,0 +1,103 @@
+{
+  "id": "rival-conduit-4",
+  "name": "Rival Conduit",
+  "level": 10,
+  "ev": 48,
+  "role": "Support",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 240,
+  "stability": 1,
+  "freeStrike": 10,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 4,
+    "agility": 1,
+    "reason": 1,
+    "intuition": 5,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Sunder the Very Skies",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 10",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "15 damage; vertical slide 3; <strong class=\"potency-value\">M&lt;3</strong> 5 lightning damage",
+          "tier2": "20 damage; vertical slide 4; <strong class=\"potency-value\">M&lt;4</strong> 7 lightning damage",
+          "tier3": "24 damage; vertical slide 5; <strong class=\"potency-value\">M&lt;5</strong> 9 lightning damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The conduit or one ally within distance regains Stamina equal to half the damage dealt."
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "Two additional allies within distance regain the same amount of Stamina."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Empyrean Boon",
+      "cost": "5 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "Self and five allies",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target has a double edge on their next strike, and that strike deals an extra 10 holy damage. Additionally, they can vertical slide each creature targeted by the strike up to 2 squares."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Unwavering Defender",
+      "effects": [
+        {
+          "effect": "Damage dealt to any ally adjacent to the conduit is halved."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the conduit chooses one creature within their line of effect. Both the conduit and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "skitterling",
+  "name": "Skitterling",
+  "level": 1,
+  "ev": 3,
+  "role": "Hexer",
+  "organization": "Minion",
+  "keywords": [
+    "Animal",
+    "Goblin"
+  ],
+  "size": "1T",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+3 bonus to speed",
+  "characteristics": {
+    "might": -5,
+    "agility": 2,
+    "reason": -4,
+    "intuition": 0,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Claws",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 poison damage",
+          "tier2": "2 poison damage",
+          "tier3": "3 poison damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target takes a bane on their next strike."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

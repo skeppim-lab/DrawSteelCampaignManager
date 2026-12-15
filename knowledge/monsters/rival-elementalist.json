@@ -1,0 +1,112 @@
+{
+  "id": "rival-elementalist",
+  "name": "Rival Elementalist",
+  "level": 2,
+  "ev": 16,
+  "role": "Controller",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 60,
+  "stability": 1,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "The Writhing Green",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Green",
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage; slide 1",
+          "tier2": "10 damage; slide 2",
+          "tier3": "13 damage; slide 3"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "The Earth Devours",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Green",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage",
+          "tier2": "5 damage; restrained (EoT)",
+          "tier3": "8 damage; restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain for enemies until the end of the encounter. Any enemy in the area has acid weakness 2."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Jaws of the Void",
+      "keywords": [
+        "Magic",
+        "Void"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The elementalist takes damage.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The elementalist can teleport up to 2 squares. Each creature adjacent to the space they leave takes 2 corruption damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the elementalist chooses one creature within their line of effect. Both the elementalist and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

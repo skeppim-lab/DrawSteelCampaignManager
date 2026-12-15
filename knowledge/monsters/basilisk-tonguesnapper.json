@@ -1,0 +1,148 @@
+{
+  "id": "basilisk-tonguesnapper",
+  "name": "Basilisk Tonguesnapper",
+  "level": 1,
+  "ev": 12,
+  "role": "Hexer",
+  "organization": "Elite",
+  "keywords": [
+    "Basilisk",
+    "Beast"
+  ],
+  "size": "2",
+  "speed": 8,
+  "stamina": 40,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": -3,
+    "intuition": -1,
+    "presence": -1
+  },
+  "immunities": {
+    "acid": 2,
+    "poison": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Prehensile Tongue",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "8 acid damage; pull 1",
+          "tier2": "10 acid damage; pull 2",
+          "tier3": "14 acid damage; pull 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "This ability can pull targets restrained by Petrifying Eye Beams, and ignores stability if it does so."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "The tonguesnapper targets two additional creatures or objects."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Petrifying Eye Beams",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "5 x 2 line within 1",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Special",
+          "effect": "The area extends from both the tonguesnapper's eyes, and this ability targets the first creature without cover on either side of the area."
+        },
+        {
+          "roll": "2d10 + 2",
+          "tier1": "<strong class=\"potency-value\">A&lt;0</strong> restrained (save ends)",
+          "tier2": "<strong class=\"potency-value\">A&lt;1</strong> restrained (save ends)",
+          "tier3": "Slowed (save ends); or if <strong class=\"potency-value\">A&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "If a target is already slowed, the potency increases by 1 for that target. A target restrained this way magically begins to turn to stone, and a target who ends two consecutive turns restrained this way is petrified. A target restrained this way or a creature adjacent to them can use a main action to cut encroaching stone from the target's body, dealing 8 damage to the target that can't be reduced in any way and ending this effect."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Wink",
+      "cost": "2 Malice",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "8 corruption damage; <strong class=\"potency-value\">R&lt;0</strong> dazed (save ends)",
+          "tier2": "10 corruption damage; <strong class=\"potency-value\">R&lt;1</strong> dazed (save ends)",
+          "tier3": "14 corruption damage; <strong class=\"potency-value\">R&lt;2</strong> dazed and slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A creature dazed this way can't benefit from edges or double edges and can't gain or use surges."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Neurotoxin Splash",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Triggered action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "trigger": "The tonguesnapper takes damage from a melee ability.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target takes 4 acid damage. Any target who has <strong class=\"potency-value\">M&lt;2</strong> is also slowed (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Petrifying Fumes",
+      "effects": [
+        {
+          "effect": "Any creature who starts their turn adjacent to the tonguesnapper and has <strong class=\"potency-value\">M&lt;1</strong> is slowed (save ends)."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

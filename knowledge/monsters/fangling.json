@@ -1,0 +1,111 @@
+{
+  "id": "fangling",
+  "name": "Fangling",
+  "level": 4,
+  "ev": 6,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1L",
+  "speed": 8,
+  "stamina": 30,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Tooth! Tusk! Claw!",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "5 damage",
+          "tier2": "7 damage",
+          "tier3": "9 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each enemy adjacent to the fangling takes 2 damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Tumbling Gore",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "8 x 3 line within 1",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage; pull 1; <strong class=\"potency-value\">A&lt;1</strong> bleeding (save ends)",
+          "tier2": "3 damage; pull 1; <strong class=\"potency-value\">A&lt;2</strong> bleeding (save ends)",
+          "tier3": "4 damage; pull 1; <strong class=\"potency-value\">A&lt;3</strong> bleeding (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Made of Teeth",
+      "effects": [
+        {
+          "effect": "Whenever an adjacent enemy grabs the fangling or uses a melee ability against the fangling, they take 2 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the fangling is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the fangling can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "wode-elf-druid",
+  "name": "Wode Elf Druid",
+  "level": 2,
+  "ev": 8,
+  "role": "Controller",
+  "organization": "Platoon",
+  "keywords": [
+    "Fey",
+    "Humanoid",
+    "Wode Elf"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 30,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Entangling Vines",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 damage; pull 1",
+          "tier2": "8 damage; pull 3; <strong class=\"potency-value\">M&lt;1</strong> slowed (save ends)",
+          "tier3": "10 damage; pull 5; <strong class=\"potency-value\">M&lt;2</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "While slowed this way, a target can't search for hidden creatures."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "The size of the cube and the potency both increase by 1."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "The Wode Protects Us",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "Self and three allies",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target can teleport up to 10 squares to a space that has cover or concealment."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Masking Glamor",
+      "effects": [
+        {
+          "effect": "Abilities targeting the druid that would take a bane from cover or concealment have a double bane instead."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

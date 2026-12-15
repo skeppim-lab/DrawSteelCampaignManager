@@ -1,0 +1,93 @@
+{
+  "id": "dwarf-gunner",
+  "name": "Dwarf Gunner",
+  "level": 1,
+  "ev": 6,
+  "role": "Artillery",
+  "organization": "Platoon",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 26,
+  "stability": 1,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Portable Ballista",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage; push 1",
+          "tier2": "9 damage; push 3",
+          "tier3": "12 damage; push 5"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the target is adjacent to an object or a wall after the power roll is resolved, they are restrained until the end of their next turn. A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        },
+        {
+          "cost": "5 Malice",
+          "effect": "If the target is pushed into another creature, the target and the creature are each restrained until the end of their next turn."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ensnaring Chains",
+      "cost": "5 Malice",
+      "keywords": [
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One prone, restrained, or slowed creature",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The gunner makes a free strike against the target, and the prone, restrained, and slowed conditions on the target end. The target is then restrained (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Split Shot",
+      "effects": [
+        {
+          "effect": "Whenever the gunner deals rolled damage to a target, one creature or object adjacent to the target takes 3 damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

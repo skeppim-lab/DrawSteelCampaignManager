@@ -1,0 +1,70 @@
+{
+  "id": "shade",
+  "name": "Shade",
+  "level": 1,
+  "ev": 3,
+  "role": "Ambusher",
+  "organization": "Minion",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 4,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": -5,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly",
+    "hover"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Life Drain",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 corruption damage",
+          "tier2": "4 corruption damage",
+          "tier3": "5 corruption damage; the target must move up to their speed and can't end that movement closer to any shade"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shadow Phasing",
+      "effects": [
+        {
+          "effect": "The shade can move through creatures and objects at their usual speed, but can't end their turn inside a creature or object. The first time in a round that the shade moves through a creature, that creature takes 1 corruption damage. The shade doesn't take damage from being force moved into objects."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

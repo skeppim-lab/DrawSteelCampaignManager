@@ -1,0 +1,74 @@
+{
+  "id": "crawling-claw",
+  "name": "Crawling Claw",
+  "level": 1,
+  "ev": 3,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1T",
+  "speed": 6,
+  "stamina": 4,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": -5,
+    "intuition": -1,
+    "presence": -1
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Fingernails",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage",
+          "tier3": "3 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The crawling claw shifts up to a number of squares equal to the damage dealt."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Disorganized",
+      "effects": [
+        {
+          "effect": "Allies can't flank with the crawling claw."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

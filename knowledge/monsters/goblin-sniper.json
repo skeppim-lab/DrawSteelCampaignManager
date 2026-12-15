@@ -1,0 +1,71 @@
+{
+  "id": "goblin-sniper",
+  "name": "Goblin Sniper",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+5 bonus to ranged distance",
+  "characteristics": {
+    "might": -2,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Bow",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "If the sniper doesn't use a move action this turn, this ability gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The sniper doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

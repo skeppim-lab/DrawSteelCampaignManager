@@ -1,0 +1,78 @@
+{
+  "id": "war-dog-blood-jumper",
+  "name": "War Dog Blood Jumper",
+  "level": 10,
+  "ev": 12,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 15,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "+3 bonus to speed",
+  "characteristics": {
+    "might": 5,
+    "agility": 4,
+    "reason": 2,
+    "intuition": 3,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Jumplance",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "9 damage; <strong class=\"potency-value\">A&lt;4</strong> bleeding (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Drop Troop",
+      "effects": [
+        {
+          "effect": "If the jumper doesn't end their turn on the ground, they fall prone."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the jumper is reduced to 0 Stamina, their loyalty collar explodes, dealing 3d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

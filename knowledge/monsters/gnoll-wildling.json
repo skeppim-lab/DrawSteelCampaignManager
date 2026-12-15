@@ -1,0 +1,67 @@
+{
+  "id": "gnoll-wildling",
+  "name": "Gnoll Wildling",
+  "level": 2,
+  "ev": 4,
+  "role": "Harrier",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Gnoll"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 5,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Flail",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "3 damage",
+          "tier3": "5 damage; the wildling can make a free strike against a creature adjacent to the target"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Circle",
+      "effects": [
+        {
+          "effect": "Whenever a non-minion ally within 7 squares of the wildling is reduced to 0 Stamina, the wildling can move up to their speed."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

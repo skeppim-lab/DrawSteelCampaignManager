@@ -1,0 +1,74 @@
+{
+  "id": "faded-echo-spirit",
+  "name": "Faded Echo Spirit",
+  "level": 7,
+  "ev": 9,
+  "role": "Hexer",
+  "organization": "Minion",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": -3,
+    "agility": 4,
+    "reason": -5,
+    "intuition": 1,
+    "presence": -3
+  },
+  "immunities": {
+    "corruption": 7,
+    "poison": 7
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly",
+    "hover"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Hollow Grasp",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "3 corruption damage",
+          "tier2": "6 corruption damage; <strong class=\"potency-value\">P&lt;3</strong> weakened",
+          "tier3": "7 corruption damage; <strong class=\"potency-value\">P&lt;4</strong> weakened"
+        },
+        {
+          "name": "Effect",
+          "effect": "This weakened condition ends if an affected target ends their turn with no spirit within 5 squares of them."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Corruptive Phasing",
+      "effects": [
+        {
+          "effect": "The spirit can move through creatures and objects at their usual speed, but can't end their turn inside a creature or object. The first time in a round that the spirit moves through a creature, that creature takes 4 corruption damage. The spirit doesn't take damage from being force moved into objects."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

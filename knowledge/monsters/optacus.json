@@ -1,0 +1,65 @@
+{
+  "id": "optacus",
+  "name": "Optacus",
+  "level": 10,
+  "ev": 12,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 14,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "+4 bonus to speed",
+  "characteristics": {
+    "might": 1,
+    "agility": 3,
+    "reason": 1,
+    "intuition": 5,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Optical Flare",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 20",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "5 fire damage",
+          "tier2": "8 fire damage",
+          "tier3": "10 fire damage; this damage ignores immunity"
+        },
+        {
+          "name": "Effect",
+          "effect": "This ability ignores concealment. A winded target takes an extra 5 damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kobold-artifex",
+  "name": "Kobold Artifex",
+  "level": 1,
+  "ev": 3,
+  "role": "Controller",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 1,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Chain Hook",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage; pull 1",
+          "tier2": "4 damage; pull 2",
+          "tier3": "5 damage; pull 3"
+        },
+        {
+          "name": "Effect",
+          "effect": "If this forced movement triggers a trap that uses a power roll, that roll has a double edge."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Activate Trap",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One trap or other terrain object",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The trap or terrain object instantly triggers."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "The artifex places a new trap in the encounter and can instantly trigger it. The artifex prefers working with angry beehives, flammable oil, snare traps, and spike traps (see Dynamic Terrain)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the artifex has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

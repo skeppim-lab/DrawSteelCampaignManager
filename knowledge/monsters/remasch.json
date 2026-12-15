@@ -1,0 +1,100 @@
+{
+  "id": "remasch",
+  "name": "Remasch",
+  "level": 2,
+  "ev": 4,
+  "role": "Ambusher",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 20,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 3
+  },
+  "movementTypes": [
+    "teleport"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Abyssal Strike",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 damage; the remasch can teleport up to 2 squares",
+          "tier2": "6 damage; the remasch can teleport up to 3 squares",
+          "tier3": "8 damage; the remasch can teleport up to 5 squares"
+        },
+        {
+          "cost": "5 Malice",
+          "effect": "The remasch takes an adjacent creature with them when they teleport. The creature appears in an unoccupied space adjacent to the remasch's destination."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Grasping Shadow",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The remasch can teleport up to 2 squares and uses Abyssal Strike."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the remasch is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the remasch can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

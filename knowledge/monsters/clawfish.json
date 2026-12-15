@@ -1,0 +1,75 @@
+{
+  "id": "clawfish",
+  "name": "Clawfish",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Angulotl",
+    "Animal"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 5,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": -3,
+    "intuition": -2,
+    "presence": 1
+  },
+  "immunities": {
+    "lightning": 3,
+    "poison": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Hookclaw",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage; grabbed"
+        },
+        {
+          "name": "Effect",
+          "effect": "Any target grabbed this way takes 2 lightning damage at the start of each of their turns."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shocking",
+      "effects": [
+        {
+          "effect": "At the start of each of their turns, the clawfish deals 2 lightning damage to each wet enemy within 2 squares."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

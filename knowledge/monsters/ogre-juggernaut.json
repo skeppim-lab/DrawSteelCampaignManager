@@ -1,0 +1,144 @@
+{
+  "id": "ogre-juggernaut",
+  "name": "Ogre Juggernaut",
+  "level": 2,
+  "ev": 16,
+  "role": "Harrier",
+  "organization": "Elite",
+  "keywords": [
+    "Giant",
+    "Ogre"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 80,
+  "stability": 2,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": -1,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Pitchfork Catapult",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "7 damage",
+          "tier2": "10 damage; <strong class=\"potency-value\">A&lt;1</strong> vertical push 2",
+          "tier3": "13 damage; <strong class=\"potency-value\">A&lt;2</strong> vertical slide 3"
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "Each target who has <strong class=\"potency-value\">M&lt;1</strong> is bleeding (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Earth-Breaking Jump",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The juggernaut jumps up to 6 squares before using this ability."
+        },
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage",
+          "tier2": "6 damage; push 2; <strong class=\"potency-value\">M&lt;1</strong> prone",
+          "tier3": "9 damage; push 4; <strong class=\"potency-value\">M&lt;2</strong> prone"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Horrible Bellow",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "<strong class=\"potency-value\">I&lt;0</strong> frightened (save ends)",
+          "tier2": "<strong class=\"potency-value\">I&lt;1</strong> frightened (save ends)",
+          "tier3": "<strong class=\"potency-value\">I&lt;2</strong> frightened (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "While a target is frightened this way, any ogre gains an edge on strikes against them."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Hrraaaaaagh!",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Free triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The juggernaut takes damage.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The juggernaut moves up to their speed and can make a free strike."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Destructive Path",
+      "effects": [
+        {
+          "effect": "The juggernaut automatically destroys any mundane size 1 objects in their path when they move or are force moved. They can break through any mundane wall made of wood, stone, or a similarly sturdy material this way as long as the wall is 2 squares thick or less."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Defiant Anger",
+      "effects": [
+        {
+          "effect": "While winded, the juggernaut has damage immunity 2."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

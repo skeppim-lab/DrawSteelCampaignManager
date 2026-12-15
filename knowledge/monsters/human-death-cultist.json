@@ -1,0 +1,93 @@
+{
+  "id": "human-death-cultist",
+  "name": "Human Death Cultist",
+  "level": 2,
+  "ev": 8,
+  "role": "Support",
+  "organization": "Platoon",
+  "keywords": [
+    "Human",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 2,
+    "psychic": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Death Scythe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 corruption damage",
+          "tier2": "9 corruption damage",
+          "tier3": "12 corruption damage; <strong class=\"potency-value\">I&lt;2</strong> weakened (save ends)"
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "The death cultist regains Stamina equal to half the damage dealt."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Rise, My Minions",
+      "cost": "1 Malice per minion",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "5 burst",
+      "target": "Each dead minion in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target who died during this encounter revives with full Stamina. They immediately die at the end of the encounter or if the death cultist is killed. A target can be revived multiple times by this ability."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Supernatural Insight",
+      "effects": [
+        {
+          "effect": "The death cultist ignores concealment if it's granted by a supernatural effect."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

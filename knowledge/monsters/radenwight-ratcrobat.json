@@ -1,0 +1,105 @@
+{
+  "id": "radenwight-ratcrobat",
+  "name": "Radenwight Ratcrobat",
+  "level": 1,
+  "ev": 6,
+  "role": "Harrier",
+  "organization": "Platoon",
+  "keywords": [
+    "Humanoid",
+    "Radenwight"
+  ],
+  "size": "1S",
+  "speed": 7,
+  "stamina": 30,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": -1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "En Garde",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage",
+          "tier2": "6 damage",
+          "tier3": "8 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The ratcrobat shifts up to 2 squares after striking the first target, then can shift 1 square after striking the second target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Over Here, Thanks",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "One enemy",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The ratcrobat slides the target up to 3 squares, then can shift into any square the target left."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ready Rodent",
+      "keywords": [
+        "Melee",
+        "Weapon"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "trigger": "An ally deals damage to the target.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The ratcrobat makes a free strike against the target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Gymratstics",
+      "effects": [
+        {
+          "effect": "The ratcrobat gains an edge on strikes against larger creatures."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ogre-blue-blood",
+  "name": "Ogre Blue Blood",
+  "level": 7,
+  "ev": 9,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Giant",
+    "Ogre"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 13,
+  "stability": 4,
+  "freeStrike": 4,
+  "withCaptain": "Gain an edge on strikes",
+  "characteristics": {
+    "might": 4,
+    "agility": 1,
+    "reason": -1,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Crush Underfoot",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "4 damage",
+          "tier2": "7 damage; <strong class=\"potency-value\">M&lt;3</strong> prone",
+          "tier3": "8 damage; prone"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target who is already prone takes an extra 4 damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "In My Stead",
+      "effects": [
+        {
+          "effect": "Whenever the blue blood would make a free strike, an ally within 5 squares can make a free strike instead."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Royal Anger",
+      "effects": [
+        {
+          "effect": "The blue blood has damage immunity 2 while their squad has three or fewer minions in it."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

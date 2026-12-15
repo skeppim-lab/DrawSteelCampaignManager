@@ -1,0 +1,95 @@
+{
+  "id": "dwarf-stone-whisperer",
+  "name": "Dwarf Stone Whisperer",
+  "level": 3,
+  "ev": 10,
+  "role": "Controller",
+  "organization": "Platoon",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 52,
+  "stability": 2,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "burrow"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Tile Slide",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "2 cube within 1",
+      "target": "Each creature and object in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 damage; slide 1; <strong class=\"potency-value\">M&lt;0</strong> slowed (save ends)",
+          "tier2": "8 damage; slide 3; <strong class=\"potency-value\">M&lt;1</strong> slowed (save ends)",
+          "tier3": "11 damage; slide 5; <strong class=\"potency-value\">M&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Stone Wave",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage; push 2; <strong class=\"potency-value\">R&lt;1</strong> slowed (save ends)",
+          "tier2": "6 damage; push 3; <strong class=\"potency-value\">R&lt;2</strong> slowed (save ends)",
+          "tier3": "9 damage; push 3; <strong class=\"potency-value\">R&lt;3</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area is difficult terrain for enemies. A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Stone Walker",
+      "effects": [
+        {
+          "effect": "Whenever the stone whisperer willingly moves, they can phase through up to 2 squares of stone as part of that movement. If they end their movement inside stone, they are shunted out into the space from which they entered it."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

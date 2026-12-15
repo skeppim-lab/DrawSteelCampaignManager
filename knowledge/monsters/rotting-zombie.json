@@ -1,0 +1,70 @@
+{
+  "id": "rotting-zombie",
+  "name": "Rotting Zombie",
+  "level": 1,
+  "ev": 3,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 4,
+  "stamina": 5,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+1 damage bonus to strikes",
+  "characteristics": {
+    "might": 2,
+    "agility": -2,
+    "reason": -5,
+    "intuition": -2,
+    "presence": -3
+  },
+  "immunities": {
+    "corruption": 1,
+    "poison": 1
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Rotting Fist",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage",
+          "tier2": "4 damage",
+          "tier3": "5 damage; <strong class=\"potency-value\">M&lt;2</strong> prone if size 1, or slowed (save ends) otherwise"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Grasp",
+      "effects": [
+        {
+          "effect": "When the rotting zombie is reduced to 0 Stamina, their space is difficult terrain. The first time any enemy who has <strong class=\"potency-value\">M&lt;2</strong> enters this space, they are slowed (save ends) and the effect ends."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

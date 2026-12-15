@@ -1,0 +1,101 @@
+{
+  "id": "styrich",
+  "name": "Styrich",
+  "level": 8,
+  "ev": 10,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1L",
+  "speed": 6,
+  "stamina": 45,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 4,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Hair Whip",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 4",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "7 damage; pull 1",
+          "tier2": "10 damage; pull 2, grabbed",
+          "tier3": "12 damage; pull 3, grabbed"
+        },
+        {
+          "name": "Effect",
+          "effect": "Any target restrained by the styrich's Tangled Nest ability can be pulled the distance determined by the power roll."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Tangled Nest",
+      "cost": "5 Malice",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "4 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "<strong class=\"potency-value\">A&lt;2</strong> slowed (save ends)",
+          "tier2": "Slowed (EoT) or <strong class=\"potency-value\">A&lt;3</strong> 3 damage and restrained (EoT)",
+          "tier3": "Restrained (EoT) or <strong class=\"potency-value\">A&lt;4</strong> 3 damage and restrained (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the styrich is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the styrich can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

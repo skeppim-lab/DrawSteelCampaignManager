@@ -1,0 +1,108 @@
+{
+  "id": "high-elf-wyrd",
+  "name": "High Elf Wyrd",
+  "level": 3,
+  "ev": 10,
+  "role": "Controller",
+  "organization": "Platoon",
+  "keywords": [
+    "Fey",
+    "High Elf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 1,
+    "reason": 2,
+    "intuition": -1,
+    "presence": 2
+  },
+  "immunities": {
+    "psychic": 5
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Twystrd",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "1 cube within 5",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "Vertical push 3",
+          "tier2": "Vertical push 5",
+          "tier3": "Vertical push 6"
+        },
+        {
+          "name": "Effect",
+          "effect": "For each elemental mote adjacent to the wyrd, the size of the cube increases by 1."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Summon Elemental",
+      "cost": "2 Malice",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 5",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The wyrd summons two elemental motes or two soot crows into unoccupied spaces within distance."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Wyrd Warp",
+      "cost": "2 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "8 wall within 8",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The wyrd shapes the land in the area as if it were loose clay, either raising the ground or pushing it down to create a trench. Any creature in the area moves with the terrain to its new higher elevation, or falls if the ground is lowered beneath them."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Otherworldly Grace",
+      "effects": [
+        {
+          "effect": "At the start of each of their turns, the wyrd can choose one effect on them that can be ended by a saving throw. That effect instead ends at the end of their turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

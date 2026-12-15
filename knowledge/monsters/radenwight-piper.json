@@ -1,0 +1,111 @@
+{
+  "id": "radenwight-piper",
+  "name": "Radenwight Piper",
+  "level": 1,
+  "ev": 6,
+  "role": "Support",
+  "organization": "Platoon",
+  "keywords": [
+    "Humanoid",
+    "Radenwight"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 30,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Piercing Trill",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 sonic damage; push 1",
+          "tier2": "7 sonic damage; push 3",
+          "tier3": "9 sonic damage; push 4"
+        },
+        {
+          "name": "Effect",
+          "effect": "The piper or one ally within distance regains Stamina equal to the damage dealt."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Vivace Vivace!",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 burst",
+      "target": "Each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target who has used their Ready Rodent ability this round regains the use of their triggered action."
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "The area increases to a 6 burst."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ready Rodent",
+      "keywords": [
+        "Melee",
+        "Weapon"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "trigger": "An ally deals damage to the target.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The piper makes a free strike against the target."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Musical Suggestion",
+      "effects": [
+        {
+          "effect": "At the end of the piper's turn, they can slide one adjacent creature up to 2 squares, ignoring stability."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "html": "00_indice.html",
+    "pdf": "00_indice_del_bestiario.pdf",
+    "count": 413
+  },
+  {
+    "html": "01_niveles_1-2.html",
+    "pdf": "01_niveles_1-2.pdf",
+    "count": 167
+  },
+  {
+    "html": "02_niveles_3-4.html",
+    "pdf": "02_niveles_3-4.pdf",
+    "count": 80
+  },
+  {
+    "html": "03_niveles_5-6.html",
+    "pdf": "03_niveles_5-6.pdf",
+    "count": 70
+  },
+  {
+    "html": "04_niveles_7-8.html",
+    "pdf": "04_niveles_7-8.pdf",
+    "count": 50
+  },
+  {
+    "html": "05_niveles_9-11.html",
+    "pdf": "05_niveles_9-11.pdf",
+    "count": 46
+  },
+  {
+    "html": "06_bloques_de_malice.html",
+    "pdf": "06_bloques_de_malice.pdf",
+    "count": 63
+  }
+]

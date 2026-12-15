@@ -1,0 +1,70 @@
+{
+  "id": "giant-shambler-zombie",
+  "name": "Giant Shambler Zombie",
+  "level": 10,
+  "ev": 12,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "3",
+  "speed": 4,
+  "stamina": 17,
+  "stability": 5,
+  "freeStrike": 5,
+  "withCaptain": "+4 damage bonus to strikes",
+  "characteristics": {
+    "might": 5,
+    "agility": -3,
+    "reason": -3,
+    "intuition": 1,
+    "presence": -2
+  },
+  "immunities": {
+    "corruption": 10,
+    "poison": 10
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Rotten Kick",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "5 damage; push 2",
+          "tier2": "8 damage; push 4",
+          "tier3": "10 damage; push 6"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Meat Shield",
+      "effects": [
+        {
+          "effect": "Each ally adjacent to the shambler has damage immunity 3."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

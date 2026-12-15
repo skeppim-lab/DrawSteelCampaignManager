@@ -1,0 +1,103 @@
+{
+  "id": "big-animal-a",
+  "name": "Big Animal A",
+  "level": 1,
+  "ev": 12,
+  "role": "Mount",
+  "organization": "Elite",
+  "keywords": [
+    "Animal"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 60,
+  "stability": 1,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": -2,
+    "intuition": 1,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Natural Weapon",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "9 damage; <strong class=\"potency-value\">A&lt;1</strong> 3 damage",
+          "tier3": "12 damage; <strong class=\"potency-value\">A&lt;2</strong> 3 damage"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Toss",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "name": "Special",
+          "effect": "The target must be the animal's size or smaller."
+        },
+        {
+          "name": "Effect",
+          "effect": "The target vertical slides up to 3 squares. If the target is an ally, they can make a free strike at the end of the forced movement, then fall without taking damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Juke",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The animal is targeted by an area ability.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The animal shifts up to 2 squares before the ability resolves."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Nature's Spirit",
+      "effects": [
+        {
+          "effect": "While outdoors or in a natural environment, the animal can negate a bane on their abilities or turn a double bane into a bane."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

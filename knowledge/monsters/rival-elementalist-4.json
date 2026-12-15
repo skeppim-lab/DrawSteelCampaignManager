@@ -1,0 +1,110 @@
+{
+  "id": "rival-elementalist-4",
+  "name": "Rival Elementalist",
+  "level": 10,
+  "ev": 48,
+  "role": "Controller",
+  "organization": "Elite",
+  "keywords": [
+    "Humanoid",
+    "Rival"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 220,
+  "stability": 1,
+  "freeStrike": 10,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 3,
+    "reason": 5,
+    "intuition": 4,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Viridescent Storm",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Green",
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 5",
+          "tier1": "15 damage; slide 3; <strong class=\"potency-value\">M&lt;3</strong> 5 acid damage",
+          "tier2": "20 damage; slide 4; <strong class=\"potency-value\">M&lt;4</strong> 7 acid damage",
+          "tier3": "24 damage; slide 5; <strong class=\"potency-value\">M&lt;5</strong> 9 acid damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "One ally within distance ends all conditions on themself."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "The World Consumes",
+      "cost": "5 Malice",
+      "keywords": [
+        "Area",
+        "Green",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The area becomes overgrown with caustic vines until the end of the encounter. While in the area, any enemy has acid weakness 5 and is slowed. Any enemy who ends their turn in the area and has <strong class=\"potency-value\">M&lt;4</strong> is restrained (save ends)."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Breach of Nihility",
+      "keywords": [
+        "Magic",
+        "Void"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "trigger": "The elementalist takes damage.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The elementalist can teleport up to 5 squares. Each creature adjacent to the space they leave or appear in takes 5 corruption damage."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rivalry",
+      "effects": [
+        {
+          "effect": "At the start of an encounter, the elementalist chooses one creature within their line of effect. Both the elementalist and the creature can add a d3 roll to power rolls they make against each other."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

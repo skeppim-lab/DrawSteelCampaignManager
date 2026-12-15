@@ -1,0 +1,181 @@
+{
+  "id": "lizardfolk-deathrex",
+  "name": "Lizardfolk Deathrex",
+  "level": 1,
+  "ev": 12,
+  "role": "",
+  "organization": "Leader",
+  "keywords": [
+    "Humanoid",
+    "Lizardfolk"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 80,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Ripper Spear",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 3",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "7 damage; pull 1; <strong class=\"potency-value\">A&lt;1</strong> bleeding (save ends)",
+          "tier2": "10 damage; pull 1; <strong class=\"potency-value\">A&lt;2</strong> bleeding (save ends)",
+          "tier3": "12 damage; pull 2; <strong class=\"potency-value\">A&lt;3</strong> bleeding (save ends)"
+        },
+        {
+          "cost": "1 Malice",
+          "effect": "One target adjacent to the deathrex is grabbed in the deathrex's mouth."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Death Roll",
+      "cost": "3 Malice",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One grabbed creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "8 damage; <strong class=\"potency-value\">M&lt;1</strong> dazed (save ends)",
+          "tier2": "12 damage; <strong class=\"potency-value\">M&lt;2</strong> dazed (save ends)",
+          "tier3": "15 damage; <strong class=\"potency-value\">M&lt;3</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The target is no longer grabbed by the deathrex, and the deathrex slides them up to 5 squares."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Trundle",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The deathrex moves up to their speed. They can make a free strike against each creature who makes an opportunity attack against them during this movement."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Swat the Fly",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "The triggering creature or object",
+      "trigger": "A creature or object within distance moves or shifts away from the deathrex.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The deathrex slides the target up to 5 squares."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Rex Reptilian Escape",
+      "effects": [
+        {
+          "effect": "While the deathrex has a tail, whenever they are affected by an effect that can be ended by a saving throw or that ends at the end of their turn, they can lose their tail to immediately end that effect, then shift up to 2 squares."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Snack Attack",
+      "ability_type": "Villain Action 1",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "-",
+      "distance": "10 burst",
+      "target": "Self and each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target moves up to their speed and can make a free strike. Each target gains temporary Stamina equal to the damage they deal."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Shed Some Skin",
+      "ability_type": "Villain Action 2",
+      "keywords": [
+        "-"
+      ],
+      "usage": "-",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The deathrex shifts up to their speed, leaving behind a shed skin duplicate in the space they started in. The duplicate acts on the deathrex's turn and has the deathrex's characteristics, but has 10 Stamina and no villain actions."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Thresher Thrasher",
+      "ability_type": "Villain Action 3",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "-",
+      "distance": "10 burst",
+      "target": "Self and each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target moves up to their speed. Until the end of the encounter, whenever a creature comes adjacent to a target or starts their turn there, the target can make a free strike against them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "high-elf-ordinator",
+  "name": "High Elf Ordinator",
+  "level": 3,
+  "ev": 20,
+  "role": "",
+  "organization": "Leader",
+  "keywords": [
+    "Fey",
+    "High Elf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 120,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 3,
+    "intuition": 2,
+    "presence": 3
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Lightning Rod",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "9 lightning damage; <strong class=\"potency-value\">R&lt;1</strong> dazed (save ends)",
+          "tier2": "14 lightning damage; <strong class=\"potency-value\">R&lt;2</strong> dazed (save ends)",
+          "tier3": "17 lightning damage; <strong class=\"potency-value\">R&lt;3</strong> dazed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Until the start of the ordinator's next turn, each ally high elf in the encounter gains an edge on ability rolls against the target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Elemental Uproar",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "10 burst",
+      "target": "Each elemental ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target can move up to their speed or make a free strike. Elemental mote targets can, instead, use their Spark of Life trait."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Summon Elemental",
+      "cost": "2 Malice",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "Special",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The ordinator summons four elemental motes or four soot crows into unoccupied space within distance."
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "The ordinator instead summons one ceramic horse or one winded brambleguard into an unoccupied space within distance."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Enough!",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 10",
+      "target": "The triggering enemy",
+      "trigger": "An enemy within distance uses an ability against the ordinator or any ally within distance.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The ordinator uses Lightning Rod against the target after the ability is resolved."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Otherworldly Blessing",
+      "effects": [
+        {
+          "effect": "At the start of each of their turns, the ordinator can choose one or more effects on them that can be ended by a saving throw. The effects instead end at the end of the ordinator's turn."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Fountains Roar, Now Free From the Earth",
+      "ability_type": "Villain Action 1",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "-",
+      "distance": "10 burst",
+      "target": "Each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target glows briefly, and can end one effect on themself then move up to their speed."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "And the Sun Forsook Her Children",
+      "ability_type": "Villain Action 2",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "-",
+      "distance": "5 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target makes a **Presence test**.",
+          "tier1": "12 corruption damage; pull 5 toward the center of the cube",
+          "tier2": "9 corruption damage; pull 3 toward the center of the cube",
+          "tier3": "Pull 1 toward the center of the cube"
+        },
+        {
+          "name": "Effect",
+          "effect": "The area turns dark and distorted, and is difficult terrain for enemies."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "But We Will Change Her Mind",
+      "ability_type": "Villain Action 3",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "-",
+      "distance": "10 burst",
+      "target": "Self and each ally in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each target's free strike now has the Magic keyword and can target two creatures or objects. Additionally, each target glows with magic."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

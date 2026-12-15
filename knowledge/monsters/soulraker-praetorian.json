@@ -1,0 +1,101 @@
+{
+  "id": "soulraker-praetorian",
+  "name": "Soulraker Praetorian",
+  "level": 7,
+  "ev": 9,
+  "role": "Harrier",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Demon",
+    "Soulraker"
+  ],
+  "size": "1L",
+  "speed": 8,
+  "stamina": 45,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 4,
+    "reason": 0,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Barbed Stinger",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 4",
+          "tier1": "7 poison damage; push 2",
+          "tier2": "10 poison damage; push 2",
+          "tier3": "11 poison damage; push 4; <strong class=\"potency-value\">A&lt;4</strong> grabbed"
+        },
+        {
+          "name": "Effect",
+          "effect": "The praetorian can shift into each square the target leaves."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Stinging Departure",
+      "cost": "2 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "The triggering creature",
+      "trigger": "A creature ends the praetorian's grab.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The praetorian makes a free strike against the target, breaks off part of their stinger in the target, and shifts up to half their speed. The target is bleeding until they remove the stinger fragment as a free maneuver, taking 6 damage in the process."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Lethe",
+      "effects": [
+        {
+          "effect": "While the praetorian is winded, they gain an edge on strikes, and any strike made against them gains an edge."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Praetorian Buzzing",
+      "effects": [
+        {
+          "effect": "Any creature who starts their turn with two or more praetorians adjacent to them takes 6 sonic damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

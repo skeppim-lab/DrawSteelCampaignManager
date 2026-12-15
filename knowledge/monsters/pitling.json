@@ -1,0 +1,78 @@
+{
+  "id": "pitling",
+  "name": "Pitling",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1T",
+  "speed": 5,
+  "stamina": 3,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "+2 bonus to speed",
+  "characteristics": {
+    "might": -2,
+    "agility": 2,
+    "reason": -2,
+    "intuition": -2,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 3
+  },
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Spit",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 poison damage",
+          "tier2": "4 poison damage",
+          "tier3": "5 poison damage"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Horrid Stench",
+      "effects": [
+        {
+          "effect": "Any enemy who has three or more pitlings within 2 squares of them can't regain Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the pitling can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

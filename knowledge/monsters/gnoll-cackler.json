@@ -1,0 +1,92 @@
+{
+  "id": "gnoll-cackler",
+  "name": "Gnoll Cackler",
+  "level": 2,
+  "ev": 4,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Abyssal",
+    "Gnoll"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 15,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Moment of Brutality",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 8",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 psychic damage; <strong class=\"potency-value\">I&lt;0</strong> the target makes a free strike against a creature of the cackler's choice",
+          "tier2": "5 psychic damage; <strong class=\"potency-value\">I&lt;1</strong> the target makes a free strike against a creature of the cackler's choice",
+          "tier3": "7 psychic damage; <strong class=\"potency-value\">I&lt;2</strong> the target uses a signature ability against a creature of the cackler's choice"
+        },
+        {
+          "name": "Effect",
+          "effect": "An ally targeted by this ability ignores the damage and can make a free strike."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Cackler's Cackletongue",
+      "cost": "4 Malice",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Maneuver",
+      "distance": "2 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "Each enemy target makes an **Intuition test**. If any target hasn't used their own Cackletongue maneuver on this turn, they can use it immediately at no cost.",
+          "tier1": "Frightened (save ends)",
+          "tier2": "Frightened (EoT)",
+          "tier3": "No effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Frenzy",
+      "effects": [
+        {
+          "effect": "Whenever a non-minion ally within 5 squares of the cackler is reduced to 0 Stamina, the cackler moves up to their speed and can make a melee free strike."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

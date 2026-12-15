@@ -1,0 +1,77 @@
+{
+  "id": "radenwight-scrapper",
+  "name": "Radenwight Scrapper",
+  "level": 1,
+  "ev": 3,
+  "role": "Defender",
+  "organization": "Minion",
+  "keywords": [
+    "Humanoid",
+    "Radenwight"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 5,
+  "stability": 1,
+  "freeStrike": 1,
+  "withCaptain": "+2 bonus to melee distance",
+  "characteristics": {
+    "might": -1,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Buckler Bash",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "1 damage",
+          "tier2": "2 damage; taunted (EoT)",
+          "tier3": "3 damage; taunted (EoT)"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ready Rodent",
+      "keywords": [
+        "Melee",
+        "Weapon"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "trigger": "An ally deals damage to the target.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The scrapper makes a free strike against the target."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

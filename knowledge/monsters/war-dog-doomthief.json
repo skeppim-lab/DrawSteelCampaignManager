@@ -1,0 +1,97 @@
+{
+  "id": "war-dog-doomthief",
+  "name": "War Dog Doomthief",
+  "level": 5,
+  "ev": 7,
+  "role": "Defender",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Soulless",
+    "War Dog"
+  ],
+  "size": "1L",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 2,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": -1,
+    "reason": 0,
+    "intuition": 3,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Ripper Shrikegun",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "10 x 3 line within 1",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 damage; push 1",
+          "tier2": "5 damage; push 3",
+          "tier3": "6 damage; push 5; <strong class=\"potency-value\">A&lt;3</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "The doomthief can't willingly move on the same turn they use this ability."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Doom Magnet",
+      "effects": [
+        {
+          "effect": "The doomthief emits a 3 aura of warped fate that blocks line of effect for any enemy ability that doesn't include them as a target."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Expanding Doom",
+      "cost": "4 Malice",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The doomthief has damage immunity 4 and the size of the aura from their Doom Magnet trait increases by 3, both until the start of their next turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Loyalty Collar",
+      "effects": [
+        {
+          "effect": "When the doomthief is reduced to 0 Stamina, their loyalty collar explodes, dealing 2d6 damage to each adjacent enemy and object."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

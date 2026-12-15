@@ -1,0 +1,101 @@
+{
+  "id": "servitor-war-walker",
+  "name": "Servitor War Walker",
+  "level": 1,
+  "ev": 12,
+  "role": "Mount",
+  "organization": "Elite",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "3",
+  "speed": 8,
+  "stamina": 60,
+  "stability": 2,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": -2,
+    "intuition": 0,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Grasping Claws",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 2",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "6 damage",
+          "tier2": "9 damage",
+          "tier3": "12 damage; <strong class=\"potency-value\">M&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "A target already restrained or restrained by this ability is pulled up to 3 squares. A target restrained by a dwarf can be force moved by this ability. This forced movement doesn't end the restrained condition unless the Director determines otherwise."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Stunning Blast",
+      "cost": "3 Malice",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 lightning damage; <strong class=\"potency-value\">A&lt;0</strong> slowed (save ends)",
+          "tier2": "6 lightning damage; <strong class=\"potency-value\">A&lt;1</strong> slowed (save ends)",
+          "tier3": "7 lightning damage; <strong class=\"potency-value\">A&lt;2</strong> slowed (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Cupola",
+      "effects": [
+        {
+          "effect": "While riding the war walker, three size 1 allies can occupy the same space. Creatures riding the war walker have cover."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Mobile Prison Harness",
+      "effects": [
+        {
+          "effect": "Any restrained or slowed creature who comes adjacent to the war walker is automatically restrained (save ends) and takes a bane on power rolls. A creature restrained this way moves with the war walker."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

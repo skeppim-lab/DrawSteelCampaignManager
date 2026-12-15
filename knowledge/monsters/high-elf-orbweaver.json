@@ -1,0 +1,91 @@
+{
+  "id": "high-elf-orbweaver",
+  "name": "High Elf Orbweaver",
+  "level": 3,
+  "ev": 10,
+  "role": "Hexer",
+  "organization": "Platoon",
+  "keywords": [
+    "Fey",
+    "High Elf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 40,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Awash",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 1",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 cold damage; <strong class=\"potency-value\">M&lt;0</strong> push 3",
+          "tier2": "6 cold damage; <strong class=\"potency-value\">M&lt;1</strong> push 5 or prone",
+          "tier3": "9 cold damage; <strong class=\"potency-value\">M&lt;2</strong> slide 5 or prone"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Aetherweb",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 8",
+      "target": "Two enemies or objects",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "5 damage; <strong class=\"potency-value\">R&lt;0</strong> slowed (save ends)",
+          "tier2": "8 damage; <strong class=\"potency-value\">R&lt;1</strong> slowed (save ends)",
+          "tier3": "11 damage; <strong class=\"potency-value\">R&lt;2</strong> restrained (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Each enemy within 3 squares of a target suffers the same potency effect as the target unless they are already adjacent to them, or if they immediately shift into an unoccupied space adjacent to the target (no action required)."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Otherworldly Grace",
+      "effects": [
+        {
+          "effect": "At the start of each of their turns, the orbweaver can choose one effect on them that can be ended by a saving throw. That effect instead ends at the end of their turn."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

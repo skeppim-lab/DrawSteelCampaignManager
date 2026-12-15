@@ -1,0 +1,74 @@
+{
+  "id": "angulotl-needler",
+  "name": "Angulotl Needler",
+  "level": 1,
+  "ev": 3,
+  "role": "Artillery",
+  "organization": "Horde",
+  "keywords": [
+    "Angulotl",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 10,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 1,
+    "intuition": 0,
+    "presence": -1
+  },
+  "immunities": {
+    "poison": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Blowgun",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 poison damage",
+          "tier2": "6 poison damage",
+          "tier3": "7 poison damage"
+        },
+        {
+          "cost": "2 Malice",
+          "effect": "A target who has <strong class=\"potency-value\">M&lt;2</strong> is weakened (save ends). A target weakened this way takes 2 poison damage at the start of each of their turns."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Toxiferous",
+      "effects": [
+        {
+          "effect": "Whenever an adjacent enemy grabs the needler or uses a melee ability against them, that enemy takes 2 poison damage."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

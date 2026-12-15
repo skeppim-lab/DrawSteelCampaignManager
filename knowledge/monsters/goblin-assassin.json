@@ -1,0 +1,101 @@
+{
+  "id": "goblin-assassin",
+  "name": "Goblin Assassin",
+  "level": 1,
+  "ev": 3,
+  "role": "Ambusher",
+  "organization": "Horde",
+  "keywords": [
+    "Goblin",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 15,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": -2,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": -2
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Sword Stab",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "4 damage",
+          "tier2": "6 damage",
+          "tier3": "7 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "If this ability gains an edge or has a double edge, it deals an extra 2 damage."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Shadow Chains",
+      "cost": "3 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "Three creatures",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 corruption damage; <strong class=\"potency-value\">A&lt;0</strong> restrained (save ends)",
+          "tier2": "4 corruption damage; <strong class=\"potency-value\">A&lt;1</strong> restrained (save ends)",
+          "tier3": "5 corruption damage; <strong class=\"potency-value\">A&lt;2</strong> restrained (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Crafty",
+      "effects": [
+        {
+          "effect": "The assassin doesn't provoke opportunity attacks by moving."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Slip Away",
+      "effects": [
+        {
+          "effect": "The assassin can attempt to hide even while observed."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

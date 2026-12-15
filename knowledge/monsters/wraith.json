@@ -1,0 +1,110 @@
+{
+  "id": "wraith",
+  "name": "Wraith",
+  "level": 4,
+  "ev": 6,
+  "role": "Hexer",
+  "organization": "Horde",
+  "keywords": [
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 8,
+  "stamina": 25,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": -2,
+    "agility": 2,
+    "reason": 1,
+    "intuition": 1,
+    "presence": 3
+  },
+  "immunities": {
+    "corruption": 4,
+    "poison": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly",
+    "hover"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Chilling Gravetouch",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "5 cold damage; <strong class=\"potency-value\">P&lt;1</strong> slowed (save ends)",
+          "tier2": "7 cold damage; <strong class=\"potency-value\">P&lt;2</strong> slowed (save ends)",
+          "tier3": "9 cold damage; <strong class=\"potency-value\">P&lt;3</strong> slowed (save ends)"
+        },
+        {
+          "name": "Effect",
+          "effect": "Any living creature who dies from this damage rises at the start of the next round as a ghoul craver under the Director's control."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Hidden Movement",
+      "keywords": [
+        "-"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The wraith turns invisible, moves up to their speed, and is visible again."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Stolen Vitality",
+      "cost": "1 Malice",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Free triggered action",
+      "distance": "Ranged 5",
+      "target": "The triggering creature",
+      "trigger": "An enemy within distance regains Stamina.",
+      "effects": [
+        {
+          "name": "Effect",
+          "effect": "The target regains only half the Stamina, and the wraith regains the remaining Stamina."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Agonizing Phasing",
+      "effects": [
+        {
+          "effect": "The wraith can move through creatures and objects at their usual speed, but can't end their turn inside a creature or object. The first time in a round that the wraith moves through a creature, that creature takes 5 corruption damage and takes a bane on their next strike. The wraith doesn't take damage from being force moved into objects."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

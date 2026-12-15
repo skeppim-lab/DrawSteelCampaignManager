@@ -1,0 +1,74 @@
+{
+  "id": "grulqin",
+  "name": "Grulqin",
+  "level": 4,
+  "ev": 6,
+  "role": "Brute",
+  "organization": "Minion",
+  "keywords": [
+    "Abyssal",
+    "Demon"
+  ],
+  "size": "1L",
+  "speed": 8,
+  "stamina": 9,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "+2 damage bonus to strikes",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": -1,
+    "intuition": -1,
+    "presence": -1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "holy": 5
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Spinning Bone Blade",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object per minion",
+      "effects": [
+        {
+          "roll": "2d10 + 3",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage"
+        },
+        {
+          "name": "Effect",
+          "effect": "The grulqin gains an edge on this ability if they previously moved 3 or more squares in a straight line on their turn."
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Soulsight",
+      "effects": [
+        {
+          "effect": "Any creature within 2 squares of the grulqin can't be hidden from them."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

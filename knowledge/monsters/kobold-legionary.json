@@ -1,0 +1,91 @@
+{
+  "id": "kobold-legionary",
+  "name": "Kobold Legionary",
+  "level": 1,
+  "ev": 3,
+  "role": "Defender",
+  "organization": "Horde",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 20,
+  "stability": 0,
+  "freeStrike": 1,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Gladius",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "3 damage; taunted (EoT)",
+          "tier2": "4 damage; taunted (EoT)",
+          "tier3": "5 damage; taunted (EoT)"
+        },
+        {
+          "cost": "3 Malice",
+          "effect": "If the legionary is acting as a captain, they and each member of their squad shift up to 2 squares before this ability is used."
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Shield Bash",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + 2",
+          "tier1": "2 damage; push 1; <strong class=\"potency-value\">M&lt;0</strong> prone",
+          "tier2": "3 damage; push 1; <strong class=\"potency-value\">M&lt;1</strong> prone",
+          "tier3": "4 damage; push 1; <strong class=\"potency-value\">M&lt;2</strong> prone"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield? Shield!",
+      "effects": [
+        {
+          "effect": "While adjacent to an ally who also has this trait, the legionary has stability 1, has cover, and grants cover to allies."
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}
