@@ -1,0 +1,193 @@
+{
+  "id": "the-nameless",
+  "name": "The Nameless",
+  "level": 6,
+  "ev": 0,
+  "role": "Defender",
+  "organization": "Retainer",
+  "keywords": [
+    "Draconian",
+    "Dragon",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 66,
+  "stability": 4,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": 1,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {
+    "corruption": 6
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Baneful Blade",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 damage",
+          "tier2": "11 damage",
+          "tier3": "14 damage; push 2"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "I'm Not a Steed, You're Equipment",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "The Nameless's mentor",
+      "effects": [
+        {
+          "effect": "The Nameless's mentor enters the Nameless's space and rides on their back. The Nameless or the mentor can move the mentor to an adjacent space as a free maneuver. While in the Nameless's space, the mentor moves with them and can't use their move action, and ability rolls against the mentor take a bane.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Wing Block",
+      "effects": [
+        {
+          "effect": "Ranged strikes against the Nameless take a bane."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Looming Wings",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 corruption damage; <strong class=\"potency-value\">I&lt;WEAK</strong> weakened (save ends)",
+          "tier2": "9 corruption damage; <strong class=\"potency-value\">I&lt;AVERAGE</strong> weakened (save ends)",
+          "tier3": "12 corruption damage; <strong class=\"potency-value\">I&lt;STRONG</strong> weakened (save ends)"
+        },
+        {
+          "effect": "If the Nameless's mentor is in the area, ability rolls against the mentor have a double bane until the start of their next turn.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "It's Me You Want!",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage; taunted (EoT)",
+          "tier2": "11 damage; taunted (save ends)",
+          "tier3": "16 damage; taunted (save ends)"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Spew Death",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "5 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "effect": "The Nameless must be winded to use this ability.",
+          "name": "Special",
+          "roll": "2d10 + highest characteristic",
+          "tier1": "11 corruption damage",
+          "tier2": "16 corruption damage",
+          "tier3": "21 corruption damage"
+        },
+        {
+          "effect": "Any living minions reduced to 0 Stamina by this ability regain all their Stamina and become corporeal undead under the Nameless's control until the end of the Nameless's next turn, after which they are destroyed.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Last Stand",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One enemy",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage",
+          "tier2": "13 damage",
+          "tier3": "17 damage"
+        },
+        {
+          "effect": "The retainer and their mentor each gain 10 temporary Stamina. Additionally, each winded ally within 2 squares of the retainer can spend a Recovery.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

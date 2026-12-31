@@ -1,0 +1,8 @@
+main { max-width: 1000px; margin: 28px auto; padding: 0 20px; }
+h1 { font-size: 34px; } h2 { font-size: 22px; margin: 28px 0 10px; }
+.legal-notice { background: var(--ds-surface); border-left: 4px solid var(--ds-blood); padding: 14px 18px; margin: 18px 0; }
+.legal-notice h2 { margin: 0 0 6px; font-size: 18px; } .legal-notice p { margin: 0; max-width: 80ch; }
+ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 10px; }
+li a { display: block; background: var(--ds-surface); border: 1px solid var(--ds-line); border-radius: var(--ds-radius); padding: 14px; font-weight: 600; text-decoration: none; }
+li a:hover { border-color: var(--ds-ember); }
+.sources { color: var(--ds-ink-muted); font-size: 14px; overflow-wrap: anywhere; }

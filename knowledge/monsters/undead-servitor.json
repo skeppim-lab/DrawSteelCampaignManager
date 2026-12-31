@@ -1,0 +1,215 @@
+{
+  "id": "undead-servitor",
+  "name": "Undead Servitor",
+  "level": 1,
+  "ev": 0,
+  "role": "Brute",
+  "organization": "Retainer",
+  "keywords": [
+    "Soulless",
+    "Undead"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 21,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": -1,
+    "reason": -3,
+    "intuition": -1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Lurching Swipe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "10 damage"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Arise",
+      "effects": [
+        {
+          "effect": "The first time in an encounter that the servitor is reduced to 0 Stamina by damage that isn't fire damage or holy damage and their body isn't destroyed, they regain half their Stamina maximum and fall prone."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Grab and Bite",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage; <strong class=\"potency-value\">M&lt;WEAK</strong> grabbed",
+          "tier2": "11 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> grabbed",
+          "tier3": "16 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> grabbed"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Big Windup",
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "Until the start of the retainer's next turn, strikes made against the retainer gain an edge. At the start of the retainer's next turn, they gain 2 surges, and any ability they use before the end of their turn that force moves a creature can move that creature 2 additional squares.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Death to Death",
+      "cost": "Encounter",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 corruption damage; <strong class=\"potency-value\">P&lt;WEAK</strong> weakened (save ends)",
+          "tier2": "13 corruption damage; <strong class=\"potency-value\">P&lt;AVERAGE</strong> weakened (save ends)",
+          "tier3": "17 corruption damage; <strong class=\"potency-value\">P&lt;STRONG</strong> weakened (save ends)"
+        },
+        {
+          "effect": "Before making the strike, the servitor can teleport up to 10 squares to a space containing a dead creature, then burst out of the creature's body.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Overhand Swat",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage",
+          "tier2": "13 damage; push 2",
+          "tier3": "16 damage; push 3; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        },
+        {
+          "effect": "If the target ends any forced movement from this ability in a square adjacent to the retainer's mentor, the mentor can make a melee free strike against them.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Death Miasma",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Free triggered action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "effect": "The servitor is reduced to 0 Stamina.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The servitor explodes.",
+          "name": "Effect",
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 corruption damage",
+          "tier2": "10 corruption damage",
+          "tier3": "14 corruption damage"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Dizzying Sweep",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "10 damage; push 1",
+          "tier2": "14 damage; push 2",
+          "tier3": "20 damage; push 4"
+        },
+        {
+          "effect": "The retainer is dazed until the end of their next turn.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "id": "angulotl-hopper",
+  "name": "Angulotl Hopper",
+  "level": 1,
+  "ev": 0,
+  "role": "Harrier",
+  "organization": "Retainer",
+  "keywords": [
+    "Angulotl",
+    "Humanoid"
+  ],
+  "size": "1S",
+  "speed": 6,
+  "stamina": 21,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {
+    "poison": 2
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "climb",
+    "swim"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Leapfrog",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage"
+        },
+        {
+          "effect": "Before or after making this strike, the hopper jumps up to 2 squares, or up to 4 squares if they jump over their mentor's space.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Toxiferous",
+      "effects": [
+        {
+          "effect": "Whenever an adjacent enemy grabs the hopper or uses a melee ability against them, that enemy takes 3 poison damage."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Leaping Attack",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage; <strong class=\"potency-value\">M&lt;WEAK</strong>, prone",
+          "tier2": "9 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong>, prone",
+          "tier3": "12 damage; <strong class=\"potency-value\">M&lt;STRONG</strong>, prone"
+        },
+        {
+          "effect": "The hopper can jump up to their speed in a straight line before the strike without provoking opportunity attacks. If they jump 2 or more squares this way, they gain 1 surge.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Tackle",
+      "cost": "Encounter",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One enemy",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage; push 1",
+          "tier2": "9 damage; push 2",
+          "tier3": "12 damage; push 4"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Three-Poison Dart",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 poison damage; <strong class=\"potency-value\">M&lt;WEAK</strong>, weakened (save ends)",
+          "tier2": "9 poison damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong>, slowed and weakened (save ends)",
+          "tier3": "12 poison damage; <strong class=\"potency-value\">M&lt;STRONG</strong>, dazed, slowed, and weakened (save ends)"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Meet You There",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage",
+          "tier2": "10 damage",
+          "tier3": "15 damage"
+        },
+        {
+          "effect": "Before or after the strike, the retainer and their mentor can each shift up to their speed.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Trip of the Tongue",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "effect": "A creature moves within distance.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "If the target has <strong class=\"potency-value\">M&lt;AVERAGE</strong>, their movement ends, they are knocked prone, and one ally within distance gains 2 surges.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Nab and Stab",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "11 damage; one target who has <strong class=\"potency-value\">M&lt;WEAK</strong> is grabbed",
+          "tier2": "16 damage; one target who has <strong class=\"potency-value\">M&lt;AVERAGE</strong> is grabbed",
+          "tier3": "21 damage; one target who has <strong class=\"potency-value\">M&lt;STRONG</strong> is grabbed"
+        },
+        {
+          "effect": "The retainer shifts up to 2 squares, and can move a creature grabbed using this ability with them.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

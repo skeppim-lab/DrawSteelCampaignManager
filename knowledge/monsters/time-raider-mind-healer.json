@@ -1,0 +1,207 @@
+{
+  "id": "time-raider-mind-healer",
+  "name": "Time Raider Mind Healer",
+  "level": 3,
+  "ev": 0,
+  "role": "Support",
+  "organization": "Retainer",
+  "keywords": [
+    "Humanoid",
+    "Time Raider"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 39,
+  "stability": 0,
+  "freeStrike": 4,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 2,
+    "intuition": 2,
+    "presence": 0
+  },
+  "immunities": {
+    "psychic": 5
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Laser Lancet",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 3",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 fire damage",
+          "tier2": "8 fire damage",
+          "tier3": "11 fire damage"
+        },
+        {
+          "effect": "If the mind healer targets an ally, the ability deals no damage. Additionally, the target can end one effect on them that can be ended by a saving throw or that ends at the end of their turn.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Foresight",
+      "effects": [
+        {
+          "effect": "The mind healer doesn't take a bane on strikes against creatures with concealment."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Stim Charge",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 3",
+      "target": "One creature",
+      "effects": [
+        {
+          "effect": "The target can spend 1 Recovery, and has their speed doubled until the end of their next turn.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Battlefield Medic",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "Self or one ally",
+      "effects": [
+        {
+          "effect": "The target spends a Recovery, and ability rolls against the target take a bane until the start of the retainer's next turn.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Mind Whelm",
+      "cost": "Encounter",
+      "keywords": [
+        "Psionic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 3",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 psychic damage; <strong class=\"potency-value\">R&lt;WEAK</strong> frightened (save ends)",
+          "tier2": "13 psychic damage; <strong class=\"potency-value\">R&lt;AVERAGE</strong> frightened (save ends)",
+          "tier3": "17 psychic damage; <strong class=\"potency-value\">R&lt;STRONG</strong> frightened (save ends)"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Focus Fire",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "9 damage",
+          "tier2": "13 damage",
+          "tier3": "18 damage"
+        },
+        {
+          "effect": "One ally within distance gains 2 surges.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Psychic Short Circuit",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Psionic"
+      ],
+      "usage": "Main action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "11 psychic damage",
+          "tier2": "16 psychic damage",
+          "tier3": "21 psychic damage"
+        },
+        {
+          "effect": "If the mind healer is dazed, frightened, or taunted, they can end one of those conditions and impose the same condition on one enemy in the area. Additionally, they can do the same for their mentor if the mentor is in the area and is dazed, frightened, or taunted.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Back from the Dead",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One ally",
+      "effects": [
+        {
+          "effect": "If the target is at or below 0 Stamina, or if they have died due to Stamina loss since the end of the retainer's last turn, the target is alive with 1 Stamina and can spend a Recovery.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

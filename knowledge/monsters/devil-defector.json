@@ -1,0 +1,192 @@
+{
+  "id": "devil-defector",
+  "name": "Devil Defector",
+  "level": 5,
+  "ev": 0,
+  "role": "Hexer",
+  "organization": "Retainer",
+  "keywords": [
+    "Devil",
+    "Infernal"
+  ],
+  "size": "1M",
+  "speed": 6,
+  "stamina": 57,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 2,
+    "reason": 3,
+    "intuition": 1,
+    "presence": 2
+  },
+  "immunities": {
+    "fire": 5
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "fly"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Black Flame",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 corruption or fire damage",
+          "tier2": "10 corruption or fire damage",
+          "tier3": "13 corruption or fire damage"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Tempting Offer",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Free triggered action",
+      "distance": "Ranged 10",
+      "target": "The triggering creature",
+      "trigger": "A sapient enemy is reduced to 0 Stamina.",
+      "effects": [
+        {
+          "effect": "The defector makes an offer to keep the target alive. If the target accepts, they are reduced to 1 Stamina instead. On the target's next turn, the defector controls their move action and the target must use a signature ability against a creature of the defector's choice or immediately die. To have the target turn down the offer, the Diretor must spend 3 Malice.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "True Name",
+      "effects": [
+        {
+          "effect": "If a creature within 10 squares speaks the defector's true name, the defector loses their damage immunities and their Tempting Offer triggered action until the end of the encounter."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Flames of Revenge",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 corruption damage",
+          "tier2": "10 corruption damage",
+          "tier3": "14 corruption damage"
+        },
+        {
+          "effect": "If the defector's mentor is in the area, the mentor burns with flame until the end of the defector's next turn. While this fire burns the mentor has fire immunity 10, and any creature who targets the mentor with a strike takes 10 fire damage.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Take Root",
+      "cost": "Encounter",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage; <strong class=\"potency-value\">M&lt;WEAK</strong> slowed (save ends)",
+          "tier2": "9 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> slowed (save ends)",
+          "tier3": "12 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> slowed (save ends)"
+        },
+        {
+          "effect": "While the target is slowed this way, if they end their turn without moving on that turn, they are no longer slowed and are restrained (save ends).",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Hell On Earth",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "5 cube within 10",
+      "target": "Special",
+      "effects": [
+        {
+          "effect": "The area burns with infernal fire until the end of the devil's next turn. Any enemy of the defector who ends their turn in the area takes 10 fire damage, and if they have <strong class=\"potency-value\">P&lt;AVERAGE</strong> they are frightened (save ends).",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Mazed",
+      "cost": "Encounter",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage; if the target has <strong class=\"potency-value\">M&lt;WEAK</strong> they are mazed (save ends)",
+          "tier2": "11 damage; if the target has <strong class=\"potency-value\">M&lt;AVERAGE</strong> they are mazed (save ends)",
+          "tier3": "16 damage; if the target has <strong class=\"potency-value\">M&lt;STRONG</strong> they are mazed (save ends)"
+        },
+        {
+          "effect": "While mazed, the target is dazed. Additionally, at the end of each of the mazed target's turns, the retainer can cause the target to move up to their speed in a straight line in a direction of the retainer's choice. This is not forced movement, and the movement ends if it would cause the target to enter difficult or damaging terrain.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

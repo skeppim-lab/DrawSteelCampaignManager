@@ -1,0 +1,210 @@
+{
+  "id": "kobold-shieldbearer",
+  "name": "Kobold Shieldbearer",
+  "level": 1,
+  "ev": 0,
+  "role": "Defender",
+  "organization": "Retainer",
+  "keywords": [
+    "Humanoid",
+    "Kobold"
+  ],
+  "size": "2",
+  "speed": 5,
+  "stamina": 21,
+  "stability": 4,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Gladius",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage; taunted (EoT)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Shield, Boss?",
+      "effects": [
+        {
+          "effect": "While the shieldbearer is adjacent to their mentor, both have a +1 bonus to stability, have cover, and grant cover to allies."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Shield Block",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 5",
+      "target": "The shieldbearer's mentor",
+      "effects": [
+        {
+          "effect": "The mentor takes damage from a strike while within distance.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The shieldbearer blocks the strike (if adjacent to the mentor) or throws their shield into the mentor's space. The triggering strike's damage is halved and the potency of any potency effects is reduced by 1. If the shieldbearer threw their shield, it bounces back to their hand.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Watch Out!",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "The retainer's mentor",
+      "effects": [
+        {
+          "effect": "The target takes damage from a strike.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The retainer pushes the target or the attacking creature up to 2 squares. If that moves the mentor out of distance of the strike, the strike has no effect.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Living Backpack",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "The shieldbearer's mentor",
+      "effects": [
+        {
+          "effect": "The shieldbearer straps their shield on their back and climbs onto their mentor's back, entering the mentor's space. While the shieldbearer is on their mentor's back, each of them gains 10 temporary Stamina and can use Shield Block as a triggered action targeting an ally instead of the shieldbearer's mentor. Additionally, the shieldbearer moves with the mentor, and they can't use main actions, maneuvers, or move actions except to end this effect as a maneuver. The effect also ends if the shieldbearer is force moved away from their mentor or knocked prone. If the shieldbearer is still in their mentor's space when the effect ends, they move into an adjacent unoccupied space of their choice.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "It's Me You Want!",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Two creatures",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage; taunted (EoT)",
+          "tier2": "11 damage; taunted (save ends)",
+          "tier3": "16 damage; taunted (save ends)"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Let's Go Sledding",
+      "cost": "Encounter",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Three enemies",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 damage; <strong class=\"potency-value\">M&lt;WEAK</strong> prone",
+          "tier2": "10 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> prone",
+          "tier3": "14 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        },
+        {
+          "effect": "If this ability is used as part of the Charge main action, the shieldbearer gains 2 surges that can be used immediately.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Last Stand",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One enemy",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage",
+          "tier2": "13 damage",
+          "tier3": "17 damage"
+        },
+        {
+          "effect": "The retainer and their mentor each gain 10 temporary Stamina. Additionally, each winded ally within 2 squares of the retainer can spend a Recovery.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

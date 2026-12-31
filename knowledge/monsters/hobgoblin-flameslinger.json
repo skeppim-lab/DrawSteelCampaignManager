@@ -1,0 +1,203 @@
+{
+  "id": "hobgoblin-flameslinger",
+  "name": "Hobgoblin Flameslinger",
+  "level": 4,
+  "ev": 0,
+  "role": "Controller",
+  "organization": "Retainer",
+  "keywords": [
+    "Goblin",
+    "Hobgoblin",
+    "Humanoid",
+    "Infernal"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 48,
+  "stability": 0,
+  "freeStrike": 5,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 0,
+    "reason": 2,
+    "intuition": 1,
+    "presence": 3
+  },
+  "immunities": {
+    "fire": 4
+  },
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Fire Curse",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 fire damage",
+          "tier2": "9 fire damage",
+          "tier3": "12 fire damage; <strong class=\"potency-value\">A&lt;STRONG</strong> the target is burning (save ends)"
+        },
+        {
+          "effect": "A burning creature takes 1d6 fire damage at the start of each of their turns. A burning object takes 1d6 fire damage at the end of each round.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Fuel for the Fire",
+      "keywords": [
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "effect": "Until the end of the flameslinger's next turn, the target has fire weakness equal to the flameslinger's level. If the target is the flameslinger's mentor, they instead have fire immunity equal to the flameslinger's level.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Infernal Ichor",
+      "effects": [
+        {
+          "effect": "When the flameslinger is reduced to 0 Stamina, they spray buring blood. Each creature adjacent to the flameslinger takes 3 fire damage."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Unholy Attraction",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Magic",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage; pull 1",
+          "tier2": "12 damage; pull 2",
+          "tier3": "16 damage, pull 4"
+        },
+        {
+          "effect": "A target who is pulled adjacent to the flameslinger and who has <strong class=\"potency-value\">P&lt;AVERAGE</strong> is knocked prone.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Oil Slick",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 10",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 poison damage; <strong class=\"potency-value\">M&lt;WEAK</strong> prone",
+          "tier2": "8 poison damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> prone",
+          "tier3": "11 poison damage; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        },
+        {
+          "effect": "The area is difficult terrain for enemies. Any enemy has fire weakness 5 while in the area, and any enemy who ends their turn in the area and has no movement remaining falls prone.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Fire Spiral",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Magic"
+      ],
+      "usage": "Main action",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage; push 2",
+          "tier2": "12 damage; push 3",
+          "tier3": "16 damage; push 5"
+        },
+        {
+          "effect": "If the flameslinger's mentor is within 10 squares of the flameslinger, the mentor can be the source of the burst instead of the flameslinger.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Shattering Shards",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One Object",
+      "effects": [
+        {
+          "effect": "The target must be size 1M or smaller.",
+          "name": "Special",
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage",
+          "tier2": "11 damage",
+          "tier3": "16 damage"
+        },
+        {
+          "effect": "The area within 2 squares of the target is difficult terrain, and each enemy in the area takes the same damage the object took.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

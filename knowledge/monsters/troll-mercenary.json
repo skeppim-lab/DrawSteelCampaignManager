@@ -1,0 +1,188 @@
+{
+  "id": "troll-mercenary",
+  "name": "Troll Mercenary",
+  "level": 5,
+  "ev": 0,
+  "role": "Brute",
+  "organization": "Retainer",
+  "keywords": [
+    "Giant",
+    "Troll"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 57,
+  "stability": 4,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 3,
+    "agility": 1,
+    "reason": -1,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {
+    "acid": 5,
+    "fire": 0
+  },
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Big Bite",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 damage",
+          "tier2": "11 damage",
+          "tier3": "14 damage"
+        },
+        {
+          "effect": "The mercenary regains Stamina equal to half the damage dealt.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Troll Roar",
+      "cost": "Encounter",
+      "keywords": [
+        "Area"
+      ],
+      "usage": "Maneuver",
+      "distance": "3 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "<strong class=\"potency-value\">P&lt;WEAK</strong> frightened (save ends)",
+          "tier2": "<strong class=\"potency-value\">P&lt;AVERAGE</strong> frightened (save ends)",
+          "tier3": "<strong class=\"potency-value\">P&lt;STRONG</strong> frightened (save ends), push 3, prone"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Relentless Hunger",
+      "effects": [
+        {
+          "effect": "The mercenary dies only if they are reduced to 0 Stamina by acid or fire damage, if they end their turn with 0 Stamina, or if they take acid or fire damage while at 0 Stamina."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Hangry Frenzy",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Three creatures",
+      "effects": [
+        {
+          "effect": "The mercenary must be winded to use this ability. The mercenary uses Big Bite against each target.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Overhand Swat",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage",
+          "tier2": "13 damage; push 2",
+          "tier3": "16 damage; push 3; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        },
+        {
+          "effect": "If the target ends any forced movement from this ability in a square adjacent to the retainer's mentor, the mentor can make a melee free strike against them.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Fire Bad",
+      "cost": "Encounter",
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "An ability deals acid or fire damage to the mercenary.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The mercenary moves up to their speed. If this movement takes them beyond the distance of the triggering ability, the ability has no effect on them.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Dizzying Sweep",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "10 damage; push 1",
+          "tier2": "14 damage; push 2",
+          "tier3": "20 damage; push 4"
+        },
+        {
+          "effect": "The retainer is dazed until the end of their next turn.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

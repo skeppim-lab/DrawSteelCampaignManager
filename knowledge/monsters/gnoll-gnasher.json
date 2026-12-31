@@ -1,0 +1,209 @@
+{
+  "id": "gnoll-gnasher",
+  "name": "Gnoll Gnasher",
+  "level": 2,
+  "ev": 0,
+  "role": "Harrier",
+  "organization": "Retainer",
+  "keywords": [
+    "Abyssal",
+    "Gnoll"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 30,
+  "stability": 1,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 1,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 1
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Gnash",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "10 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> bleeding (save ends)"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Death Frenzy",
+      "effects": [
+        {
+          "effect": "Whenever a non-minion ally within 7 squares of the gnasher is reduced to 0 Stamina, the gnasher moves up to their speed and can make a melee free strike."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Frenzied Bite",
+      "cost": "Encounter",
+      "usage": "Triggered action",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "An enemy within 5 squares is reduced to 0 Stamina.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The gnasher moves up to their speed and can use their signature ability.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Tackle",
+      "cost": "Encounter",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One enemy",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage; push 1",
+          "tier2": "9 damage; push 2",
+          "tier3": "12 damage; push 4"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Flurry of Fangs",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "Three creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage",
+          "tier2": "11 damage",
+          "tier3": "16 damage"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Meet You There",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage",
+          "tier2": "10 damage",
+          "tier3": "15 damage"
+        },
+        {
+          "effect": "Before or after the strike, the retainer and their mentor can each shift up to their speed.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Horrific Feast",
+      "cost": "Encounter",
+      "usage": "Main action",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "The gnasher reduces a creature to 0 Stamina.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The gnasher consumes part of the target's body. The gnasher can spend a Recovery, and each enemy within 5 squares of the gnasher who has <strong class=\"potency-value\">I&lt;AVERAGE</strong> is frightened (save ends).",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Nab and Stab",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "11 damage; one target who has <strong class=\"potency-value\">M&lt;WEAK</strong> is grabbed",
+          "tier2": "16 damage; one target who has <strong class=\"potency-value\">M&lt;AVERAGE</strong> is grabbed",
+          "tier3": "21 damage; one target who has <strong class=\"potency-value\">M&lt;STRONG</strong> is grabbed"
+        },
+        {
+          "effect": "The retainer shifts up to 2 squares, and can move a creature grabbed using this ability with them.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

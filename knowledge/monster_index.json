@@ -412,7 +412,31 @@
     "necrotic-eye": "Necrotic Eye",
     "toxic-eye": "Toxic Eye",
     "xorannox-the-tyract": "Xorannox The Tyract",
-    "zapper-eye": "Zapper Eye"
+    "zapper-eye": "Zapper Eye",
+    "lightbender": "Lightbender",
+    "lightbender-pouncer": "Lightbender Pouncer",
+    "noncombatant": "Noncombatant",
+    "angulotl-hopper": "Angulotl Hopper",
+    "bugbear-commando": "Bugbear Commando",
+    "devil-defector": "Devil Defector",
+    "dwarf-mortar": "Dwarf Mortar",
+    "gnoll-gnasher": "Gnoll Gnasher",
+    "goblin-guide": "Goblin Guide",
+    "high-elf-weatherwise": "High Elf Weatherwise",
+    "hobgoblin-flameslinger": "Hobgoblin Flameslinger",
+    "human-warrior": "Human Warrior",
+    "kobold-shieldbearer": "Kobold Shieldbearer",
+    "minotaur-gorer": "Minotaur Gorer",
+    "orc-charger": "Orc Charger",
+    "radenwight-sidekick": "Radenwight Sidekick",
+    "shadow-elf-shade": "Shadow Elf Shade",
+    "the-nameless": "The Nameless",
+    "time-raider-mind-healer": "Time Raider Mind Healer",
+    "troll-mercenary": "Troll Mercenary",
+    "undead-servitor": "Undead Servitor",
+    "unquiet-spirit": "Unquiet Spirit",
+    "vampire-rebel": "Vampire Rebel",
+    "wode-elf-arrowswift": "Wode Elf Arrowswift"
   },
   "keyword": {
     "human": [
@@ -431,7 +455,8 @@
       "human-rogue",
       "human-scoundrel",
       "human-storm-mage",
-      "human-trickshot"
+      "human-trickshot",
+      "human-warrior"
     ],
     "humanoid": [
       "ajax-the-invincible",
@@ -660,7 +685,22 @@
       "war-dog-tormentite",
       "war-dog-war-doc",
       "war-dog-war-frog",
-      "werewolf"
+      "werewolf",
+      "angulotl-hopper",
+      "bugbear-commando",
+      "dwarf-mortar",
+      "goblin-guide",
+      "high-elf-weatherwise",
+      "hobgoblin-flameslinger",
+      "human-warrior",
+      "kobold-shieldbearer",
+      "minotaur-gorer",
+      "orc-charger",
+      "radenwight-sidekick",
+      "shadow-elf-shade",
+      "the-nameless",
+      "time-raider-mind-healer",
+      "wode-elf-arrowswift"
     ],
     "angulotl": [
       "angulotl-cleaver",
@@ -670,7 +710,8 @@
       "angulotl-pollywog",
       "angulotl-slink",
       "angulotl-wave",
-      "clawfish"
+      "clawfish",
+      "angulotl-hopper"
     ],
     "animal": [
       "clawfish",
@@ -707,7 +748,9 @@
       "shieldscale-drangolin",
       "manticore",
       "wyvern-lurker",
-      "wyvern-predator"
+      "wyvern-predator",
+      "lightbender",
+      "lightbender-pouncer"
     ],
     "construct": [
       "ashen-hoarder",
@@ -754,7 +797,10 @@
       "waxen",
       "wraith-skulker",
       "wraith",
-      "zombie"
+      "zombie",
+      "undead-servitor",
+      "unquiet-spirit",
+      "vampire-rebel"
     ],
     "basilisk": [
       "basilisk-tonguesnapper",
@@ -787,7 +833,8 @@
       "troll-crack-trooper",
       "troll-glutton",
       "troll-ravager",
-      "troll-whelp"
+      "troll-whelp",
+      "troll-mercenary"
     ],
     "bugbear": [
       "bugbear-channeler",
@@ -796,7 +843,8 @@
       "bugbear-mob",
       "bugbear-roughneck",
       "bugbear-snare",
-      "bugbear-sneak"
+      "bugbear-sneak",
+      "bugbear-commando"
     ],
     "fey": [
       "bugbear-channeler",
@@ -841,7 +889,11 @@
       "wode-elf-sentry",
       "wode-elf-warleader",
       "wode-elf-yeoman",
-      "wode-hag"
+      "wode-hag",
+      "bugbear-commando",
+      "high-elf-weatherwise",
+      "shadow-elf-shade",
+      "wode-elf-arrowswift"
     ],
     "goblin": [
       "bugbear-channeler",
@@ -875,7 +927,10 @@
       "hobgoblin-recruit",
       "hobgoblin-redglare",
       "hobgoblin-smokebinder",
-      "hobgoblin-war-mage"
+      "hobgoblin-war-mage",
+      "bugbear-commando",
+      "goblin-guide",
+      "hobgoblin-flameslinger"
     ],
     "chimera": [
       "chimera"
@@ -885,7 +940,8 @@
       "blood-starved-vampire",
       "vampire-lord",
       "vampire-spawn",
-      "vampire"
+      "vampire",
+      "vampire-rebel"
     ],
     "abyssal": [
       "aurumvas",
@@ -932,7 +988,8 @@
       "gnoll-marauder",
       "gnoll-wildling",
       "tusker-demon",
-      "slaughter-demon"
+      "slaughter-demon",
+      "gnoll-gnasher"
     ],
     "demon": [
       "aurumvas",
@@ -988,7 +1045,8 @@
       "devil-magistrate",
       "devil-notary",
       "devil-scrivener",
-      "grilp"
+      "grilp",
+      "devil-defector"
     ],
     "infernal": [
       "devil-adjudicator",
@@ -1012,7 +1070,9 @@
       "hobgoblin-recruit",
       "hobgoblin-redglare",
       "hobgoblin-smokebinder",
-      "hobgoblin-war-mage"
+      "hobgoblin-war-mage",
+      "devil-defector",
+      "hobgoblin-flameslinger"
     ],
     "draconian": [
       "aeolyxria-the-uncanny",
@@ -1020,7 +1080,8 @@
       "locratix-the-morningstar",
       "lydixavus-the-deadeye",
       "myxovidan-the-sintaker",
-      "phrrygalax-the-subduer"
+      "phrrygalax-the-subduer",
+      "the-nameless"
     ],
     "dragon": [
       "aeolyxria-the-uncanny",
@@ -1033,7 +1094,8 @@
       "gloom-dragon",
       "meteor-dragon",
       "omen-dragon",
-      "thorn-dragon"
+      "thorn-dragon",
+      "the-nameless"
     ],
     "elemental": [
       "crucible-dragon",
@@ -1065,7 +1127,8 @@
       "dwarf-stone-whisperer",
       "dwarf-trapper",
       "dwarf-warden",
-      "servitor-war-walker"
+      "servitor-war-walker",
+      "dwarf-mortar"
     ],
     "high elf": [
       "brambleguard",
@@ -1080,7 +1143,8 @@
       "high-elf-quiver",
       "high-elf-wyrd",
       "high-elf-zephyr",
-      "soot-crow"
+      "soot-crow",
+      "high-elf-weatherwise"
     ],
     "soulless": [
       "elemental-mote",
@@ -1147,7 +1211,9 @@
       "war-dog-thanatite",
       "war-dog-tormentite",
       "war-dog-war-doc",
-      "war-dog-war-frog"
+      "war-dog-war-frog",
+      "undead-servitor",
+      "unquiet-spirit"
     ],
     "shadow elf": [
       "brush-stalker",
@@ -1163,7 +1229,8 @@
       "shadow-elf-nightstrike",
       "shadow-elf-noctis-mage",
       "shadow-elf-panther",
-      "shadow-elf-sniper"
+      "shadow-elf-sniper",
+      "shadow-elf-shade"
     ],
     "wode elf": [
       "wode-elf-chirurgeon",
@@ -1178,7 +1245,8 @@
       "wode-elf-sentry",
       "wode-elf-warleader",
       "wode-elf-yeoman",
-      "wodenelg"
+      "wodenelg",
+      "wode-elf-arrowswift"
     ],
     "plant": [
       "wodenelg",
@@ -1216,7 +1284,8 @@
       "gnoll-mage-mauler",
       "gnoll-marauder",
       "gnoll-wildling",
-      "tusker-demon"
+      "tusker-demon",
+      "gnoll-gnasher"
     ],
     "griffon": [
       "griffon",
@@ -1240,7 +1309,8 @@
       "hobgoblin-redglare",
       "hobgoblin-smokebinder",
       "hobgoblin-war-mage",
-      "slaughter-demon"
+      "slaughter-demon",
+      "hobgoblin-flameslinger"
     ],
     "worm": [
       "kingfissure-worm"
@@ -1257,7 +1327,8 @@
       "kobold-veles",
       "kobold-venator",
       "shieldscale-drangolin",
-      "trained-gummy-brick"
+      "trained-gummy-brick",
+      "kobold-shieldbearer"
     ],
     "ooze": [
       "trained-gummy-brick"
@@ -1309,7 +1380,8 @@
       "minotaur-stampede",
       "minotaur-sunderer",
       "minotaur",
-      "werewolf"
+      "werewolf",
+      "minotaur-gorer"
     ],
     "medusa": [
       "medusa"
@@ -1319,7 +1391,8 @@
       "minotaur-lackey",
       "minotaur-stampede",
       "minotaur-sunderer",
-      "minotaur"
+      "minotaur",
+      "minotaur-gorer"
     ],
     "ogre": [
       "cyclops",
@@ -1346,7 +1419,8 @@
       "orc-razor",
       "orc-terranova",
       "orc-warleader",
-      "scyza"
+      "scyza",
+      "orc-charger"
     ],
     "radenwight": [
       "radenwight-bruxer",
@@ -1356,7 +1430,8 @@
       "radenwight-ratcrobat",
       "radenwight-redeye",
       "radenwight-scrapper",
-      "radenwight-swiftpaw"
+      "radenwight-swiftpaw",
+      "radenwight-sidekick"
     ],
     "rival": [
       "rival-conduit",
@@ -1401,7 +1476,8 @@
       "time-raider-myriad",
       "time-raider-nemesis",
       "time-raider-tyrannis",
-      "time-raider-vertex"
+      "time-raider-vertex",
+      "time-raider-mind-healer"
     ],
     "troll": [
       "troll-butcher",
@@ -1409,7 +1485,8 @@
       "troll-glutton",
       "troll-limbjumble",
       "troll-ravager",
-      "troll-whelp"
+      "troll-whelp",
+      "troll-mercenary"
     ],
     "mummy": [
       "mummy-lord",
@@ -1502,6 +1579,13 @@
       "toxic-eye",
       "xorannox-the-tyract",
       "zapper-eye"
+    ],
+    "lightbender": [
+      "lightbender",
+      "lightbender-pouncer"
+    ],
+    "human or animal": [
+      "noncombatant"
     ]
   },
   "ev": {
@@ -1511,7 +1595,29 @@
       "mover-eye",
       "necrotic-eye",
       "toxic-eye",
-      "zapper-eye"
+      "zapper-eye",
+      "noncombatant",
+      "angulotl-hopper",
+      "bugbear-commando",
+      "devil-defector",
+      "dwarf-mortar",
+      "gnoll-gnasher",
+      "goblin-guide",
+      "high-elf-weatherwise",
+      "hobgoblin-flameslinger",
+      "human-warrior",
+      "kobold-shieldbearer",
+      "minotaur-gorer",
+      "orc-charger",
+      "radenwight-sidekick",
+      "shadow-elf-shade",
+      "the-nameless",
+      "time-raider-mind-healer",
+      "troll-mercenary",
+      "undead-servitor",
+      "unquiet-spirit",
+      "vampire-rebel",
+      "wode-elf-arrowswift"
     ],
     "3": [
       "angulotl-cleaver",
@@ -1848,7 +1954,9 @@
       "orc-warleader",
       "scyza",
       "time-raider-tyrannis",
-      "war-dog-ground-commander"
+      "war-dog-ground-commander",
+      "lightbender",
+      "lightbender-pouncer"
     ],
     "24": [
       "slaughter-demon",
@@ -2067,7 +2175,10 @@
       "war-dog-saboteur",
       "war-dog-teletalite",
       "war-dog-war-frog",
-      "wyvern-lurker"
+      "wyvern-lurker",
+      "lightbender",
+      "bugbear-commando",
+      "shadow-elf-shade"
     ],
     "artillery": [
       "angulotl-dart",
@@ -2119,7 +2230,8 @@
       "war-dog-shriketroop",
       "war-dog-sparkslinger",
       "demolition",
-      "zapper-eye"
+      "zapper-eye",
+      "wode-elf-arrowswift"
     ],
     "harrier": [
       "angulotl-pollywog",
@@ -2181,7 +2293,13 @@
       "war-dog-conscript",
       "war-dog-eviscerite",
       "war-dog-mischievite",
-      "war-dog-sweeper"
+      "war-dog-sweeper",
+      "lightbender-pouncer",
+      "angulotl-hopper",
+      "gnoll-gnasher",
+      "goblin-guide",
+      "orc-charger",
+      "vampire-rebel"
     ],
     "controller": [
       "angulotl-wave",
@@ -2226,7 +2344,9 @@
       "war-dog-pestilite",
       "war-dog-thanatite",
       "compulsion-eye",
-      "mover-eye"
+      "mover-eye",
+      "high-elf-weatherwise",
+      "hobgoblin-flameslinger"
     ],
     "brute": [
       "clawfish",
@@ -2294,7 +2414,10 @@
       "war-dog-draconite",
       "war-dog-equivite",
       "war-dog-tetherite",
-      "wyvern-predator"
+      "wyvern-predator",
+      "minotaur-gorer",
+      "troll-mercenary",
+      "undead-servitor"
     ],
     "hexer": [
       "animal-swarm",
@@ -2344,7 +2467,10 @@
       "war-dog-socialite",
       "war-dog-tormentite",
       "necrotic-eye",
-      "toxic-eye"
+      "toxic-eye",
+      "devil-defector",
+      "dwarf-mortar",
+      "unquiet-spirit"
     ],
     "mount": [
       "big-animal-a",
@@ -2384,7 +2510,9 @@
       "multivok-chief",
       "war-dog-iron-priest",
       "war-dog-subcommander",
-      "war-dog-war-doc"
+      "war-dog-war-doc",
+      "radenwight-sidekick",
+      "time-raider-mind-healer"
     ],
     "defender": [
       "devil-legate",
@@ -2409,7 +2537,10 @@
       "castellan-hoplon",
       "war-dog-doomthief",
       "war-dog-neuronite",
-      "war-dog-prismite"
+      "war-dog-prismite",
+      "human-warrior",
+      "kobold-shieldbearer",
+      "the-nameless"
     ]
   },
   "card": {
@@ -7085,6 +7216,278 @@
         "Horror",
         "Overmind"
       ]
+    },
+    "lightbender": {
+      "name": "Lightbender",
+      "level": 3,
+      "ev": 20,
+      "role": "Ambusher",
+      "organization": "Elite",
+      "keywords": [
+        "Beast",
+        "Lightbender"
+      ]
+    },
+    "lightbender-pouncer": {
+      "name": "Lightbender Pouncer",
+      "level": 3,
+      "ev": 20,
+      "role": "Harrier",
+      "organization": "Elite",
+      "keywords": [
+        "Beast",
+        "Lightbender"
+      ]
+    },
+    "noncombatant": {
+      "name": "Noncombatant",
+      "level": 0,
+      "ev": 0,
+      "role": "",
+      "organization": "",
+      "keywords": [
+        "Human or Animal"
+      ]
+    },
+    "angulotl-hopper": {
+      "name": "Angulotl Hopper",
+      "level": 1,
+      "ev": 0,
+      "role": "Harrier",
+      "organization": "Retainer",
+      "keywords": [
+        "Angulotl",
+        "Humanoid"
+      ]
+    },
+    "bugbear-commando": {
+      "name": "Bugbear Commando",
+      "level": 2,
+      "ev": 0,
+      "role": "Ambusher",
+      "organization": "Retainer",
+      "keywords": [
+        "Bugbear",
+        "Fey",
+        "Goblin",
+        "Humanoid"
+      ]
+    },
+    "devil-defector": {
+      "name": "Devil Defector",
+      "level": 5,
+      "ev": 0,
+      "role": "Hexer",
+      "organization": "Retainer",
+      "keywords": [
+        "Devil",
+        "Infernal"
+      ]
+    },
+    "dwarf-mortar": {
+      "name": "Dwarf Mortar",
+      "level": 1,
+      "ev": 0,
+      "role": "Hexer",
+      "organization": "Retainer",
+      "keywords": [
+        "Dwarf",
+        "Humanoid"
+      ]
+    },
+    "gnoll-gnasher": {
+      "name": "Gnoll Gnasher",
+      "level": 2,
+      "ev": 0,
+      "role": "Harrier",
+      "organization": "Retainer",
+      "keywords": [
+        "Abyssal",
+        "Gnoll"
+      ]
+    },
+    "goblin-guide": {
+      "name": "Goblin Guide",
+      "level": 1,
+      "ev": 0,
+      "role": "Harrier",
+      "organization": "Retainer",
+      "keywords": [
+        "Goblin",
+        "Humanoid"
+      ]
+    },
+    "high-elf-weatherwise": {
+      "name": "High Elf Weatherwise",
+      "level": 1,
+      "ev": 0,
+      "role": "Controller",
+      "organization": "Retainer",
+      "keywords": [
+        "Fey",
+        "High Elf",
+        "Humanoid"
+      ]
+    },
+    "hobgoblin-flameslinger": {
+      "name": "Hobgoblin Flameslinger",
+      "level": 4,
+      "ev": 0,
+      "role": "Controller",
+      "organization": "Retainer",
+      "keywords": [
+        "Goblin",
+        "Hobgoblin",
+        "Humanoid",
+        "Infernal"
+      ]
+    },
+    "human-warrior": {
+      "name": "Human Warrior",
+      "level": 1,
+      "ev": 0,
+      "role": "Defender",
+      "organization": "Retainer",
+      "keywords": [
+        "Human",
+        "Humanoid"
+      ]
+    },
+    "kobold-shieldbearer": {
+      "name": "Kobold Shieldbearer",
+      "level": 1,
+      "ev": 0,
+      "role": "Defender",
+      "organization": "Retainer",
+      "keywords": [
+        "Humanoid",
+        "Kobold"
+      ]
+    },
+    "minotaur-gorer": {
+      "name": "Minotaur Gorer",
+      "level": 3,
+      "ev": 0,
+      "role": "Brute",
+      "organization": "Retainer",
+      "keywords": [
+        "Accursed",
+        "Humanoid",
+        "Minotaur"
+      ]
+    },
+    "orc-charger": {
+      "name": "Orc Charger",
+      "level": 1,
+      "ev": 0,
+      "role": "Harrier",
+      "organization": "Retainer",
+      "keywords": [
+        "Humanoid",
+        "Orc"
+      ]
+    },
+    "radenwight-sidekick": {
+      "name": "Radenwight Sidekick",
+      "level": 1,
+      "ev": 0,
+      "role": "Support",
+      "organization": "Retainer",
+      "keywords": [
+        "Humanoid",
+        "Radenwight"
+      ]
+    },
+    "shadow-elf-shade": {
+      "name": "Shadow Elf Shade",
+      "level": 4,
+      "ev": 0,
+      "role": "Ambusher",
+      "organization": "Retainer",
+      "keywords": [
+        "Fey",
+        "Humanoid",
+        "Shadow Elf"
+      ]
+    },
+    "the-nameless": {
+      "name": "The Nameless",
+      "level": 6,
+      "ev": 0,
+      "role": "Defender",
+      "organization": "Retainer",
+      "keywords": [
+        "Draconian",
+        "Dragon",
+        "Humanoid"
+      ]
+    },
+    "time-raider-mind-healer": {
+      "name": "Time Raider Mind Healer",
+      "level": 3,
+      "ev": 0,
+      "role": "Support",
+      "organization": "Retainer",
+      "keywords": [
+        "Humanoid",
+        "Time Raider"
+      ]
+    },
+    "troll-mercenary": {
+      "name": "Troll Mercenary",
+      "level": 5,
+      "ev": 0,
+      "role": "Brute",
+      "organization": "Retainer",
+      "keywords": [
+        "Giant",
+        "Troll"
+      ]
+    },
+    "undead-servitor": {
+      "name": "Undead Servitor",
+      "level": 1,
+      "ev": 0,
+      "role": "Brute",
+      "organization": "Retainer",
+      "keywords": [
+        "Soulless",
+        "Undead"
+      ]
+    },
+    "unquiet-spirit": {
+      "name": "Unquiet Spirit",
+      "level": 1,
+      "ev": 0,
+      "role": "Hexer",
+      "organization": "Retainer",
+      "keywords": [
+        "Soulless",
+        "Undead"
+      ]
+    },
+    "vampire-rebel": {
+      "name": "Vampire Rebel",
+      "level": 4,
+      "ev": 0,
+      "role": "Harrier",
+      "organization": "Retainer",
+      "keywords": [
+        "Undead",
+        "Vampire"
+      ]
+    },
+    "wode-elf-arrowswift": {
+      "name": "Wode Elf Arrowswift",
+      "level": 1,
+      "ev": 0,
+      "role": "Artillery",
+      "organization": "Retainer",
+      "keywords": [
+        "Fey",
+        "Humanoid",
+        "Wode Elf"
+      ]
     }
   },
   "malice": {
@@ -7465,6 +7868,12 @@
       "level": 1,
       "path": "Xorannox the Tyract/Features/Xorannoxs Malice.json",
       "monsterGroup": "Xorannox the Tyract"
+    },
+    "lightbender-malice": {
+      "name": "Lightbender Malice",
+      "level": 1,
+      "path": "Lightbender/Features/Lightbender Malice.json",
+      "monsterGroup": "Lightbender"
     }
   },
   "maliceMappings": {
@@ -7990,6 +8399,10 @@
       "toxic-eye",
       "xorannox-the-tyract",
       "zapper-eye"
+    ],
+    "lightbender-malice": [
+      "lightbender",
+      "lightbender-pouncer"
     ]
   }
 }

@@ -1,0 +1,209 @@
+{
+  "id": "orc-charger",
+  "name": "Orc Charger",
+  "level": 1,
+  "ev": 0,
+  "role": "Harrier",
+  "organization": "Retainer",
+  "keywords": [
+    "Humanoid",
+    "Orc"
+  ],
+  "size": "1M",
+  "speed": 8,
+  "stamina": 21,
+  "stability": 0,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 0,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Notched Axe",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Relentless",
+      "effects": [
+        {
+          "effect": "If the charger is reduced to 0 Stamina, they can make a free strike before dying. If the target of the free strike is reduced to 0 Stamina, the charger is reduced to 1 Stamina instead."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Blood Oath",
+      "cost": "Encounter",
+      "keywords": [
+        "Self"
+      ],
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "Until the start of the charger's next turn, the charger and their mentor each have temporary Stamina equal to their Recovery value and a +2 bonus to speed, and they each gain an edge on reactive tests.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Tackle",
+      "cost": "Encounter",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One enemy",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage; push 1",
+          "tier2": "9 damage; push 2",
+          "tier3": "12 damage; push 4"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Mow 'Em Down",
+      "cost": "Encounter",
+      "usage": "Main action",
+      "distance": "Self; See below",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "The charger moves in a straight line up to their speed. During this move, they ignore enemy free strikes, and they can make a melee free strike against any creature they move adjacent to.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Meet You There",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage",
+          "tier2": "10 damage",
+          "tier3": "15 damage"
+        },
+        {
+          "effect": "Before or after the strike, the retainer and their mentor can each shift up to their speed.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Vein Burst",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Psionic"
+      ],
+      "usage": "Main action",
+      "distance": "2 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "12 psychic damage",
+          "tier2": "18 psychic damage",
+          "tier3": "24 psychic damage"
+        },
+        {
+          "effect": "The charger takes psychic damage equal to the number of enemies affected. This damage can't be reducetd in any way.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Nab and Stab",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "11 damage; one target who has <strong class=\"potency-value\">M&lt;WEAK</strong> is grabbed",
+          "tier2": "16 damage; one target who has <strong class=\"potency-value\">M&lt;AVERAGE</strong> is grabbed",
+          "tier3": "21 damage; one target who has <strong class=\"potency-value\">M&lt;STRONG</strong> is grabbed"
+        },
+        {
+          "effect": "The retainer shifts up to 2 squares, and can move a creature grabbed using this ability with them.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

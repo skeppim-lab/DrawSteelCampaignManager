@@ -1,0 +1,216 @@
+{
+  "id": "minotaur-gorer",
+  "name": "Minotaur Gorer",
+  "level": 3,
+  "ev": 0,
+  "role": "Brute",
+  "organization": "Retainer",
+  "keywords": [
+    "Accursed",
+    "Humanoid",
+    "Minotaur"
+  ],
+  "size": "2",
+  "speed": 6,
+  "stamina": 39,
+  "stability": 2,
+  "freeStrike": 6,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 1,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Gore",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Charge",
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage",
+          "tier2": "9 damage",
+          "tier3": "12 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Retaliatory Strike",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 6",
+      "target": "The triggering creature",
+      "trigger": "A creature within distance deals damage to the gorer.",
+      "effects": [
+        {
+          "effect": "The gorer uses the Charge main action and Gore against the target.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Minotaur Sense",
+      "effects": [
+        {
+          "effect": "The gorer can't obtain less than a tier 2 outcome when making tests to navigate, search, or seek."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Horn Toss",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Free triggered action",
+      "distance": "Melee 1",
+      "target": "The triggering creature",
+      "effects": [
+        {
+          "effect": "The gorer damages a creature within distance using Gore.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The target is pushed up to 3 squares. If the target has stability 0, they are also knocked prone.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Big Windup",
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "Until the start of the retainer's next turn, strikes made against the retainer gain an edge. At the start of the retainer's next turn, they gain 2 surges, and any ability they use before the end of their turn that force moves a creature can move that creature 2 additional squares.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Triumphant Bay",
+      "cost": "Encounter",
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "The gorer gains 3 surges, and until the start of the gorer's next turn, strikes made against them and their mentor take a bane.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Overhand Swat",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage",
+          "tier2": "13 damage; push 2",
+          "tier3": "16 damage; push 3; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        },
+        {
+          "effect": "If the target ends any forced movement from this ability in a square adjacent to the retainer's mentor, the mentor can make a melee free strike against them.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Horn Rake",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "11 damage; <strong class=\"potency-value\">M&lt;WEAK</strong> bleeding (save ends)",
+          "tier2": "16 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> bleeding (save ends)",
+          "tier3": "21 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> prone and can't stand (save ends)."
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Dizzying Sweep",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "1 burst",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "10 damage; push 1",
+          "tier2": "14 damage; push 2",
+          "tier3": "20 damage; push 4"
+        },
+        {
+          "effect": "The retainer is dazed until the end of their next turn.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

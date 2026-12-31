@@ -1,0 +1,24 @@
+/* The only colour palette of the product. Text pairs meet WCAG AA (see tests/functional/interface.test.js). */
+:root {
+  color-scheme: light;
+  --ds-parchment: #f4efe5;
+  --ds-surface: #fffaf1;
+  --ds-surface-sunken: #eee4d4;
+  --ds-line: #d2c2aa;
+  --ds-ink: #2c382e;
+  --ds-ink-muted: #59654f;
+  --ds-forest: #354337;
+  --ds-forest-deep: #243129;
+  --ds-on-forest: #fbf5eb;
+  --ds-ember: #c96f3d;
+  --ds-ember-strong: #93482b;
+  --ds-ember-deep: #713c29;
+  --ds-on-ember: #fffaf1;
+  --ds-moss: #4f6b3e;
+  --ds-blood: #a13c34;
+  --ds-gold: #8a5a12;
+
+  --ds-font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --ds-font-body: 'Segoe UI', system-ui, sans-serif;
+  --ds-radius: 6px;
+}

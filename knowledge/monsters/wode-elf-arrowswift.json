@@ -1,0 +1,212 @@
+{
+  "id": "wode-elf-arrowswift",
+  "name": "Wode Elf Arrowswift",
+  "level": 1,
+  "ev": 0,
+  "role": "Artillery",
+  "organization": "Retainer",
+  "keywords": [
+    "Fey",
+    "Humanoid",
+    "Wode Elf"
+  ],
+  "size": "1M",
+  "speed": 7,
+  "stamina": 21,
+  "stability": 1,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Longshot",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "4 damage",
+          "tier2": "7 damage",
+          "tier3": "10 damage"
+        },
+        {
+          "effect": "The arrowswift can take a bane on this ability to gain a +5 bonus to ranged distance.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Masking Glamor",
+      "effects": [
+        {
+          "effect": "Abilities targeting the arrowswift that would take a bane from cover or concealment have a double bane instead."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Snipe",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage",
+          "tier2": "11 damage",
+          "tier3": "16 damage"
+        },
+        {
+          "effect": "If the arrowswift is hidden when they use this ability, they gain 2 surges that can be used immediately.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Supporting Volley",
+      "keywords": [
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Triggered action",
+      "distance": "Ranged 5",
+      "target": "The triggering creature",
+      "effects": [
+        {
+          "effect": "The retainer's mentor makes a strike against a creature within distance.",
+          "name": "Trigger"
+        },
+        {
+          "effect": "The retainer makes a ranged free strike against the target.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Magic Arrows",
+      "cost": "Encounter",
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "Until the end of the encounter, whenever the arrowswift makes a ranged strike, the strike gains an edge and the arrowswift gains 1 surge that must be used immediately. While the arrowswift's mentor is adjacent to them, the mentor also gains this benefit.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Line 'Em Up",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "10 x 1 line within 1",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage; <strong class=\"potency-value\">M&lt;WEAK</strong> prone",
+          "tier2": "11 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> prone",
+          "tier3": "16 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> prone"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Double Shot",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "Two creatures or objects",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "12 damage",
+          "tier2": "17 damage",
+          "tier3": "23 damage"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Ricochet Shot",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "9 damage",
+          "tier2": "14 damage",
+          "tier3": "19 damage"
+        },
+        {
+          "effect": "The retainer can target a second creature or object within 5 squares of the original target and that has line of effect to the original target. The retainer doesn't need line of effect to the second target but must be aware of their location.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "id": "dwarf-mortar",
+  "name": "Dwarf Mortar",
+  "level": 1,
+  "ev": 0,
+  "role": "Hexer",
+  "organization": "Retainer",
+  "keywords": [
+    "Dwarf",
+    "Humanoid"
+  ],
+  "size": "1M",
+  "speed": 5,
+  "stamina": 21,
+  "stability": 3,
+  "freeStrike": 3,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 2,
+    "agility": 0,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "walk"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Armor-Piercing Shell",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 15",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage"
+        },
+        {
+          "effect": "This ability ignores cover and bypasses temporary Stamina.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "name": "Voice Rune",
+      "effects": [
+        {
+          "effect": "The mortar can use a magical rune inscribed on their skin to talk to their mentor over any distance as long as both are in the same world."
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Signal Shell",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Special; see below",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "effect": "The mortar fires a shell straight upward, which hovers 3 squares up in the air and sheds light below it in a 3 cube. Enemies illuminated by this light can't hide or turn invisible and can't benefit from concealment or cover. At the start of the mortar's next turn, the shell explodes to deal damage to enemies in the area.",
+          "name": "Effect",
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 fire damage",
+          "tier2": "8 fire damage",
+          "tier3": "11 fire damage"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Backfire Curse",
+      "cost": "Encounter",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One enemy",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "2 corruption damage; the target is cursed (EoT)",
+          "tier2": "5 corruption damage; the target is cursed (EoT)",
+          "tier3": "7 corruption damage; the target is cursed (EoT)"
+        },
+        {
+          "effect": "While the target is cursed this way, whenever they make a strike that targets only one creature, the retainer can use a free triggered action to choose a second target for the strike within its distance.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Screaming Shell",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "10 x 1 line within 1",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 damage; <strong class=\"potency-value\">P&lt;WEAK</strong> frightened",
+          "tier2": "9 damage; <strong class=\"potency-value\">P&lt;AVERAGE</strong> frightened",
+          "tier3": "13 damage; <strong class=\"potency-value\">P&lt;STRONG</strong> frightened"
+        },
+        {
+          "effect": "Until the start of the mortar's next turn, strikes made against the mortar or any ally adjacent to them take a bane.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Take Root",
+      "cost": "Encounter",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "5 damage; <strong class=\"potency-value\">M&lt;WEAK</strong> slowed (save ends)",
+          "tier2": "9 damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> slowed (save ends)",
+          "tier3": "12 damage; <strong class=\"potency-value\">M&lt;STRONG</strong> slowed (save ends)"
+        },
+        {
+          "effect": "While the target is slowed this way, if they end their turn without moving on that turn, they are no longer slowed and are restrained (save ends).",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Pacifier Shell",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Ranged",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 15",
+      "target": "Each enemy in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "8 damage; <strong class=\"potency-value\">I&lt;WEAK</strong> dazed (save ends)",
+          "tier2": "12 damage; <strong class=\"potency-value\">I&lt;AVERAGE</strong> dazed (save ends)",
+          "tier3": "16 damage; <strong class=\"potency-value\">I&lt;STRONG</strong> dazed (save ends) and prone"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Mazed",
+      "cost": "Encounter",
+      "keywords": [
+        "Magic",
+        "Ranged",
+        "Strike"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 10",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "7 damage; if the target has <strong class=\"potency-value\">M&lt;WEAK</strong> they are mazed (save ends)",
+          "tier2": "11 damage; if the target has <strong class=\"potency-value\">M&lt;AVERAGE</strong> they are mazed (save ends)",
+          "tier3": "16 damage; if the target has <strong class=\"potency-value\">M&lt;STRONG</strong> they are mazed (save ends)"
+        },
+        {
+          "effect": "While mazed, the target is dazed. Additionally, at the end of each of the mazed target's turns, the retainer can cause the target to move up to their speed in a straight line in a direction of the retainer's choice. This is not forced movement, and the movement ends if it would cause the target to enter difficult or damaging terrain.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,36 @@
+/* Elements shared by the Director application and the resources page. */
+@import url('./tokens.css');
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ds-parchment); color: var(--ds-ink); font: 15px/1.5 var(--ds-font-body); }
+h1, h2, h3, h4 { font-family: var(--ds-font-display); line-height: 1.2; margin: 0; }
+a { color: var(--ds-ember-strong); }
+:focus-visible { outline: 3px solid var(--ds-ember); outline-offset: 2px; }
+
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 8px 20px; background: linear-gradient(180deg, var(--ds-forest), var(--ds-forest-deep)); color: var(--ds-on-forest); border-bottom: 3px solid var(--ds-ember); }
+.site-nav .brand { font: 700 18px var(--ds-font-display); margin-right: auto; }
+.site-nav a, .site-nav button { color: var(--ds-on-forest); background: none; border: 1px solid transparent; border-radius: var(--ds-radius); padding: 8px 12px; font: 600 14px var(--ds-font-body); text-decoration: none; cursor: pointer; }
+.site-nav a:hover, .site-nav button:hover { background: #ffffff1f; }
+.site-nav a[aria-current='page'] { border-color: var(--ds-ember); }
+
+.site-footer { max-width: 1500px; margin: 32px auto 0; padding: 16px 20px 28px; border-top: 1px solid var(--ds-line); color: var(--ds-ink-muted); font-size: 13px; }
+.site-footer p { margin: 0 0 6px; max-width: 100ch; }
+
+/* Cards and combatants, shared by the Director application and the player screen. */
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.muted { color: var(--ds-ink-muted); font-size: 14px; } .prewrap { white-space: pre-wrap; overflow-wrap: anywhere; }
+.figure { font-variant-numeric: tabular-nums; }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 370px), 1fr)); align-items: start; }
+.card { background: var(--ds-surface); border: 1px solid var(--ds-line); border-radius: var(--ds-radius); padding: 14px; margin-bottom: 14px; overflow-wrap: anywhere; }
+.grid > .card, .columns > .card { margin: 0; }
+.card.hero { border-top: 3px solid var(--ds-moss); } .card.foe { border-top: 3px solid var(--ds-ember); }
+.empty { border: 1px dashed var(--ds-line); border-radius: var(--ds-radius); padding: 28px; text-align: center; color: var(--ds-ink-muted); }
+.badge { background: var(--ds-surface-sunken); border-radius: var(--ds-radius); padding: 2px 8px; font-size: 13px; }
+.stamina { margin: 8px 0; } .stamina .state { font-weight: 600; color: var(--ds-moss); }
+.bar { height: 10px; background: var(--ds-surface-sunken); border-radius: var(--ds-radius); overflow: hidden; margin-top: 4px; } .bar i { display: block; height: 100%; background: var(--ds-moss); }
+.stamina.winded .state { color: var(--ds-gold); } .stamina.winded .bar i { background: var(--ds-ember); }
+.stamina.dying .state, .stamina.dead .state { color: var(--ds-blood); } .stamina.dying .bar { background: var(--ds-blood); }
+.counter > span, .counter small { display: block; font-size: 13px; } .counter strong { font: 700 32px/1.1 var(--ds-font-display); font-variant-numeric: tabular-nums; } .counter strong.word { font-size: 20px; }
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; } .sides h2 { margin-bottom: 10px; }
+.card.acted { background: var(--ds-surface-sunken); } .card.is-dead h3 { text-decoration: line-through; }
+@media (max-width: 900px) { .sides { grid-template-columns: 1fr; } }

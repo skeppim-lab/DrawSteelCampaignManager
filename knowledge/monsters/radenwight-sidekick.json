@@ -1,0 +1,199 @@
+{
+  "id": "radenwight-sidekick",
+  "name": "Radenwight Sidekick",
+  "level": 1,
+  "ev": 0,
+  "role": "Support",
+  "organization": "Retainer",
+  "keywords": [
+    "Humanoid",
+    "Radenwight"
+  ],
+  "size": "1S",
+  "speed": 5,
+  "stamina": 21,
+  "stability": 0,
+  "freeStrike": 2,
+  "withCaptain": "",
+  "characteristics": {
+    "might": 0,
+    "agility": 2,
+    "reason": 0,
+    "intuition": 1,
+    "presence": 0
+  },
+  "immunities": {},
+  "weaknesses": {},
+  "movementTypes": [
+    "climb"
+  ],
+  "items": [
+    {
+      "type": "ability",
+      "name": "Dagger's Bite",
+      "ability_type": "Signature Ability",
+      "keywords": [
+        "Melee",
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1 or ranged 5",
+      "target": "One creature or object",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "3 damage",
+          "tier2": "5 damage",
+          "tier3": "7 damage"
+        }
+      ]
+    },
+    {
+      "type": "ability",
+      "name": "Ready Rodent",
+      "keywords": [
+        "Melee",
+        "Weapon"
+      ],
+      "usage": "Triggered action",
+      "distance": "Melee 1",
+      "target": "One creature",
+      "trigger": "An ally deals damage to the target.",
+      "effects": [
+        {
+          "effect": "The sidekick makes a free strike against the target.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "advancement": [
+    {
+      "level": 4,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Boost",
+      "usage": "Maneuver",
+      "distance": "Self",
+      "target": "Self",
+      "effects": [
+        {
+          "effect": "If the sidekick's mentor moves adjacent to the sidekick at any point during the mentor's turn, the mentor gains a +1 bonus to speed and can automatically climb at full speed while moving until the end of their turn.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "kind": "role",
+      "type": "ability",
+      "name": "Battlefield Medic",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Maneuver",
+      "distance": "Melee 1",
+      "target": "Self or one ally",
+      "effects": [
+        {
+          "effect": "The target spends a Recovery, and ability rolls against the target take a bane until the start of the retainer's next turn.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Bug Bag",
+      "cost": "Encounter",
+      "keywords": [
+        "Area",
+        "Ranged"
+      ],
+      "usage": "Main action",
+      "distance": "3 cube within 3",
+      "target": "Each creature in the area",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "6 poison damage; <strong class=\"potency-value\">M&lt;WEAK</strong> weakened (save ends)",
+          "tier2": "9 poison damage; <strong class=\"potency-value\">M&lt;AVERAGE</strong> weakened (save ends)",
+          "tier3": "13 poison damage; <strong class=\"potency-value\">M&lt;STRONG</strong> weakened (save ends)"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "kind": "role",
+      "type": "ability",
+      "name": "Focus Fire",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged",
+        "Strike",
+        "Weapon"
+      ],
+      "usage": "Main action",
+      "distance": "Ranged 5",
+      "target": "One creature",
+      "effects": [
+        {
+          "roll": "2d10 + highest characteristic",
+          "tier1": "9 damage",
+          "tier2": "13 damage",
+          "tier3": "18 damage"
+        },
+        {
+          "effect": "One ally within distance gains 2 surges.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "retainer",
+      "type": "ability",
+      "name": "Triumphant Squeak",
+      "cost": "Encounter",
+      "keywords": [
+        "Ranged"
+      ],
+      "usage": "Maneuver",
+      "distance": "Ranged 10",
+      "target": "Self and each ally",
+      "effects": [
+        {
+          "effect": "Each target can spend a Recovery, and ends the dazed, frightened, and weakened conditions on themself.",
+          "name": "Effect"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "kind": "role",
+      "type": "ability",
+      "name": "Back from the Dead",
+      "cost": "Encounter",
+      "keywords": [
+        "Melee"
+      ],
+      "usage": "Main action",
+      "distance": "Melee 1",
+      "target": "One ally",
+      "effects": [
+        {
+          "effect": "If the target is at or below 0 Stamina, or if they have died due to Stamina loss since the end of the retainer's last turn, the target is alive with 1 Stamina and can spend a Recovery.",
+          "name": "Effect"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "book": "Monsters",
+    "page": "",
+    "license": "Draw Steel Creator License"
+  }
+}

@@ -1,0 +1,16 @@
+/* Read from a distance: larger text than the Director application. */
+body { font-size: 19px; }
+.player-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 40px; padding: 16px 28px; background: linear-gradient(180deg, var(--ds-forest), var(--ds-forest-deep)); color: var(--ds-on-forest); border-bottom: 3px solid var(--ds-ember); }
+.player-header h1 { margin-right: auto; font-size: 34px; }
+.player-header p { margin: 0; }
+main { max-width: 1900px; margin: auto; padding: 20px 28px; }
+h2 { font-size: 26px; margin: 8px 0 12px; }
+h3 { font-size: 24px; }
+p { margin: 6px 0; }
+.muted { font-size: 17px; }
+.badge { font-size: 16px; }
+.badge.condition { background: var(--ds-blood); color: var(--ds-on-ember); }
+.bar { height: 14px; }
+section { margin-bottom: 24px; }
+.retainer { margin: 12px 0; padding: 8px 12px; border-left: 3px solid var(--ds-moss); background: var(--ds-parchment); border-radius: var(--ds-radius); }
+h4 { font-size: 20px; }

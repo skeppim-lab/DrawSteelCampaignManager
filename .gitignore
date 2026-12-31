@@ -1,0 +1,40 @@
+node_modules/
+.tools/
+dist/
+dist.new/
+*.log
+
+# Personal data: campaign exports may contain player names.
+*.campaign.json
+
+# Third-party PDFs: redistribution rights are not established (see DISCLAIMER.md).
+*.pdf
+
+# Generated from knowledge/ by the build.
+apps/monster-manual/src/data/monsters-bundle.js
+apps/monster-manual/data/
+
+# Secrets. The application uses none; this prevents accidents.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+
+# Personal settings, copies and local databases.
+.vscode/
+.idea/
+.vs/
+.claude/settings.local.json
+CLAUDE.local.md
+*.bak
+*.tmp
+*.zip
+*.db
+*.sqlite*
+Thumbs.db
+desktop.ini
+.DS_Store

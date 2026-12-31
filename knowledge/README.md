@@ -1,9 +1,13 @@
-# Base de conocimiento local
+# Bestiary data
 
-- `monsters/`: 413 fichas JSON incluidas por Steel Cauldron.
-- `malice/`: 63 bloques JSON de Malice.
-- `monster_index.json`: índice de búsqueda del catálogo.
+Source of truth for both applications. The build stops if a file does not match `catalog.json`.
 
-La aplicación de biblioteca también trae el catálogo empaquetado para búsqueda y consulta offline. Estos JSON son una copia de los datos que ya están en `ds\SteelCauldronLocal\data`; los originales se dejan intactos.
+- `monsters/`: 437 stat blocks: 416 monsters and 21 retainers.
+- `malice/`: 64 Malice blocks.
+- `monster_index.json`: search index.
+- `catalog.json`: version, counts and SHA-256 of each file. Generated; do not edit.
+- `pdf-manifest.json`: list produced by the PDF export script.
 
-La fuente de datos indicada por Steel Cauldron es el [Steel Compendium bestiary](https://github.com/SteelCompendium/data-bestiary-json). Draw Steel permite reutilizar texto y mecánicas cubiertos por su [Creator License](https://www.mcdmproductions.com/draw-steel-creator-license), bajo sus términos y aviso de atribución.
+The data comes from [Steel Compendium](https://github.com/SteelCompendium/data-unified), most of it through Steel Cauldron. Draw Steel text is reused under the [DRAW STEEL Creator License](https://www.mcdmproductions.com/draw-steel-creator-license); see the [disclaimer](../DISCLAIMER.md).
+
+After changing a file, follow [data versioning](../docs/data-versioning.md#bestiary).
