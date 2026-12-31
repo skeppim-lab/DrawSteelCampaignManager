@@ -24,7 +24,7 @@
     <footer class="footer">
       <div class="footer-content">
         <div class="footer-text">
-          <p class="copyright">Based on Steel Cauldron &copy; 2025 Erik Meier</p>
+          <p class="copyright">Based on Steel Cauldron, created by and property of Erik Meier &copy; 2025</p>
           <p class="disclaimer">
             Monster Manual is an independent product published under the DRAW STEEL Creator License
             and is not affiliated with MCDM Productions, LLC. DRAW STEEL © 2026 MCDM Productions, LLC.

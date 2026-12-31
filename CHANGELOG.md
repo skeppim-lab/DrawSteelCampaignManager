@@ -2,6 +2,17 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow [Semantic Versioning](https://semver.org/). Data formats have [their own versions](docs/data-versioning.md).
 
+## [Unreleased]
+
+### Added
+
+- `CREDITS.md`: Erik Meier is credited as original author of the Monster Manual and owner of the Steel Cauldron code, also in the README, the disclaimer and the application.
+- Notice that the project was developed with AI, with Claude credited as contributor.
+
+### Fixed
+
+- The second of two quick clicks could be lost in the Director application on a busy computer.
+
 ## [3.2.0] – 2026-12-31
 
 Campaign format 4 · Bestiary 1.2.0 · Monster Manual exports 1.0

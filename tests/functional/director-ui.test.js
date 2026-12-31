@@ -47,6 +47,19 @@ describe('FR-CMP and FR-HRL Director application', () => {
     assert.deepEqual(await director.stored('[campaign.heroes[0].name, campaign.heroes[0].conditions]'), ['Renamed', ['Prone']])
   })
 
+  it('does not lose the second of two quick clicks', async () => {
+    // The second press starts before the page has finished with the first one, as on a busy computer.
+    const [duringPress, afterRelease] = await page.evaluate(`(async () => {
+      const control = document.querySelector('#add-hero')
+      const send = type => control.dispatchEvent(new PointerEvent(type, { bubbles: true }))
+      const pause = () => new Promise(resolve => setTimeout(resolve, 50))
+      send('pointerdown'); send('pointerup'); document.querySelector('[data-tab=party]').click(); send('pointerdown')
+      await pause(); const duringPress = control.isConnected
+      send('pointerup'); await pause(); return [duringPress, control.isConnected] })()`)
+    assert.equal(duringPress, true, 'the pressed button was replaced')
+    assert.equal(afterRelease, false, 'the pending drawing was not done')
+  })
+
   it('keeps the keyboard focus while the search results change', async () => {
     await director.tab('monsters')
     await page.type('#monster-search', 'dragon')

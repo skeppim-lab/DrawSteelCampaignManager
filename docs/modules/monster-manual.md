@@ -1,6 +1,6 @@
 # Monster Manual
 
-`apps/monster-manual` · **Goal:** consult and create monsters, build encounters and export stat blocks to PDF. Vue 3, Pinia and Vite, based on Steel Cauldron by Erik Meier.
+`apps/monster-manual` · **Goal:** consult and create monsters, build encounters and export stat blocks to PDF. Vue 3, Pinia and Vite, based on Steel Cauldron by Erik Meier, who owns that code: see the [credits](../../CREDITS.md).
 
 | Folder | Content |
 | --- | --- |

@@ -2,6 +2,9 @@
   "name": "monster-viewer",
   "version": "3.0.0",
   "private": true,
+  "contributors": [
+    { "name": "Erik Meier (original author, Steel Cauldron)", "url": "https://github.com/erik-meier" }
+  ],
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"

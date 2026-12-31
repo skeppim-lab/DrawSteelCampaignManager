@@ -35,11 +35,15 @@ The [Creator License](https://www.mcdmproductions.com/draw-steel-creator-license
 
 | Work | Used for | Licence status |
 | --- | --- | --- |
-| Steel Cauldron, © 2025 Erik Meier | Base code of `apps/monster-manual` | **No licence** in the copy received nor in [its repository](https://github.com/erik-meier/monster-library), checked on 31 December 2026. Ask the author before distributing. |
+| [Steel Cauldron](CREDITS.md), © 2025 Erik Meier | Base code of `apps/monster-manual` | **Property of Erik Meier.** No licence in the copy received nor in [its repository](https://github.com/erik-meier/monster-library), checked on 31 December 2026. Ask the author before distributing. |
 | [Steel Compendium](https://github.com/SteelCompendium/data-unified), by Xentis | Monster and Malice data in `knowledge/`; checking of rules | Published under the DRAW STEEL Creator License. Each file records its source and licence |
 | [Forge Steel](https://github.com/andyaiken/forgesteel), by Andy Aiken | Reference only; no code or data copied | GPL-3.0 |
 | Fonts and glyphs in `apps/monster-manual` | Icons and headings | Came with Steel Cauldron; not verified |
 | npm packages | Build and interface | Listed in `apps/monster-manual/package-lock.json` |
+
+## Use of artificial intelligence
+
+Most of the code, tests and documentation of version 3 was written by Claude, an AI model by Anthropic, under the direction of the project owner. See the [credits](CREDITS.md#claude-ai-contributor).
 
 ## No warranty
 

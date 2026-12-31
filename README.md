@@ -40,7 +40,14 @@ The first command puts a portable Node.js in `.tools\` and checks its SHA-256. T
 | [Testing](docs/testing.md) | Functional and integration suites, verification |
 | [Privacy](docs/privacy.md) · [Deployment](docs/deployment.md) · [Security](SECURITY.md) | What is stored, how it runs, threat model |
 | [Disclaimer](DISCLAIMER.md) | Authorship of the PDFs, licence and credits |
+| [Credits](CREDITS.md) | Erik Meier, Claude (AI) and other authors |
 | [Changelog](CHANGELOG.md) | What changed in each version |
+
+## Credits
+
+**Developed with AI:** most of version 3 was written by [Claude](https://claude.com/claude-code), by Anthropic, under the direction of the project owner. It may contain errors.
+
+The Monster Manual is based on [Steel Cauldron](https://github.com/erik-meier/monster-library) by **[Erik Meier](https://github.com/erik-meier)**. That code is his property, © 2025 Erik Meier. All the credits are in [CREDITS.md](CREDITS.md).
 
 ## Legal notice
 

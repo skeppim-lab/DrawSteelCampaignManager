@@ -119,11 +119,14 @@ function notify(key, values = {}) {
 // pointerdown and click. Rendering then would replace the button and lose the click, so it waits.
 let pointerDown = false
 let renderPending = false
-addEventListener('pointerdown', () => { pointerDown = true }, true)
+let releaseTimer
+// A quick second press cancels the end of the first one, which would draw in the middle of it.
+addEventListener('pointerdown', () => { clearTimeout(releaseTimer); pointerDown = true }, true)
 for (const type of ['pointerup', 'pointercancel', 'blur']) {
   addEventListener(type, event => {
     if (event.type === 'blur' && event.target !== window) return
-    setTimeout(() => { pointerDown = false; if (renderPending) render() })
+    clearTimeout(releaseTimer)
+    releaseTimer = setTimeout(() => { pointerDown = false; if (renderPending) render() })
   }, true)
 }
 

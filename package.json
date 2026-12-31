@@ -3,6 +3,9 @@
   "version": "3.2.0",
   "description": "Local, offline toolkit for running Draw Steel as a Director.",
   "private": true,
+  "contributors": [
+    { "name": "Claude (AI model by Anthropic)", "url": "https://claude.com/claude-code" }
+  ],
   "type": "module",
   "engines": { "node": "^20.19.0 || >=22.12.0" },
   "scripts": {
